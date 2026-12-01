@@ -7,7 +7,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@600;700&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Cardo:ital@0;1&family=Crimson+Text:ital@0;1&family=Great+Vibes&family=Dancing+Script:wght@500&family=Satisfy&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@600;700&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Cardo:ital@0;1&family=Crimson+Text:ital@0;1&family=Great+Vibes&family=Dancing+Script:wght@500&family=Satisfy&family=Gelasio:ital@1&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#3F6259">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -8540,6 +8540,7 @@
   .mg2-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin:10px 0 6px; }
   .mg2-opt{ display:flex; flex-direction:column; align-items:center; justify-content:center; height:96px; border-radius:16px; background:var(--mg2-card, #FFF9F2); border:1px solid var(--mg2-line, #EAD8C6); font:inherit; font-size:.74rem; font-weight:600; color:inherit; cursor:pointer; padding:4px; }
   .mg2-opt.on{ border:2px solid var(--mg-acc); color:var(--mg-acc); font-weight:700; }
+  .mg2-grid .mg2-opt:last-child:nth-child(3n+1){ grid-column:2; }
   .mg2-grid.small .mg2-opt{ height:70px; font-size:.66rem; }
   .mg2-factors{ background:var(--mg2-card, #FFF9F2); border:1px solid var(--mg2-line, #EAD8C6); border-radius:16px; padding:12px; }
   .mg2-seeds{ display:grid !important; grid-template-columns:repeat(4, 1fr); gap:10px 4px; }
@@ -10704,12 +10705,14 @@
   .jx-chips{ display:flex; flex-wrap:wrap; gap:6px; }
 
 /* ===== Partenaires multiples (mode « + ») ===== */
-.rp-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:2px 0 12px}
+.rp-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:2px 0 12px;position:relative;z-index:3}
 .rp-chip{display:inline-flex;align-items:center;gap:7px;padding:6px 13px 6px 7px;border-radius:99px;border:1px solid rgba(138,124,240,.28);background:rgba(255,255,255,.75);color:#352f55;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .rp-chip i{width:18px;height:18px;border-radius:50%;display:block;flex:none}
 .rp-chip.on{box-shadow:0 0 0 2px #8a7cf0}
 .rp-chip.add{padding:5px 12px;border-style:dashed;color:#6b5bd6;font-weight:700;font-size:16px}
 .rp-past{width:100%;font-size:12px;color:#8a84ad;opacity:.85;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.brk-day{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:14px;background:rgba(138,124,240,.08);margin-bottom:10px;cursor:pointer}.brk-day input{margin-top:3px;width:18px;height:18px;accent-color:#8a7cf0;flex:none}.brk-day span{display:flex;flex-direction:column;gap:2px}.brk-day b{font-size:14px}.brk-day small{font-size:12px;opacity:.75;line-height:1.35}
+.rp-pastnote{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12.5px;color:#6f6896;background:rgba(255,255,255,.7);border-radius:14px;padding:8px 12px}.rp-pastnote button{border:0;border-radius:99px;padding:5px 12px;background:#8a7cf0;color:#fff;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
 .rp-past button{border:0;background:rgba(138,124,240,.08);color:#6f6896;border-radius:99px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer}
 .brk-row{padding:10px 0;border-top:1px dashed rgba(128,128,160,.25)}
 .brk-row:first-of-type{border-top:0}
@@ -10734,6 +10737,96 @@
 .jps-row.past{opacity:.6}
 .jps-sep{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:#999;margin:12px 4px 4px}
 .jps-add{margin-top:10px;width:100%;padding:12px;border-radius:14px;border:1.5px dashed rgba(138,124,240,.4);background:none;color:#6b5bd6;font:inherit;font-weight:600;cursor:pointer}
+  /* ===================== Relations → Fantasme — « Boudoir rose poudré » ===================== */
+  #app.fz-on{ --fz-ink:#4a2c35; --fz-soft:#a07b86; --fz-acc:#c76b86; --fz-acc2:#e3a9b9; --fz-line:#ecd2d8; --fz-card:#fffdfc; --fz-pn:#fff8f6; --fz-on:#fbe4ea; --fz-no:#d9c4c9; --fz-err:#c0435f;
+    background:linear-gradient(160deg,#f7e4e4,#efd3d8 55%,#e8c5cf) fixed; color:var(--fz-ink); }
+  body:has(#app.fz-on){ background:#efd3d8; }
+  #app.fz-on .top-bar{ background:transparent; }
+  #app.fz-on .bottom-nav{ background:var(--fz-pn); border-top-color:var(--fz-line); }
+  #app.fz-on .bottom-nav .nav-item{ color:var(--fz-soft); }
+  #app.fz-on .bottom-nav .nav-item.active{ color:var(--fz-acc); }
+  .fz-page{ font-family:'Poppins', 'Quicksand', sans-serif; color:var(--fz-ink); position:relative; padding-top:18px; }
+  .fz-page::before{ content:''; position:absolute; left:0; right:0; top:0; height:14px; pointer-events:none; opacity:.9;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='14'%3E%3Cpath d='M0 0 Q10 14 20 0' fill='none' stroke='%23d9a4b2' stroke-width='1.2'/%3E%3Ccircle cx='10' cy='5' r='2' fill='none' stroke='%23d9a4b2'/%3E%3C/svg%3E") repeat-x; }
+  .fz-page button, .fz-veil button{ font-family:inherit; }
+  .fz-ser{ font-family:'Gelasio', 'Cormorant Garamond', Georgia, serif; font-style:italic; font-weight:400; }
+  .fz-bar{ display:flex; align-items:center; gap:10px; margin:4px 0 8px; }
+  .fz-x{ all:unset; cursor:pointer; width:34px; height:34px; border-radius:50%; border:1.5px solid var(--fz-acc); color:var(--fz-acc); display:flex; align-items:center; justify-content:center; font-size:1.2rem; flex:none; }
+  .fz-bt{ font-size:1.7rem; flex:1; color:var(--fz-ink); }
+  .fz-lockb{ all:unset; cursor:pointer; font-size:.74rem; color:var(--fz-soft); padding:6px 11px; border-radius:99px; background:rgba(255,255,255,.55); border:1px solid var(--fz-line); }
+  .fz-for{ font-size:.8rem; color:var(--fz-soft); margin-bottom:8px; } .fz-for b{ color:var(--fz-acc); font-weight:600; }
+  .fz-ppl{ display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
+  .fz-ppl button{ all:unset; cursor:pointer; display:flex; align-items:center; gap:7px; padding:6px 13px; border-radius:99px; border:1px solid var(--fz-line); background:rgba(255,255,255,.55); font-size:.78rem; }
+  .fz-ppl button i{ width:9px; height:9px; border-radius:50%; } .fz-ppl button.on{ background:var(--fz-card); border-color:var(--fz-acc); color:var(--fz-acc); font-weight:600; }
+  .fz-tabs{ display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:4px; margin:0 0 12px; padding:4px; border-radius:18px; background:rgba(255,255,255,.45); border:1px solid var(--fz-line); }
+  .fz-tabs::-webkit-scrollbar{ display:none; }
+  .fz-tabs button{ all:unset; cursor:pointer; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; text-align:center; padding:8px 2px; border-radius:14px; font-size:.78rem; color:var(--fz-soft); }
+  .fz-tabs button.on{ background:var(--fz-acc); color:#fff; font-weight:600; }
+  .fz-q{ display:flex; align-items:center; gap:8px; padding:8px 13px; border-radius:14px; border:1px solid var(--fz-line); background:#fff; color:var(--fz-soft); }
+  .fz-q input{ border:0; outline:0; background:transparent; flex:1; min-width:0; font:inherit; font-size:.85rem; color:var(--fz-ink); }
+  .fz-ths{ display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; margin:10px -16px 6px; padding:0 16px; }
+  .fz-ths::-webkit-scrollbar{ display:none; }
+  .fz-ths button{ all:unset; cursor:pointer; white-space:nowrap; padding:7px 12px; border-radius:12px; background:rgba(255,255,255,.6); border:1px solid var(--fz-line); font-size:.76rem; }
+  .fz-ths button small{ color:var(--fz-soft); font-size:.66rem; margin-left:3px; }
+  .fz-ths button.on{ background:var(--fz-on); border-color:var(--fz-acc2); color:var(--fz-acc); font-weight:600; } .fz-ths button.on small{ color:var(--fz-acc); }
+  .fz-flt{ display:flex; flex-wrap:wrap; gap:5px; margin-bottom:8px; }
+  .fz-flt button{ all:unset; cursor:pointer; padding:4px 11px; border-radius:99px; border:1px solid var(--fz-line); font-size:.72rem; color:var(--fz-soft); }
+  .fz-flt button.on{ background:var(--fz-acc); border-color:var(--fz-acc); color:#fff; }
+  .fz-count{ font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--fz-soft); margin:6px 2px; }
+  .fz-card{ background:var(--fz-card); border:1px solid var(--fz-line); border-radius:16px; padding:13px 14px; margin-bottom:9px; transition:box-shadow .3s; box-shadow:0 10px 24px -18px rgba(150,80,100,.4); }
+  .fz-card.flash{ box-shadow:0 0 0 3px var(--fz-acc2); }
+  .fz-ct{ cursor:pointer; } .fz-ct b{ display:block; font-size:1.16rem; line-height:1.25; } .fz-ct p{ margin:3px 0 0; font-size:.78rem; color:var(--fz-soft); line-height:1.45; }
+  .fz-marks{ margin-top:5px; font-size:.7rem; color:var(--fz-acc); }
+  .fz-ans{ display:flex; gap:6px; margin-top:10px; }
+  .fz-ans button{ all:unset; cursor:pointer; flex:1; text-align:center; padding:8px 4px; border-radius:99px; border:1px solid var(--fz-line); font-size:.78rem; color:var(--fz-soft); }
+  .fz-ans button.yes{ background:var(--fz-acc); border-color:var(--fz-acc); color:#fff; font-weight:600; }
+  .fz-ans button.maybe{ background:var(--fz-acc2); border-color:var(--fz-acc2); color:var(--fz-ink); font-weight:600; }
+  .fz-ans button.no{ background:var(--fz-no); border-color:var(--fz-no); color:var(--fz-ink); font-weight:600; }
+  .fz-ans .fz-more{ flex:0 0 38px; padding:8px 0; } .fz-ans .fz-more.on{ background:var(--fz-on); color:var(--fz-acc); }
+  .fz-meta{ border-top:1px dashed var(--fz-line); margin-top:11px; padding-top:9px; display:flex; flex-direction:column; gap:8px; font-size:.76rem; color:var(--fz-soft); }
+  .fz-row{ display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .fz-row select{ border:1px solid var(--fz-line); border-radius:10px; background:#fff; color:var(--fz-acc); font:inherit; font-size:.76rem; padding:5px 8px; }
+  .fz-lv{ display:flex; gap:7px; } .fz-lv button{ all:unset; cursor:pointer; width:17px; height:17px; border-radius:50%; background:var(--fz-line); } .fz-lv button.on{ background:var(--fz-acc); }
+  .fz-w{ display:flex; gap:5px; flex-wrap:wrap; } .fz-w button{ all:unset; cursor:pointer; padding:4px 10px; border-radius:99px; border:1px solid var(--fz-line); font-size:.72rem; }
+  .fz-w button.on{ background:var(--fz-on); border-color:var(--fz-acc2); color:var(--fz-acc); font-weight:600; }
+  .fz-oths{ justify-content:flex-start; } .fz-oth{ opacity:.85; }
+  .fz-add{ all:unset; box-sizing:border-box; cursor:pointer; display:block; width:100%; text-align:center; padding:13px; border:1.5px dashed var(--fz-line); border-radius:16px; color:var(--fz-soft); font-size:.82rem; margin:4px 0 20px; }
+  .fz-lnk{ all:unset; cursor:pointer; color:var(--fz-acc); font-size:.8rem; font-weight:500; align-self:flex-start; margin-top:4px; }
+  .fz-soft{ color:var(--fz-soft); font-size:.78rem; margin:2px 0; line-height:1.45; }
+  .fz-pn{ background:var(--fz-pn); border:1px solid var(--fz-line); border-radius:22px; padding:15px; margin-bottom:12px; box-shadow:0 14px 30px -20px rgba(150,80,100,.35); }
+  .fz-pn h3{ margin:0 0 6px; font-size:1.2rem; color:var(--fz-ink); }
+  .fz-li{ all:unset; box-sizing:border-box; width:100%; display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:.84rem; padding:8px 0; border-bottom:1px dashed var(--fz-line); }
+  .fz-li:last-of-type{ border-bottom:0; } .fz-li small{ display:block; color:var(--fz-soft); font-size:.68rem; }
+  .fz-li > button{ all:unset; cursor:pointer; color:var(--fz-soft); font-size:1.1rem; padding:0 6px; }
+  .fz-lk{ cursor:pointer; } .fz-lk span:last-child{ color:var(--fz-acc); }
+  .fz-in{ box-sizing:border-box; border:1px solid var(--fz-line); border-radius:12px; background:#fff; padding:9px 12px; font:inherit; font-size:.86rem; color:var(--fz-ink); outline:0; width:100%; }
+  .fz-in:focus{ border-color:var(--fz-acc); } textarea.fz-in{ resize:vertical; line-height:1.45; }
+  .fz-addrow{ display:flex; gap:6px; margin-top:8px; } .fz-addrow button{ all:unset; cursor:pointer; width:40px; flex:none; text-align:center; border-radius:12px; background:var(--fz-acc); color:#fff; font-size:1.2rem; line-height:38px; }
+  .fz-btn{ all:unset; box-sizing:border-box; cursor:pointer; display:block; width:100%; text-align:center; padding:13px; border-radius:16px; background:var(--fz-acc); color:#fff; font-weight:600; font-size:.9rem; margin-bottom:12px; }
+  .fz-rand{ text-align:center; background:var(--fz-card); border:1px solid var(--fz-line); border-radius:22px; padding:18px 16px; margin-bottom:12px; display:flex; flex-direction:column; align-items:center; }
+  .fz-rand small{ color:var(--fz-soft); letter-spacing:.15em; text-transform:uppercase; font-size:.64rem; } .fz-rand h2{ margin:6px 0; font-size:1.6rem; line-height:1.2; color:var(--fz-ink); } .fz-rand p{ color:var(--fz-soft); font-size:.82rem; margin:2px 0 6px; } .fz-rand .fz-lnk{ align-self:center; }
+  .fz-mem{ all:unset; box-sizing:border-box; cursor:pointer; display:block; width:100%; padding:11px 12px; border-radius:14px; background:var(--fz-card); border:1px solid var(--fz-line); margin-bottom:7px; }
+  .fz-mem b{ font-size:1.02rem; } .fz-mem small{ display:block; color:var(--fz-soft); font-size:.7rem; } .fz-mem p{ margin:4px 0 0; font-size:.8rem; }
+  /* code */
+  .fz-lock{ margin:26px auto 30px; max-width:320px; padding:26px 22px; border-radius:26px; background:var(--fz-pn); border:1px solid var(--fz-line); box-shadow:0 20px 40px -20px rgba(150,80,100,.4); text-align:center; display:flex; flex-direction:column; align-items:center; gap:10px; }
+  .fz-lock.shake{ animation:fzShake .32s ease; }
+  @keyframes fzShake{ 0%,100%{ transform:translateX(0); } 25%{ transform:translateX(-7px); } 75%{ transform:translateX(7px); } }
+  .fz-lic{ font-size:1.8rem; } .fz-lock h2{ margin:0; font-size:1.9rem; color:var(--fz-ink); } .fz-lock p{ margin:0; color:var(--fz-soft); font-size:.86rem; } .fz-lock small{ color:var(--fz-soft); font-size:.7rem; line-height:1.4; }
+  .fz-dots{ display:flex; gap:12px; margin:6px 0; } .fz-dots i{ width:13px; height:13px; border-radius:50%; border:1.5px solid var(--fz-acc); } .fz-dots i.on{ background:var(--fz-acc); }
+  .fz-err{ color:var(--fz-err) !important; }
+  .fz-pad{ display:grid; grid-template-columns:repeat(3, 64px); gap:10px; margin:6px 0; }
+  .fz-pad button{ all:unset; cursor:pointer; width:64px; height:64px; border-radius:50%; background:#fff; border:1px solid var(--fz-line); color:var(--fz-ink); font-size:1.4rem; display:flex; align-items:center; justify-content:center; -webkit-tap-highlight-color:transparent; }
+  .fz-pad button:active{ background:var(--fz-on); border-color:var(--fz-acc); }
+  /* feuille */
+  .fz-veil{ position:fixed; inset:0; z-index:400; background:rgba(74,44,53,.35); display:flex; align-items:flex-end; justify-content:center; }
+  .fz-sheet{ box-sizing:border-box; width:100%; max-width:560px; max-height:90vh; overflow-y:auto; background:var(--fz-pn); color:var(--fz-ink); border-radius:24px 24px 0 0; padding:18px 18px calc(18px + env(safe-area-inset-bottom)); display:flex; flex-direction:column; gap:6px; font-family:'Poppins', 'Quicksand', sans-serif;
+    --fz-ink:#4a2c35; --fz-soft:#a07b86; --fz-acc:#c76b86; --fz-line:#ecd2d8; --fz-pn:#fff8f6; --fz-err:#c0435f; }
+  .fz-sheet h3{ margin:0 0 4px; font-size:1.4rem; } .fz-sheet label{ font-size:.74rem; color:var(--fz-soft); margin-top:6px; }
+  .fz-foot{ display:flex; align-items:center; gap:8px; margin-top:14px; } .fz-foot span{ flex:1; }
+  .fz-b{ all:unset; cursor:pointer; padding:9px 15px; border-radius:99px; border:1px solid var(--fz-line); font-size:.82rem; color:var(--fz-ink); background:#fff; }
+  .fz-b.p{ background:var(--fz-acc); border-color:var(--fz-acc); color:#fff; font-weight:600; } .fz-b.danger{ color:var(--fz-err); border-color:#f0c4ce; }
+  /* la section dans Relations */
+  .rel-section.fz-entry .rel-section-head span{ font-family:'Gelasio', 'Cormorant Garamond', Georgia, serif; font-style:italic; }
 </style>
 <style id="cnStyle">
 /* ===================== Coloriage par numéros — « Atelier aquarelle » (téléphone) ===================== */
@@ -11683,6 +11776,7 @@ const STRINGS = {
     mood_sad: 'Triste',
     mood_very_sad: 'Très triste',
     mood_stressed: 'Stressée',
+    mood_tired: 'Fatiguée',
     mood_factors_title: 'Ce qui a joué aujourd\'hui',
     mood_factors_title_past: 'Ce qui a joué ce jour-là',
     mood_factor_add: '+ Autre',
@@ -15464,6 +15558,7 @@ const STRINGS = {
     mood_sad: 'Sad',
     mood_very_sad: 'Very sad',
     mood_stressed: 'Stressed',
+    mood_tired: 'Tired',
     mood_factors_title: 'What played a part today',
     mood_factors_title_past: 'What played a part that day',
     mood_factor_add: '+ Other',
@@ -19797,12 +19892,13 @@ const MOODS = [
   { id: 'sad', color: '#375E72' },
   { id: 'very_sad', color: '#374872' },
   { id: 'stressed', color: '#C0685A' },
+  { id: 'tired', color: '#8E86A8' },
 ];
 function moodById(id){ return MOODS.find(m => m.id === id); }
 // ---- Humeur : les fleurs de saison (cerisier, tournesol, dahlia, rose de Noël) ----
 const MOOD_FLORA = {spring:(function(){
-const MC={very_happy:'#377254',happy:'#597237',neutral:'#FFFFFF',empty:'#6F6962',angry:'#723745',sick:'#725237',sad:'#375E72',very_sad:'#374872',stressed:'#C0685A'};
-const LBL={very_happy:'Très heureuse',happy:'Heureuse',neutral:'Neutre',empty:'Vide',angry:'En colère',sick:'Malade',sad:'Triste',very_sad:'Très triste',stressed:'Stressée'};
+const MC={very_happy:'#377254',happy:'#597237',neutral:'#FFFFFF',empty:'#6F6962',angry:'#723745',sick:'#725237',sad:'#375E72',very_sad:'#374872',stressed:'#C0685A',tired:'#8E86A8'};
+const LBL={very_happy:'Très heureuse',happy:'Heureuse',neutral:'Neutre',empty:'Vide',angry:'En colère',sick:'Malade',sad:'Triste',very_sad:'Très triste',stressed:'Stressée',tired:'Fatiguée'};
 const IDS=Object.keys(MC);
 let u=0;const U=p=>p+(u++);
 const mix=(a,b,t)=>{const h=x=>parseInt(x,16);const c=[1,3,5].map(i=>Math.round(h(a.substr(i,2))*(1-t)+h(b.substr(i,2))*t));return '#'+c.map(x=>x.toString(16).padStart(2,'0')).join('');};
@@ -19836,10 +19932,10 @@ function stem(x,y,h,lean,r,kind){const G1='#8AB066',G2='#5E8640';const tx=x+lean
  return def+(kind=='blade'?st+lv:st+lv);}
 function plant(sty,x,y,h,r,id,lean=0){return stem(x,y,h,lean,r,STY[sty].leaf)+`<g transform="translate(${x+lean} ${y-h})">${STY[sty].f(id,r)}</g>`;}
 
-const __P={"very_happy":"#FFC93C","happy":"#FF9A52","neutral":"#EBCFC8","empty":"#BDB3A8","angry":"#D93A4A","sick":"#7DB85A","sad":"#5E9EDB","very_sad":"#7A5FB8","stressed":"#F48FB1"};for(const k in __P){MC[k]=__P[k];}if(typeof PALC!=='undefined'){PALC=MC;}
+const __P={"very_happy":"#FFC93C","happy":"#FF9A52","neutral":"#EBCFC8","empty":"#BDB3A8","angry":"#D93A4A","sick":"#7DB85A","sad":"#5E9EDB","very_sad":"#7A5FB8","stressed":"#F48FB1","tired":"#A99BD6"};for(const k in __P){MC[k]=__P[k];}if(typeof PALC!=='undefined'){PALC=MC;}
 return {plant:(x,y,h,r,id,lean)=>plant('B',x,y,h,r,id,lean||0),head:(id,r)=>STY['B'].f(id,r),color:id=>MC[id]};})(),summer:(function(){
-const MC={very_happy:'#FFD84A',happy:'#FFA94D',neutral:'#FFF6E8',empty:'#D2C4B6',angry:'#E8435A',sick:'#A8C86A',sad:'#7CC6E8',very_sad:'#6A6ACB',stressed:'#FF8FB1'};
-const LBL={very_happy:'Très heureuse',happy:'Heureuse',neutral:'Neutre',empty:'Vide',angry:'En colère',sick:'Malade',sad:'Triste',very_sad:'Très triste',stressed:'Stressée'};
+const MC={very_happy:'#FFD84A',happy:'#FFA94D',neutral:'#FFF6E8',empty:'#D2C4B6',angry:'#E8435A',sick:'#A8C86A',sad:'#7CC6E8',very_sad:'#6A6ACB',stressed:'#FF8FB1',tired:'#B3A6DA'};
+const LBL={very_happy:'Très heureuse',happy:'Heureuse',neutral:'Neutre',empty:'Vide',angry:'En colère',sick:'Malade',sad:'Triste',very_sad:'Très triste',stressed:'Stressée',tired:'Fatiguée'};
 const IDS=Object.keys(MC);
 let u=0;const U=p=>p+(u++);
 const mix=(a,b,t)=>{const h=x=>parseInt(x,16);const c=[1,3,5].map(i=>Math.round(h(a.substr(i,2))*(1-t)+h(b.substr(i,2))*t));return '#'+c.map(x=>x.toString(16).padStart(2,'0')).join('');};
@@ -19875,10 +19971,10 @@ function stem(x,y,h,lean,r,kind){const G1='#8AB066',G2='#5E8640';const tx=x+lean
  return def+(kind=='blade'?st+lv:st+lv);}
 function plant(sty,x,y,h,r,id,lean=0){return stem(x,y,h,lean,r,STY[sty].leaf)+`<g transform="translate(${x+lean} ${y-h})">${STY[sty].f(id,r)}</g>`;}
 
-const __P={"very_happy":"#FFD84A","happy":"#FFA94D","neutral":"#F0CEC0","empty":"#D2C4B6","angry":"#E8435A","sick":"#A8C86A","sad":"#7CC6E8","very_sad":"#6A6ACB","stressed":"#FF8FB1"};for(const k in __P){MC[k]=__P[k];}if(typeof PALC!=='undefined'){PALC=MC;}
+const __P={"very_happy":"#FFD84A","happy":"#FFA94D","neutral":"#F0CEC0","empty":"#D2C4B6","angry":"#E8435A","sick":"#A8C86A","sad":"#7CC6E8","very_sad":"#6A6ACB","stressed":"#FF8FB1","tired":"#B3A6DA"};for(const k in __P){MC[k]=__P[k];}if(typeof PALC!=='undefined'){PALC=MC;}
 return {plant:(x,y,h,r,id,lean)=>plant('A',x,y,h,r,id,lean||0),head:(id,r)=>STY['A'].f(id,r),color:id=>MC[id]};})(),autumn:(function(){
-const MC={very_happy:'#F2A93B',happy:'#E8783A',neutral:'#FBF0DE',empty:'#B8A690',angry:'#A8322E',sick:'#9A9A3E',sad:'#5E86A0',very_sad:'#4A3E6E',stressed:'#C8566A'};
-const LBL={very_happy:'Très heureuse',happy:'Heureuse',neutral:'Neutre',empty:'Vide',angry:'En colère',sick:'Malade',sad:'Triste',very_sad:'Très triste',stressed:'Stressée'};
+const MC={very_happy:'#F2A93B',happy:'#E8783A',neutral:'#FBF0DE',empty:'#B8A690',angry:'#A8322E',sick:'#9A9A3E',sad:'#5E86A0',very_sad:'#4A3E6E',stressed:'#C8566A',tired:'#9A8FB4'};
+const LBL={very_happy:'Très heureuse',happy:'Heureuse',neutral:'Neutre',empty:'Vide',angry:'En colère',sick:'Malade',sad:'Triste',very_sad:'Très triste',stressed:'Stressée',tired:'Fatiguée'};
 const IDS=Object.keys(MC);
 let u=0;const U=p=>p+(u++);
 const mix=(a,b,t)=>{const h=x=>parseInt(x,16);const c=[1,3,5].map(i=>Math.round(h(a.substr(i,2))*(1-t)+h(b.substr(i,2))*t));return '#'+c.map(x=>x.toString(16).padStart(2,'0')).join('');};
@@ -19921,10 +20017,10 @@ function stem(x,y,h,lean,r,kind){const G1='#8AB066',G2='#5E8640';const tx=x+lean
  return def+(kind=='blade'?st+lv:st+lv);}
 function plant(sty,x,y,h,r,id,lean=0){return stem(x,y,h,lean,r,STY[sty].leaf)+`<g transform="translate(${x+lean} ${y-h})">${STY[sty].f(id,r)}</g>`;}
 
-const __P={"very_happy":"#E8A23A","happy":"#D2763A","neutral":"#E6C6B8","empty":"#B09A84","angry":"#9A2E2A","sick":"#8FA05A","sad":"#6E8CA8","very_sad":"#4A2E4E","stressed":"#B8405A"};for(const k in __P){MC[k]=__P[k];}if(typeof PALC!=='undefined'){PALC=MC;}
+const __P={"very_happy":"#E8A23A","happy":"#D2763A","neutral":"#E6C6B8","empty":"#B09A84","angry":"#9A2E2A","sick":"#8FA05A","sad":"#6E8CA8","very_sad":"#4A2E4E","stressed":"#B8405A","tired":"#8F84AE"};for(const k in __P){MC[k]=__P[k];}if(typeof PALC!=='undefined'){PALC=MC;}
 return {plant:(x,y,h,r,id,lean)=>plant('A',x,y,h,r,id,lean||0),head:(id,r)=>STY['A'].f(id,r),color:id=>MC[id]};})(),winter:(function(){
-const MC={very_happy:'#F2C84A',happy:'#E8826A',neutral:'#FFFFFF',empty:'#B8BCC4',angry:'#B8243A',sick:'#7A9A7A',sad:'#7AA8D0',very_sad:'#3A4A7A',stressed:'#D86A8A'};
-const LBL={very_happy:'Très heureuse',happy:'Heureuse',neutral:'Neutre',empty:'Vide',angry:'En colère',sick:'Malade',sad:'Triste',very_sad:'Très triste',stressed:'Stressée'};
+const MC={very_happy:'#F2C84A',happy:'#E8826A',neutral:'#FFFFFF',empty:'#B8BCC4',angry:'#B8243A',sick:'#7A9A7A',sad:'#7AA8D0',very_sad:'#3A4A7A',stressed:'#D86A8A',tired:'#A9B0D0'};
+const LBL={very_happy:'Très heureuse',happy:'Heureuse',neutral:'Neutre',empty:'Vide',angry:'En colère',sick:'Malade',sad:'Triste',very_sad:'Très triste',stressed:'Stressée',tired:'Fatiguée'};
 const IDS=Object.keys(MC);
 let u=0;const U=p=>p+(u++);
 const mix=(a,b,t)=>{const h=x=>parseInt(x,16);const c=[1,3,5].map(i=>Math.round(h(a.substr(i,2))*(1-t)+h(b.substr(i,2))*t));return '#'+c.map(x=>x.toString(16).padStart(2,'0')).join('');};
@@ -19969,7 +20065,7 @@ function stem(x,y,h,lean,r,kind){const G1='#8AB066',G2='#5E8640';const tx=x+lean
  return def+(kind=='blade'?st+lv:st+lv);}
 function plant(sty,x,y,h,r,id,lean=0){return stem(x,y,h,lean,r,STY[sty].leaf)+`<g transform="translate(${x+lean} ${y-h})">${STY[sty].f(id,r)}</g>`;}
 
-const __P={"very_happy":"#F6DE8A","happy":"#F4B8A8","neutral":"#E4CCD2","empty":"#C8CED8","angry":"#C8506A","sick":"#9AB8A8","sad":"#9CC8E8","very_sad":"#6A78B8","stressed":"#E8A8C8"};for(const k in __P){MC[k]=__P[k];}if(typeof PALC!=='undefined'){PALC=MC;}
+const __P={"very_happy":"#F6DE8A","happy":"#F4B8A8","neutral":"#E4CCD2","empty":"#C8CED8","angry":"#C8506A","sick":"#9AB8A8","sad":"#9CC8E8","very_sad":"#6A78B8","stressed":"#E8A8C8","tired":"#B4B8D8"};for(const k in __P){MC[k]=__P[k];}if(typeof PALC!=='undefined'){PALC=MC;}
 return {plant:(x,y,h,r,id,lean)=>plant('A',x,y,h,r,id,lean||0),head:(id,r)=>STY['A'].f(id,r),color:id=>MC[id]};})()};
 const moodGardenScene = (function(){
 
@@ -20734,7 +20830,7 @@ const state = {
   musicSearchQuery: '',
   musicQueue: [],
   musicTab: 'library', musicView: 'tracks', musicGroupFilter: null, musicListenLog: {}, musicSettings: {}, musicStatsPeriod: 'month', musicStatsAnchor: null, musicResumedFrom: 0,
-  learningLang: {}, teacherHistory: {}, gardenPlants: [], gardenSowings: [], gardenBalcony: null, gardenEncPhotos: {}, gardenChat: { msgs: [] }, gardenIdent: [], gardenSettings: {}, gardenDone: {}, gdStack: [], gdIdx: 0, gdTab: 'care', gdJTab: 'chat', diyProgress: {}, diyToolbox: [], diyHome: { rooms: [] }, diyChat: { msgs: [] }, diyIdent: [], dyStack: [], dyJTab: 'chat', cookProgress: {}, cookWorld: {}, cookChat: { msgs: [] }, cookIdent: [], cookLexSeen: [], ckStack: [], ckJTab: 'chat', langEx: null, langReview: null, langSpeak: null, langDict: null, langLessonId: null, langTestResult: null, langShowAllLessons: false, langShowAllPits: false, teacherTab: 'conv', teacherDraft: '', teacherFixDraft: '', teacherLoading: null,
+  learningLang: {}, teacherHistory: {}, fantasy: {}, gardenPlants: [], gardenSowings: [], gardenBalcony: null, gardenEncPhotos: {}, gardenChat: { msgs: [] }, gardenIdent: [], gardenSettings: {}, gardenDone: {}, gdStack: [], gdIdx: 0, gdTab: 'care', gdJTab: 'chat', diyProgress: {}, diyToolbox: [], diyHome: { rooms: [] }, diyChat: { msgs: [] }, diyIdent: [], dyStack: [], dyJTab: 'chat', cookProgress: {}, cookWorld: {}, cookChat: { msgs: [] }, cookIdent: [], cookLexSeen: [], ckStack: [], ckJTab: 'chat', langEx: null, langReview: null, langSpeak: null, langDict: null, langLessonId: null, langTestResult: null, langShowAllLessons: false, langShowAllPits: false, teacherTab: 'conv', teacherDraft: '', teacherFixDraft: '', teacherLoading: null,
   asmrTracks: [], asmrLog: {}, asmrSettings: {}, asmrCurrentId: null, asmrIsPlaying: false, asmrTime: 0, asmrDuration: 0, asmrRowMenu: null, asmrTab: 'files', asmrDetail: null, asmrSort: 'recent', asmrSearch: '', asmrQueue: [], asmrEdit: null, asmrNight: false, asmrNightAwake: false, asmrTimerOpen: false, asmrSleepEnd: null, asmrSleepTotal: 0, asmrFading: false,
   globalSearchQuery: '',
   foodPickerQuery: '',
@@ -22638,7 +22734,7 @@ function svgIcon(name){
 
 /* ---------- ENCRYPTION (Web Crypto API, AES-GCM + PBKDF2) ---------- */
 const PLAINTEXT_KEYS = new Set(['navFav','lockSun','appBuild','lang','darkMode','textSize','appFormats','googleClientId','rates','ratesDate','lastDriveSync','lastGoogleReconnectAttempt','driveDeviceId','driveLastKnownSyncedAt']);
-const SENSITIVE_KEYS = ['poems','gamesPrefs','filmEntries','filmWatchlist','filmOngoing','aiContextNotes','aiContextPrefs','notes','notesTrash','countdownSeen','noteCategories','events','journal','journalCategories','journalFamilies','journalFamiliesCollapsed','lastJournalCategory','moods','moodNotes',
+const SENSITIVE_KEYS = ['fantasy','poems','gamesPrefs','filmEntries','filmWatchlist','filmOngoing','aiContextNotes','aiContextPrefs','notes','notesTrash','countdownSeen','noteCategories','events','journal','journalCategories','journalFamilies','journalFamiliesCollapsed','lastJournalCategory','moods','moodNotes',
   'finTransactions','finRecurring','finPots','finDebts','finSettings','illnesses','symptoms','treatments','allergies','migraines','stressLog',
   'hydration','hydrationGoal','bathroomLog','periodDays','sleepLog','pendingSleepStart','height','weightLog','goalWeight',
   'activityLog','foodLog','relationInfo','personalInfo','contacts','recipes','recipeMeta','mealPlan','foodFavorites','foodHabitTracker','fitnessLevel','trainingGoal',
@@ -41187,6 +41283,7 @@ window.addEventListener('popstate', async function(){
   if(state.viewingPhoto){ closeLightbox(); return; }
   if(typeof PM !== 'undefined' && PM.onBack()) return;
   if(typeof CN !== 'undefined' && CN.onBack()) return;
+  if(state.screen === 'relationFantasy' && typeof FZ !== 'undefined' && FZ.sheet){ FZ.sheet = null; render(); return; }
   if(state.bjRules){ state.bjRules = false; render(); return; }
   if(state.pkRules){ state.pkRules = false; render(); return; }
   if(state.tcgOpen || state.tcgAdd || state.tcgCardView || state.tcgSet){ state.tcgOpen = null; state.tcgAdd = null; state.tcgCardView = null; state.tcgSet = false; render(); return; }
@@ -41241,7 +41338,7 @@ window.addEventListener('popstate', async function(){
 // Number of this version of the app. If a newer one has already been opened on this phone, this
 // copy is an old file (an old download, an old home-screen shortcut…): it is blocked so that its
 // older screens cannot write over the data the new version organises differently.
-const APP_BUILD = 278;
+const APP_BUILD = 279;
 function renderOutdatedApp(seen){
   document.getElementById('app').innerHTML = `
     <div class="outdated-app">
@@ -41413,6 +41510,7 @@ async function loadEncryptedAppData(){
   state.cookChat = (await storageGet('cookChat')) || { msgs: [] };
   state.cookIdent = (await storageGet('cookIdent')) || [];
   state.cookLexSeen = (await storageGet('cookLexSeen')) || [];
+  state.fantasy = (await storageGet('fantasy')) || {};
   const savedRecipes = (await storageGet('recipes')) || [];
   const recipesNeedMigration = savedRecipes.some(r => !Array.isArray(r.folderIds) || !Array.isArray(r.categories));
   state.recipes = migrateRecipeCategories(migrateRecipeFolderIds(savedRecipes));
@@ -47448,7 +47546,7 @@ function breakupStatus(){
 // Vrai si une rupture du partenaire choisi couvre la date (aujourd'hui par défaut) : les autres jours restent « à deux ».
 function breakupActive(iso){
   const d = iso || todayISO();
-  return relPartnerBreakups(state.relationInfo).some(b => b.start && d >= b.start && (!b.end || d <= b.end));
+  return relPartnerBreakups(state.relationInfo).some(b => b.start && !b.day && d >= b.start && (!b.end || d <= b.end));
 }
 function brkFmt(iso){ return iso ? formatDateDisplay(iso) : ''; }
 function renderRelationBreakup(){
@@ -47459,10 +47557,13 @@ function renderRelationBreakup(){
   const t = todayISO();
   const form = (b) => `
     <div style="margin-top:8px">
-      <label class="sky-since-label">${brkT('Début', 'Start')}</label>
+      <label class="brk-day"><input type="checkbox" id="brkDay" ${b && b.day ? 'checked' : ''} onchange="brkDayToggle(this.checked)"> <span><b>${brkT('Journée uniquement', 'Just one day')}</b><small>${brkT('Une rupture d’un jour : elle reste dans l’historique mais ne change rien au Journal.', 'A one-day break-up: kept in the history, the Journal is not affected.')}</small></span></label>
+      <label class="sky-since-label" id="brkStartLbl">${b && b.day ? brkT('Jour', 'Day') : brkT('Début', 'Start')}</label>
       <input type="date" id="brkStart" class="cloud-client-input" value="${(b && b.start) || t}">
+      <div id="brkEndBox" style="${b && b.day ? 'display:none' : ''}">
       <label class="sky-since-label" style="margin-top:8px;display:block">${brkT('Fin (facultative)', 'End (optional)')}</label>
-      <input type="date" id="brkEnd" class="cloud-client-input" value="${(b && b.end) || ''}">
+      <input type="date" id="brkEnd" class="cloud-client-input" value="${(b && !b.day && b.end) || ''}">
+      </div>
       <label class="sky-since-label" style="margin-top:8px;display:block">${brkT('Note (facultative)', 'Note (optional)')}</label>
       <input type="text" id="brkNote" class="cloud-client-input" value="${escapeAttr((b && b.note) || '')}">
       <div class="rel-empty" style="margin-top:8px">${brkT('Pendant cette période, le Journal ne propose plus que « Moi ». Sans date de fin, la relation passe dans « Relations passées ».', 'During this period, the Journal only offers “Me”. Without an end date, the relationship moves to “Past relationships”.')}</div>
@@ -47472,8 +47573,8 @@ function renderRelationBreakup(){
       </div>
     </div>`;
   const row = (b) => {
-    const cur = b.start <= t && (!b.end || b.end >= t);
-    const lbl = b.end ? brkT('Du ' + brkFmt(b.start) + ' au ' + brkFmt(b.end), 'From ' + brkFmt(b.start) + ' to ' + brkFmt(b.end))
+    const cur = !b.day && b.start <= t && (!b.end || b.end >= t);
+    const lbl = b.day ? brkT('Le ' + brkFmt(b.start) + ' · journée uniquement', brkFmt(b.start) + ' · just one day') : b.end ? brkT('Du ' + brkFmt(b.start) + ' au ' + brkFmt(b.end), 'From ' + brkFmt(b.start) + ' to ' + brkFmt(b.end))
       : b.start > t ? brkT('Prévue le ' + brkFmt(b.start), 'Planned for ' + brkFmt(b.start)) : brkT('Depuis le ' + brkFmt(b.start), 'Since ' + brkFmt(b.start));
     if(editing === b.id) return `<div class="brk-row">${form(b)}</div>`;
     return `<div class="brk-row ${cur ? 'cur' : ''}"><b>${lbl}</b>${b.note ? `<small>${escapeHtml(b.note)}</small>` : ''}
@@ -47492,19 +47593,23 @@ function renderRelationBreakup(){
     </div>`;
 }
 function openBreakupForm(id){ state.relationBreakupEditing = id || true; render(); }
+function brkDayToggle(on){ const e = document.getElementById('brkEndBox'), l = document.getElementById('brkStartLbl'); if(e) e.style.display = on ? 'none' : ''; if(l) l.textContent = on ? brkT('Jour', 'Day') : brkT('Début', 'Start'); }
+window.brkDayToggle = brkDayToggle;
 function cancelBreakupForm(){ state.relationBreakupEditing = false; render(); }
 async function saveBreakup(id){
   const start = (document.getElementById('brkStart') || {}).value || '';
   const end = (document.getElementById('brkEnd') || {}).value || '';
   const note = ((document.getElementById('brkNote') || {}).value || '').trim();
+  const day = !!(document.getElementById('brkDay') || {}).checked;
   if(!start){ alert(brkT('Indique une date de début.', 'Please enter a start date.')); return; }
-  if(end && end < start){ alert(brkT('La date de fin doit être après la date de début.', 'The end date must be after the start date.')); return; }
+  if(!day && end && end < start){ alert(brkT('La date de fin doit être après la date de début.', 'The end date must be after the start date.')); return; }
   if(!state.relationInfo) state.relationInfo = {};
   const info = state.relationInfo;
   if(!Array.isArray(info.breakups)) info.breakups = [];
   let b = id ? info.breakups.find(x => x.id === id) : null;
   if(!b){ b = { id: 'rb' + Date.now().toString(36) }; info.breakups.push(b); }
-  Object.assign(b, { start, end, note });
+  Object.assign(b, { start, end: day ? start : end, note });
+  if(day) b.day = true; else delete b.day;
   state.relationBreakupEditing = false;
   await storageSet('relationInfo', info);
   triggerAutoSync();
@@ -47555,7 +47660,7 @@ function relAllPartners(){ return [relPack()].concat(relOthers()); }
 function relPartnerLabel(p){ return (p && (p.journalPartnerName || p.partnerName)) || tr('relation_name_placeholder'); }
 function relPartnerColor(p, i){ return (p && p.partnerColor) || REL_PARTNER_COLORS[(i || 0) % REL_PARTNER_COLORS.length]; }
 function relPartnerBreakups(p){ return (p && Array.isArray(p.breakups)) ? p.breakups : []; }
-function relPartnerTogether(p, iso){ return !relPartnerBreakups(p).some(b => b.start && iso >= b.start && (!b.end || iso <= b.end)); }
+function relPartnerTogether(p, iso){ return !relPartnerBreakups(p).some(b => b.start && !b.day && iso >= b.start && (!b.end || iso <= b.end)); }
 function relPartnerIsPast(p){ const t = todayISO(); return !relPartnerTogether(p, t) && relPartnerBreakups(p).some(b => b.start && b.start <= t && !b.end); }
 async function saveRelPartners(){ await storageSet('relationInfo', state.relationInfo); triggerAutoSync(); }
 async function switchRelationPartner(id){
@@ -47614,6 +47719,7 @@ function renderRelPartnerChips(){
     ${active.map((p, i) => `<button type="button" class="rp-chip ${p.id === cur ? 'on' : ''}" onclick="switchRelationPartner('${p.id}')"><i style="background:${relPartnerColor(p, i)}"></i>${escapeHtml(relPartnerLabel(p))}</button>`).join('')}
     <button type="button" class="rp-chip add" onclick="addRelationPartner()" aria-label="${rpT('Ajouter une relation', 'Add a partner')}">+</button>
     ${past.length ? `<div class="rp-past">${rpT('Relations passées :', 'Past relationships:')} ${past.map(p => `<button type="button" onclick="switchRelationPartner('${p.id}')">${escapeHtml(relPartnerLabel(p))}</button>`).join('')}</div>` : ''}
+    ${relPartnerIsPast(relPack()) ? (() => { const ob = relPartnerBreakups(relPack()).filter(x => !x.day && x.start && !x.end).sort((x, y) => y.start.localeCompare(x.start))[0]; return ob ? `<div class="rp-pastnote">${rpT('Relation passée depuis le ', 'Past relationship since ')}${brkFmt(ob.start)}<button type="button" onclick="endBreakupNow('${ob.id}')">${rpT('Nous nous sommes remis ensemble', 'We got back together')}</button></div>` : ''; })() : ''}
   </div>`;
 }
 // Journal : une entrée « ensemble » ou au nom d'un partenaire appartient à ce partenaire.
@@ -51917,6 +52023,7 @@ async function buildBackupPayload(noAudio){
     gardenPlants: state.gardenPlants, gardenSowings: state.gardenSowings, gardenBalcony: state.gardenBalcony, gardenEncPhotos: state.gardenEncPhotos, gardenChat: state.gardenChat, gardenIdent: state.gardenIdent, gardenSettings: state.gardenSettings, gardenDone: state.gardenDone,
     diyProgress: state.diyProgress, diyToolbox: state.diyToolbox, diyHome: state.diyHome, diyChat: state.diyChat, diyIdent: state.diyIdent,
     cookProgress: state.cookProgress, cookWorld: state.cookWorld, cookChat: state.cookChat, cookIdent: state.cookIdent, cookLexSeen: state.cookLexSeen,
+    fantasy: state.fantasy,
   };
 }
 
@@ -52706,6 +52813,7 @@ async function driveRestoreBackup(){
     state.cookChat = (data.cookChat && typeof data.cookChat === 'object') ? data.cookChat : { msgs: [] };
     state.cookIdent = Array.isArray(data.cookIdent) ? data.cookIdent : [];
     state.cookLexSeen = Array.isArray(data.cookLexSeen) ? data.cookLexSeen : [];
+    state.fantasy = (data.fantasy && typeof data.fantasy === 'object' && !Array.isArray(data.fantasy)) ? data.fantasy : {};
     state.shoppingList = data.shoppingList || [];
     state.shoppingTemplates = data.shoppingTemplates || [];
     state.shoppingLists = Array.isArray(data.shoppingLists) ? data.shoppingLists : [{ id: 'main', name: '' }];
@@ -52812,7 +52920,7 @@ async function driveRestoreBackup(){
     await storageSet('asmrSettings', state.asmrSettings);
     await storageSet('learningLang', state.learningLang);
     await storageSet('teacherHistory', state.teacherHistory);
-    for(const k of ['gardenPlants', 'gardenSowings', 'gardenBalcony', 'gardenEncPhotos', 'gardenChat', 'gardenIdent', 'gardenSettings', 'gardenDone', 'diyProgress', 'diyToolbox', 'diyHome', 'diyChat', 'diyIdent', 'cookProgress', 'cookWorld', 'cookChat', 'cookIdent', 'cookLexSeen']) await storageSet(k, state[k]);
+    for(const k of ['gardenPlants', 'gardenSowings', 'gardenBalcony', 'gardenEncPhotos', 'gardenChat', 'gardenIdent', 'gardenSettings', 'gardenDone', 'diyProgress', 'diyToolbox', 'diyHome', 'diyChat', 'diyIdent', 'cookProgress', 'cookWorld', 'cookChat', 'cookIdent', 'cookLexSeen', 'fantasy']) await storageSet(k, state[k]);
     await storageSet('shoppingList', state.shoppingList);
     await storageSet('shoppingTemplates', state.shoppingTemplates);
     await storageSet('shoppingLists', state.shoppingLists);
@@ -53410,6 +53518,7 @@ async function exportData(lite){
     gardenPlants: state.gardenPlants, gardenSowings: state.gardenSowings, gardenBalcony: state.gardenBalcony, gardenEncPhotos: state.gardenEncPhotos, gardenChat: state.gardenChat, gardenIdent: state.gardenIdent, gardenSettings: state.gardenSettings, gardenDone: state.gardenDone,
     diyProgress: state.diyProgress, diyToolbox: state.diyToolbox, diyHome: state.diyHome, diyChat: state.diyChat, diyIdent: state.diyIdent,
     cookProgress: state.cookProgress, cookWorld: state.cookWorld, cookChat: state.cookChat, cookIdent: state.cookIdent, cookLexSeen: state.cookLexSeen,
+    fantasy: state.fantasy,
   };
   const encrypted = await encryptBackupPayload(payload);
   const blob = new Blob([encrypted], { type: 'text/plain' });
@@ -53921,7 +54030,7 @@ async function importBackupDataFile(file){
     if(data.learningLang && typeof data.learningLang === 'object'){ state.learningLang = data.learningLang; await storageSet('learningLang', state.learningLang); }
     if(data.teacherHistory && typeof data.teacherHistory === 'object'){ state.teacherHistory = data.teacherHistory; await storageSet('teacherHistory', state.teacherHistory); }
     for(const k of ['gardenPlants', 'gardenSowings', 'gardenIdent', 'diyToolbox', 'diyIdent', 'cookIdent', 'cookLexSeen']) if(Array.isArray(data[k])){ state[k] = data[k]; await storageSet(k, state[k]); }
-    for(const k of ['gardenBalcony', 'gardenEncPhotos', 'gardenChat', 'gardenSettings', 'gardenDone', 'diyProgress', 'diyHome', 'diyChat', 'cookProgress', 'cookWorld', 'cookChat']) if(data[k] && typeof data[k] === 'object'){ state[k] = data[k]; await storageSet(k, state[k]); }
+    for(const k of ['gardenBalcony', 'gardenEncPhotos', 'gardenChat', 'gardenSettings', 'gardenDone', 'diyProgress', 'diyHome', 'diyChat', 'cookProgress', 'cookWorld', 'cookChat', 'fantasy']) if(data[k] && typeof data[k] === 'object'){ state[k] = data[k]; await storageSet(k, state[k]); }
     if(data.dismissedReminders && typeof data.dismissedReminders === 'object'){
       state.dismissedReminders = data.dismissedReminders;
       await storageSet('dismissedReminders', state.dismissedReminders);
@@ -85225,6 +85334,454 @@ function relationFactSectionLabel(f){
 // The sizes have their own small form (the free list below it stays for anything else).
 const RELATION_SIZE_FIELDS = ['top', 'bottom', 'shoes', 'ring'];
 const RELATION_WISH_TYPES = ['film', 'travel', 'recipe', 'activity', 'other'];
+/* Onglet « Fantasme » (Relations) — idées de départ. Toutes modifiables ou supprimables depuis l'application.
+   [thème, titre, description, où] — où : 'r' en vrai, 'd' à distance, 'rd' les deux. */
+const FZ_THEMES = [
+  ['rom', 'Romantique & tendresse', 'Romance & tenderness'], ['lieu', 'Lieux', 'Places'], ['sens', 'Ambiance & sens', 'Mood & senses'], ['tenue', 'Tenues', 'Outfits'],
+  ['role', 'Jeux de rôle', 'Role play'], ['jeu', 'Jeux & défis', 'Games & dares'], ['dom', 'Douce domination', 'Gentle domination'], ['dist', 'À distance', 'Long distance'],
+  ['dire', 'Se dire les choses', 'Talking about it'], ['acc', 'Accessoires', 'Accessories'], ['aud', 'Un peu d’audace', 'A little daring'], ['loin', 'Plus loin, à discuter', 'Further, to discuss'],
+];
+const FZ_BUILTIN = [
+  // Romantique & tendresse
+  ['rom', 'Soirée aux chandelles', 'Bougies partout, dîner à deux, téléphones éteints.', 'r'],
+  ['rom', 'Bain à deux', 'Mousse, bougies, musique douce et tout le temps du monde.', 'r'],
+  ['rom', 'Massage complet', 'Un long massage aux huiles, sans aucune urgence.', 'r'],
+  ['rom', 'Réveil tout en douceur', 'Être réveillée par des caresses et des baisers.', 'r'],
+  ['rom', 'Week-end surprise', 'Partir sans savoir où, valise préparée par l’autre.', 'r'],
+  ['rom', 'Slow dans le salon', 'Lumière tamisée, une chanson, danser serrés.', 'r'],
+  ['rom', 'Lettre lue à voix haute', 'Écrire ce qu’on aime chez l’autre et le lui lire.', 'rd'],
+  ['rom', 'Petit-déjeuner au lit', 'Le temps de traîner sous la couette toute la matinée.', 'r'],
+  ['rom', 'Nuit à la belle étoile', 'Un plaid, les étoiles, se serrer pour avoir chaud.', 'r'],
+  ['rom', 'Prendre tout son temps', 'Une soirée entière où rien ne presse.', 'r'],
+  ['rom', 'Douche à deux', 'Se laver l’un l’autre, tendrement.', 'r'],
+  ['rom', 'Câlins sans fin', 'Des heures de tendresse, peau contre peau.', 'r'],
+  ['rom', 'Se regarder dans les yeux', 'Rester longtemps les yeux dans les yeux, sans parler.', 'rd'],
+  ['rom', 'Recréer notre premier baiser', 'Retrouver le lieu ou l’ambiance du tout début.', 'r'],
+  ['rom', 'Pique-nique sensuel', 'Fruits, chocolat, nourrir l’autre à la main.', 'r'],
+  ['rom', 'S’endormir l’un contre l’autre', 'Sans réveil le lendemain.', 'r'],
+  // Lieux
+  ['lieu', 'Une nuit à l’hôtel', 'Changer de décor, room service, peignoirs.', 'r'],
+  ['lieu', 'Dans un jacuzzi', 'Bulles, eau chaude, lumière tamisée.', 'r'],
+  ['lieu', 'En pleine nature', 'Une clairière à l’abri des regards, un plaid.', 'r'],
+  ['lieu', 'Un train de nuit', 'Une couchette, le paysage qui défile.', 'r'],
+  ['lieu', 'Une cabane dans les arbres', 'Perchés, isolés, juste vous deux.', 'r'],
+  ['lieu', 'Au bord de la mer, la nuit', 'Le bruit des vagues, une plage déserte.', 'r'],
+  ['lieu', 'Dans la voiture', 'Un parking tranquille, les vitres embuées.', 'r'],
+  ['lieu', 'Une autre pièce de la maison', 'Sortir de la chambre : la cuisine, le canapé, le bureau…', 'r'],
+  ['lieu', 'Un sauna ou un spa privatif', 'Chaleur, vapeur, détente.', 'r'],
+  ['lieu', 'Un chalet à la montagne', 'Feu de cheminée, neige dehors.', 'r'],
+  ['lieu', 'Une chambre avec miroir', 'Se voir ensemble.', 'r'],
+  ['lieu', 'En voyage, à l’étranger', 'Une ville où personne ne vous connaît.', 'r'],
+  ['lieu', 'Sous la pluie', 'Un orage d’été, trempés tous les deux.', 'r'],
+  ['lieu', 'Une piscine la nuit', 'L’eau, la nuit, rien que vous.', 'r'],
+  // Ambiance & sens
+  ['sens', 'Bandeau sur les yeux', 'Ne rien voir, tout ressentir.', 'r'],
+  ['sens', 'Chaud et froid', 'Un glaçon, puis un souffle chaud.', 'r'],
+  ['sens', 'Caresses avec une plume', 'Effleurer la peau, lentement.', 'r'],
+  ['sens', 'Huiles parfumées', 'Une odeur choisie ensemble, la peau qui glisse.', 'r'],
+  ['sens', 'Playlist spéciale', 'Une musique choisie pour ce moment.', 'rd'],
+  ['sens', 'Gourmandises sur la peau', 'Chocolat, chantilly, fruits…', 'r'],
+  ['sens', 'Uniquement à la lumière des bougies', 'Ombres et lueurs.', 'r'],
+  ['sens', 'Dans le noir complet', 'Se découvrir seulement au toucher.', 'r'],
+  ['sens', 'Mots doux murmurés', 'Tout se dire à l’oreille.', 'rd'],
+  ['sens', 'Draps en satin', 'Changer la texture, le toucher.', 'r'],
+  ['sens', 'Un parfum nouveau', 'Un parfum réservé à ces moments-là.', 'r'],
+  ['sens', 'Tout au ralenti', 'Chaque geste deux fois plus lent.', 'r'],
+  ['sens', 'Les mains seulement', 'Une soirée faite uniquement de caresses.', 'r'],
+  ['sens', 'Juste des baisers', 'Partout, longtemps, rien d’autre.', 'r'],
+  ['sens', 'Massage des pieds à la tête', 'Sans oublier un seul endroit.', 'r'],
+  // Tenues
+  ['tenue', 'Lingerie choisie par l’autre', 'Le laisser choisir, la porter pour lui.', 'rd'],
+  ['tenue', 'Lingerie surprise', 'Dévoilée seulement à la fin de la soirée.', 'rd'],
+  ['tenue', 'Talons hauts', 'Et seulement ça…', 'r'],
+  ['tenue', 'Sa chemise à lui', 'Rien d’autre que sa chemise.', 'r'],
+  ['tenue', 'Costume ou tenue habillée', 'Le voir (ou se voir) très élégant.', 'r'],
+  ['tenue', 'Déguisement', 'Un personnage, une époque, un thème.', 'r'],
+  ['tenue', 'Uniforme', 'Infirmière, pilote, policier·ère, serveur·se…', 'r'],
+  ['tenue', 'Bas et porte-jarretelles', 'Un classique.', 'rd'],
+  ['tenue', 'Un nouveau style', 'Changer de look le temps d’une soirée.', 'r'],
+  ['tenue', 'Perruque', 'Devenir quelqu’un d’autre.', 'r'],
+  ['tenue', 'Body ou nuisette en satin', 'Douceur et transparence.', 'rd'],
+  ['tenue', 'Tenue en cuir ou vinyle', 'Pour une soirée plus audacieuse.', 'r'],
+  // Jeux de rôle
+  ['role', 'Deux inconnus dans un bar', 'Se rencontrer « pour la première fois », se séduire.', 'r'],
+  ['role', 'Premier rendez-vous rejoué', 'Revivre la nervosité du début.', 'r'],
+  ['role', 'Photographe et modèle', 'Poses, regards, séance photo.', 'r'],
+  ['role', 'Masseur·se et client·e', 'Un massage qui devient autre chose.', 'r'],
+  ['role', 'Personnage de film ou de série', 'Jouer une scène qui vous a marqués.', 'r'],
+  ['role', 'Personnage de jeu vidéo', 'Un cosplay pour l’occasion.', 'r'],
+  ['role', 'Docteur et patient·e', 'Une consultation très particulière.', 'r'],
+  ['role', 'Patron·ne et assistant·e', 'Rester tard au bureau.', 'r'],
+  ['role', 'Réceptionniste d’hôtel', 'Un client très exigeant.', 'r'],
+  ['role', 'Rencontre en voyage', 'Deux voyageurs qui se croisent.', 'r'],
+  ['role', 'Le ou la séducteur·rice', 'L’un des deux mène tout le jeu de séduction.', 'r'],
+  ['role', 'Personnages historiques', 'Une autre époque, d’autres manières.', 'r'],
+  ['role', 'Super-héros ou héroïne', 'Avec ou sans cape.', 'r'],
+  // Jeux & défis
+  ['jeu', 'Action ou vérité', 'Version pour adultes.', 'rd'],
+  ['jeu', 'Dés coquins', 'Un dé pour l’action, un pour l’endroit.', 'r'],
+  ['jeu', 'Strip-poker', 'Ou n’importe quel jeu de cartes.', 'r'],
+  ['jeu', 'Interdiction de toucher', 'Regarder, mais ne pas toucher… le plus longtemps possible.', 'r'],
+  ['jeu', 'Séduction par messages', 'Toute la journée, avant de se retrouver.', 'd'],
+  ['jeu', 'Compte à rebours', 'Une minute par caresse, sans dépasser.', 'r'],
+  ['jeu', 'Cartes à tirer', 'Chaque carte, une envie à réaliser.', 'r'],
+  ['jeu', 'Le jeu du silence', 'Interdiction de faire le moindre bruit.', 'r'],
+  ['jeu', 'Deviner où est la caresse', 'Les yeux bandés.', 'r'],
+  ['jeu', 'Pari avec gage', 'Le perdant exauce un souhait.', 'rd'],
+  ['jeu', 'Chasse au trésor', 'Des indices partout, une surprise au bout.', 'r'],
+  ['jeu', 'Roue des envies', 'Tourner une roue pour décider de la soirée.', 'r'],
+  // Douce domination
+  ['dom', 'Guider l’autre', 'Lui dire exactement quoi faire.', 'rd'],
+  ['dom', 'Être guidée', 'Se laisser diriger.', 'rd'],
+  ['dom', 'Foulard aux poignets', 'Attachés tout en douceur.', 'r'],
+  ['dom', 'Prendre le contrôle de la soirée', 'L’un décide de tout, du début à la fin.', 'r'],
+  ['dom', 'Menottes en fourrure', 'Un classique tout doux.', 'r'],
+  ['dom', 'Petite fessée', 'Légère, et seulement si les deux en ont envie.', 'r'],
+  ['dom', 'Faire attendre', 'Retarder, encore et encore.', 'rd'],
+  ['dom', 'Règles du jeu', 'Des règles fixées à l’avance, avec un mot de sécurité.', 'rd'],
+  ['dom', 'Tirer doucement les cheveux', 'Sans jamais faire mal.', 'r'],
+  ['dom', 'Être à genoux', 'Ou faire mettre l’autre à genoux.', 'r'],
+  ['dom', 'Inverser les rôles', 'Celle ou celui qui mène d’habitude se laisse faire.', 'r'],
+  // À distance
+  ['dist', 'Appel vidéo sensuel', 'Se voir, se parler, se désirer.', 'd'],
+  ['dist', 'Messages sensuels', 'Des mots de plus en plus osés au fil de la journée.', 'd'],
+  ['dist', 'Photos suggestives', 'Juste ce qu’il faut, sans montrer le visage si tu préfères.', 'd'],
+  ['dist', 'Lettre sensuelle', 'Une vraie lettre, par la poste.', 'd'],
+  ['dist', 'Rendez-vous virtuel à la même heure', 'Chacun chez soi, mais ensemble.', 'd'],
+  ['dist', 'Jouet connecté', 'Contrôlé par l’autre, à distance.', 'd'],
+  ['dist', 'Note vocale', 'Ta voix, juste pour lui.', 'd'],
+  ['dist', 'Lui envoyer une tenue', 'Qu’il ou elle portera à votre prochain appel.', 'd'],
+  ['dist', 'Raconter ce qu’on fera au retour', 'Dans les moindres détails.', 'd'],
+  ['dist', 'Film regardé ensemble', 'Lancé en même temps, chacun chez soi.', 'd'],
+  ['dist', 'Défi de la journée', 'Un petit défi coquin à relever avant le soir.', 'd'],
+  ['dist', 'Colis surprise', 'Un objet et une consigne à ouvrir pendant l’appel.', 'd'],
+  ['dist', 'Écrire une histoire à deux', 'Une phrase chacun, à tour de rôle.', 'd'],
+  ['dist', 'Compte à rebours des retrouvailles', 'Une envie par jour jusqu’au jour J.', 'd'],
+  // Se dire les choses
+  ['dire', 'Raconter un fantasme', 'Le dire à voix haute, sans jugement.', 'rd'],
+  ['dire', 'Lire une histoire érotique ensemble', 'À voix haute, chacun son tour.', 'rd'],
+  ['dire', 'Écrire un scénario à deux', 'Et le jouer plus tard.', 'rd'],
+  ['dire', 'Dire ce qu’on aime le plus', 'Ce que l’autre fait et qu’on adore.', 'rd'],
+  ['dire', 'Partager une envie nouvelle', 'Quelque chose jamais osé dire.', 'rd'],
+  ['dire', 'Regarder un film sensuel ensemble', 'Et en parler après.', 'rd'],
+  ['dire', 'Faire la liste oui · peut-être · non', 'Ensemble, honnêtement.', 'rd'],
+  ['dire', 'Parler pendant', 'Se dire ce qu’on ressent sur le moment.', 'rd'],
+  ['dire', 'Débrief tendre', 'Après, se dire ce qu’on a aimé.', 'rd'],
+  ['dire', 'Se faire des compliments', 'Sur le corps de l’autre, sans retenue.', 'rd'],
+  // Accessoires
+  ['acc', 'Jouet pour deux', 'Le choisir ensemble.', 'r'],
+  ['acc', 'Huile ou bougie de massage', 'Une bougie qui devient huile chaude.', 'r'],
+  ['acc', 'Bandeau en satin', 'Pour les yeux.', 'r'],
+  ['acc', 'Menottes douces', 'Ou rubans.', 'r'],
+  ['acc', 'Plumeau', 'Pour les frissons.', 'r'],
+  ['acc', 'Cordes douces', 'Pour des liens tout en douceur.', 'r'],
+  ['acc', 'Jeu de cartes coquin', 'Pour pimenter une soirée.', 'r'],
+  ['acc', 'Lubrifiant parfumé', 'Pour plus de douceur.', 'r'],
+  ['acc', 'Coussin de positionnement', 'Pour le confort.', 'r'],
+  ['acc', 'Lingerie comestible', 'Pour le côté gourmand.', 'r'],
+  // Un peu d'audace
+  ['aud', 'Lingerie sous une tenue de soirée', 'Lui seul le sait.', 'r'],
+  ['aud', 'Se séduire discrètement en public', 'Regards, mots glissés à l’oreille, caresse sous la table.', 'r'],
+  ['aud', 'Baiser passionné en public', 'Sans s’occuper des autres.', 'r'],
+  ['aud', 'Sans sous-vêtements', 'Le dire à l’autre au début de la soirée.', 'r'],
+  ['aud', 'S’éclipser pendant une soirée', 'Disparaître un moment, revenir comme si de rien n’était.', 'r'],
+  ['aud', 'Cabine d’essayage', 'Juste un baiser… ou un peu plus, en restant dans la loi.', 'r'],
+  ['aud', 'Message osé en plein dîner', 'Lu discrètement sous la table.', 'r'],
+  ['aud', 'Danse sensuelle', 'Pour lui, rien que pour lui.', 'r'],
+  ['aud', 'Photos ou vidéo souvenir', 'Rien que pour vous deux, bien rangées.', 'r'],
+  // Plus loin, à discuter
+  ['loin', 'Être regardé·e', 'Savoir que quelqu’un regarde.', 'r'],
+  ['loin', 'Regarder', 'Être spectatrice.', 'r'],
+  ['loin', 'Plan à trois', 'Avec une autre personne, à définir ensemble.', 'r'],
+  ['loin', 'Club ou soirée libertine', 'Juste pour l’ambiance, ou plus.', 'r'],
+  ['loin', 'Échangisme', 'Avec un autre couple.', 'r'],
+  ['loin', 'Bondage', 'Des liens plus élaborés.', 'r'],
+  ['loin', 'Domination plus marquée', 'Un rôle très assumé, avec des règles claires.', 'r'],
+  ['loin', 'Jeux d’impact', 'Plus qu’une petite fessée.', 'r'],
+  ['loin', 'Soirée avec des inconnus', 'Pour se faire désirer, sans aller plus loin.', 'r'],
+  ['loin', 'Tous les trois', 'Avec les personnes de ta vie, si tout le monde le souhaite.', 'r'],
+  ['loin', 'Jouer un rôle très osé', 'Un scénario plus intense.', 'r'],
+  ['loin', 'Cire de bougie', 'Bougie spéciale basse température.', 'r'],
+  ['loin', 'Jeux de pouvoir prolongés', 'Sur toute une journée ou un week-end.', 'rd'],
+  ['loin', 'Filmer pour nous', 'Une vidéo rien que pour vous, puis effacée.', 'r'],
+  ['loin', 'Fantasme partagé avec un autre couple', 'En parler, sans forcément le faire.', 'r'],
+  ['loin', 'Mon idée la plus folle', 'À écrire toi-même.', 'rd'],
+];
+
+/* ===================== Relations → « Fantasme » (ambiance Boudoir rose poudré) =====================
+   Même code à 4 chiffres et mêmes réponses que sur l'ordinateur (synchronisés, chiffrés comme le reste).
+   Seule l'empreinte du code est gardée. Quitter l'écran ou mettre l'application en arrière-plan reverrouille.
+   state.fantasy : meta { pin:{h,s,at}, inspi:{t,at} } · edits { id:{t,d,th,w,del,at} } · custom [{id,th,t,d,w}]
+   ans { 'pid|id':{a,lv,them,st,at} } · limits [{id,text}] · agree [{id,pid,text,date}] · safe { pid:{t,at} } · memories [{id,fid,pid,date,text,again}] */
+const FZ = { open: false, err: '', step: null, first: '', pin: '', tab: 'book', th: 'all', q: '', f: '', sheet: null, rand: null, open1: null };
+const FZ_ST = [['', '—', '—'], ['keep', 'à garder pour moi', 'keep to myself'], ['propose', 'à proposer', 'to suggest'], ['talked', 'déjà évoqué', 'talked about'], ['done', 'réalisé', 'done'], ['nope', 'finalement non', 'finally no']];
+const FZ_A = [['yes', 'Oui', 'Yes'], ['maybe', 'Peut-être', 'Maybe'], ['no', 'Non', 'No']];
+function fzT(fr, en){ return state.lang === 'en' ? en : fr; }
+const fzObj = v => !!v && typeof v === 'object' && !Array.isArray(v);
+const fzSlug = s => 'b_' + gdNorm(s).replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 40);
+function fzD(){
+  const f = fzObj(state.fantasy) ? state.fantasy : (state.fantasy = {});
+  ['meta', 'edits', 'ans', 'safe'].forEach(k => { if(!fzObj(f[k])) f[k] = {}; });
+  ['custom', 'limits', 'agree', 'memories'].forEach(k => { if(!Array.isArray(f[k])) f[k] = []; });
+  return f;
+}
+function fzSave(){ storageSet('fantasy', state.fantasy); triggerAutoSync(); }
+function fzPid(){ return String(relCurId()); }
+function fzName(pid){ const p = relAllPartners().find(x => String(x.id) === String(pid || fzPid())); return relPartnerLabel(p || relPack()); }
+function fzItems(){
+  const F = fzD(), out = [];
+  FZ_BUILTIN.forEach(([th, t, d, w]) => { const id = fzSlug(t), e = F.edits[id] || {}; if(e.del) return; out.push({ id, th: e.th || th, t: e.t || t, d: e.d !== undefined ? e.d : d, w: e.w || w, b: true }); });
+  F.custom.forEach(c => { if(c && c.id) out.push(Object.assign({ b: false }, c)); });
+  return out;
+}
+function fzAns(id, pid){ return fzD().ans[(pid || fzPid()) + '|' + id] || {}; }
+function fzSet(id, patch){
+  const A = fzD().ans, k = fzPid() + '|' + id, cur = Object.assign({}, A[k] || {}, patch);
+  Object.keys(cur).forEach(x => { if(cur[x] === '' || cur[x] === 0 || cur[x] == null) delete cur[x]; });
+  delete cur.at;
+  if(Object.keys(cur).length) A[k] = Object.assign(cur, { at: Date.now() }); else delete A[k];
+  fzSave();
+}
+function fzCommon(){ return fzItems().filter(x => fzAns(x.id).a === 'yes' && fzAns(x.id).them === 'yes'); }
+async function fzHash(pin, salt){
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('mon-espace-fantasme|' + salt + '|' + pin));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+}
+// re-render the screen without jumping back to the top
+function fzRender(){
+  const y = window.scrollY, c = document.querySelector('.content'), st = c ? c.scrollTop : 0;
+  render();
+  window.scrollTo(0, y); const c2 = document.querySelector('.content'); if(c2) c2.scrollTop = st;
+}
+function fzLock(){ FZ.open = false; FZ.sheet = null; FZ.rand = null; FZ.pin = ''; FZ.step = null; FZ.first = ''; FZ.err = ''; }
+function openFantasy(){ fzLock(); state.screen = 'relationFantasy'; render(); window.scrollTo(0, 0); }
+function fzLeave(){ fzLock(); leaveRelationSubScreen(); }
+document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'hidden' && FZ.open){ fzLock(); if(state.screen === 'relationFantasy') render(); } });
+
+/* ---------- code ---------- */
+function fzLockHtml(){
+  const F = fzD(), set = !F.meta.pin, confirm = set && FZ.step === 'confirm';
+  const title = set ? (confirm ? fzT('Confirme ton code', 'Confirm your code') : fzT('Choisis un code à 4 chiffres', 'Choose a 4-digit code')) : fzT('Entre ton code', 'Enter your code');
+  const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', '⌫'];
+  return `<div class="fz-lock ${FZ.err ? 'shake' : ''}">
+    <div class="fz-lic">🔒</div><h2 class="fz-ser">${fzT('Fantasme', 'Fantasy')}</h2><p>${title}</p>
+    <div class="fz-dots">${[0, 1, 2, 3].map(i => `<i class="${i < FZ.pin.length ? 'on' : ''}"></i>`).join('')}</div>
+    ${FZ.err ? `<p class="fz-err">${escapeHtml(FZ.err)}</p>` : ''}
+    <div class="fz-pad">${keys.map(k => k === '' ? '<span></span>' : `<button type="button" onclick="fzKey('${k}')" aria-label="${k === '⌫' ? fzT('Effacer', 'Delete') : k}">${k}</button>`).join('')}</div>
+    ${set ? `<small>${fzT('Ce code protège seulement cet écran. C’est le même sur l’ordinateur, après une synchronisation.', 'This code only protects this screen. It is the same on the computer after a sync.')}</small>`
+          : `<button type="button" class="fz-lnk" onclick="fzForgot()">${fzT('Code oublié ?', 'Forgot the code?')}</button>`}
+  </div>`;
+}
+async function fzKey(k){
+  if(k === '⌫'){ FZ.pin = FZ.pin.slice(0, -1); FZ.err = ''; render(); return; }
+  if(FZ.pin.length >= 4) return;
+  FZ.pin += k; FZ.err = '';
+  if(FZ.pin.length < 4){ render(); return; }
+  const v = FZ.pin, F = fzD(); FZ.pin = '';
+  if(!F.meta.pin){
+    if(FZ.step !== 'confirm'){ FZ.first = v; FZ.step = 'confirm'; render(); return; }
+    if(v !== FZ.first){ FZ.step = null; FZ.first = ''; FZ.err = fzT('Les deux codes ne sont pas pareils, recommence.', 'The codes don’t match, try again.'); render(); return; }
+    const salt = Math.random().toString(36).slice(2) + Date.now().toString(36);
+    F.meta.pin = { h: await fzHash(v, salt), s: salt, at: Date.now() }; fzSave();
+    FZ.step = null; FZ.first = ''; FZ.open = true; render(); return;
+  }
+  if(await fzHash(v, F.meta.pin.s) === F.meta.pin.h){ FZ.open = true; render(); }
+  else { FZ.err = fzT('Ce n’est pas le bon code.', 'Wrong code.'); render(); }
+}
+function fzForgot(){
+  if(!window.confirm(fzT('Code oublié ? Pour protéger cet écran, le seul moyen est de tout effacer : tes réponses, tes fiches, tes limites, tes souvenirs et ton inspiration, ici et sur l’ordinateur à la prochaine synchronisation. Les idées de départ reviendront. Tout effacer ?', 'Forgot the code? The only way is to erase everything here, and on the computer at the next sync. Erase all?'))) return;
+  state.fantasy = {}; fzD(); fzSave(); fzLock(); render();
+}
+
+/* ---------- écran ---------- */
+function renderRelationFantasy(){
+  const all = relAllPartners(), cur = fzPid();
+  const chips = all.length > 1 ? `<div class="fz-ppl">${all.map((p, i) => `<button type="button" class="${String(p.id) === cur ? 'on' : ''}" onclick="fzPick('${escapeAttr(String(p.id))}')"><i style="background:${relPartnerColor(p, i)}"></i>${escapeHtml(relPartnerLabel(p))}</button>`).join('')}</div>` : '';
+  const bar = `<div class="fz-bar"><button type="button" class="fz-x" onclick="fzLeave()" aria-label="${fzT('Retour', 'Back')}">‹</button><span class="fz-bt fz-ser">${fzT('Fantasme', 'Fantasy')}</span>${FZ.open ? `<button type="button" class="fz-lockb" onclick="fzLockNow()">🔒 ${fzT('Cacher', 'Hide')}</button>` : ''}</div>`;
+  if(!FZ.open) return `<div class="content fz-page">${bar}${fzLockHtml()}</div>`;
+  const tabs = [['book', fzT('Carnet', 'Notebook')], ['lim', fzT('Limites', 'Limits')], ['us', fzT('Envies', 'Desires')], ['mem', fzT('Souvenirs', 'Memories')]];
+  let body = '';
+  if(FZ.tab === 'book') body = fzBookHtml();
+  else if(FZ.tab === 'lim') body = fzLimHtml();
+  else if(FZ.tab === 'us') body = fzUsHtml();
+  else body = fzMemHtml();
+  return `<div class="content fz-page">${bar}
+    <div class="fz-for">${fzT('Tes réponses pour ', 'Your answers for ')}<b>${escapeHtml(fzName())}</b></div>${chips}
+    <div class="fz-tabs">${tabs.map(([k, l]) => `<button type="button" class="${FZ.tab === k ? 'on' : ''}" onclick="fzTab('${k}')">${l}</button>`).join('')}</div>
+    ${body}
+  </div>${FZ.sheet ? fzSheetHtml() : ''}`;
+}
+function fzLockNow(){ fzLock(); render(); window.scrollTo(0, 0); }
+function fzTab(k){ FZ.tab = k; FZ.rand = null; render(); window.scrollTo(0, 0); }
+async function fzPick(id){ if(id !== fzPid()) await switchRelationPartner(id); else render(); }
+
+function fzFiltered(){
+  const q = gdNorm(FZ.q || ''), f = FZ.f;
+  return fzItems().filter(x => {
+    if(FZ.th !== 'all' && x.th !== FZ.th) return false;
+    if(q && !gdNorm(x.t + ' ' + x.d).includes(q)) return false;
+    const a = fzAns(x.id);
+    if(f === 'new') return !a.a;
+    if(f === 'yes' || f === 'maybe' || f === 'no') return a.a === f;
+    if(f === 'dist') return (x.w || '').includes('d');
+    return true;
+  });
+}
+function fzBookHtml(){
+  const all = fzItems(), n = th => all.filter(x => th === 'all' || x.th === th), done = L => L.filter(x => fzAns(x.id).a).length;
+  const th = (k, l) => { const L = n(k); return `<button type="button" class="${FZ.th === k ? 'on' : ''}" onclick="fzTheme('${k}')">${escapeHtml(l)} <small>${done(L)}/${L.length}</small></button>`; };
+  const F = [['new', fzT('pas encore vus', 'not seen yet')], ['yes', fzT('oui', 'yes')], ['maybe', fzT('peut-être', 'maybe')], ['no', fzT('non', 'no')], ['dist', fzT('à distance', 'long distance')]];
+  return `<label class="fz-q">⌕<input id="fzQ" type="search" value="${escapeAttr(FZ.q)}" placeholder="${fzT('chercher…', 'search…')}" autocomplete="off" oninput="fzSearch(this.value)"></label>
+    <div class="fz-ths">${th('all', fzT('Tous', 'All'))}${FZ_THEMES.map(t => th(t[0], fzT(t[1], t[2]))).join('')}</div>
+    <div class="fz-flt">${F.map(([k, l]) => `<button type="button" class="${FZ.f === k ? 'on' : ''}" onclick="fzFilter('${k}')">${l}</button>`).join('')}</div>
+    <div id="fzCards">${fzCardsHtml()}</div>`;
+}
+function fzCardsHtml(){
+  const L = fzFiltered();
+  return `<div class="fz-count">${L.length} ${fzT('fiches', 'cards')}</div>` + (L.length ? L.map(fzCard).join('') : `<p class="fz-soft">${fzT('Rien ici pour l’instant.', 'Nothing here yet.')}</p>`)
+    + `<button type="button" class="fz-add" onclick="fzEdit('')">+ ${fzT('Ajouter mon fantasme', 'Add my fantasy')}</button>`;
+}
+function fzCard(x){
+  const a = fzAns(x.id), name = escapeHtml(fzName()), lab = k => (FZ_A.find(z => z[0] === k) || [null, '—', '—']);
+  const them = a.them ? fzT(lab(a.them)[1], lab(a.them)[2]).toLowerCase() : '?', opened = FZ.open1 === x.id;
+  const others = relAllPartners().filter(p => String(p.id) !== fzPid()).map(p => { const b = fzAns(x.id, String(p.id)).a; return b ? `<span class="fz-oth">${fzT('pour ', 'for ')}${escapeHtml(relPartnerLabel(p))} : ${fzT(lab(b)[1], lab(b)[2]).toLowerCase()}</span>` : ''; }).join('');
+  const marks = [a.lv ? '♥'.repeat(a.lv) : '', a.st ? fzT(...FZ_ST.find(s => s[0] === a.st).slice(1)) : '', a.them ? fzT('réponse de ', 'answer from ') + name + ' : ' + them : ''].filter(Boolean).join(' · ');
+  return `<div class="fz-card" id="fzc-${x.id}">
+    <div class="fz-ct" onclick="fzToggle('${x.id}')"><b class="fz-ser">${escapeHtml(x.t)}</b>${x.d ? `<p>${escapeHtml(x.d)}</p>` : ''}${!opened && marks ? `<div class="fz-marks">${escapeHtml(marks)}</div>` : ''}</div>
+    <div class="fz-ans">${FZ_A.map(([k, f, e]) => `<button type="button" class="${a.a === k ? k : ''}" onclick="fzAnswer('${x.id}','${k}')">${fzT(f, e)}</button>`).join('')}<button type="button" class="fz-more ${opened ? 'on' : ''}" onclick="fzToggle('${x.id}')" aria-label="${fzT('Plus', 'More')}">⋯</button></div>
+    ${opened ? `<div class="fz-meta">
+      <div class="fz-row"><span>${fzT('envie', 'desire')}</span><span class="fz-lv">${[1, 2, 3, 4, 5].map(i => `<button type="button" class="${i <= (a.lv || 0) ? 'on' : ''}" onclick="fzLevel('${x.id}',${i})" aria-label="${i}"></button>`).join('')}</span></div>
+      <div class="fz-row"><span>${fzT('où', 'where')}</span><span class="fz-w"><button type="button" class="${(x.w || '').includes('d') ? 'on' : ''}" onclick="fzWhere('${x.id}','d')">${fzT('à distance', 'distance')}</button><button type="button" class="${(x.w || 'r').includes('r') ? 'on' : ''}" onclick="fzWhere('${x.id}','r')">${fzT('en vrai', 'in person')}</button></span></div>
+      <div class="fz-row"><span>${fzT('statut', 'status')}</span><select onchange="fzStatus('${x.id}', this.value)">${FZ_ST.map(([k, f, e]) => `<option value="${k}" ${(a.st || '') === k ? 'selected' : ''}>${fzT(f, e)}</option>`).join('')}</select></div>
+      <div class="fz-row"><span>${fzT('réponse de ', 'answer from ')}${name}</span><span class="fz-w">${FZ_A.map(([k, f, e]) => `<button type="button" class="${a.them === k ? 'on' : ''}" onclick="fzThem('${x.id}','${k}')">${fzT(f, e)}</button>`).join('')}</span></div>
+      ${others ? `<div class="fz-row fz-oths">${others}</div>` : ''}
+      <button type="button" class="fz-lnk" onclick="fzEdit('${x.id}')">✎ ${fzT('Modifier la fiche', 'Edit card')}</button>
+    </div>` : ''}
+  </div>`;
+}
+function fzRefreshCards(){ const b = document.getElementById('fzCards'); if(b) b.innerHTML = fzCardsHtml(); else fzRender(); }
+function fzSearch(v){ FZ.q = v; clearTimeout(FZ._qt); FZ._qt = setTimeout(fzRefreshCards, 180); }
+function fzTheme(k){ FZ.th = k; FZ.open1 = null; render(); const b = document.getElementById('fzCards'); if(b) window.scrollTo(0, Math.max(0, b.getBoundingClientRect().top + window.scrollY - 90)); }
+function fzFilter(k){ FZ.f = FZ.f === k ? '' : k; fzRender(); }
+function fzToggle(id){ FZ.open1 = FZ.open1 === id ? null : id; fzRender(); }
+function fzAnswer(id, k){ fzSet(id, { a: fzAns(id).a === k ? '' : k }); fzRender(); }
+function fzLevel(id, i){ fzSet(id, { lv: fzAns(id).lv === i ? 0 : i }); fzRender(); }
+function fzThem(id, k){ fzSet(id, { them: fzAns(id).them === k ? '' : k }); fzRender(); }
+function fzStatus(id, v){ fzSet(id, { st: v }); if(v === 'done'){ FZ.sheet = { kind: 'mem', fid: id, pid: fzPid() }; } fzRender(); }
+function fzSaveItem(x, patch){
+  const F = fzD();
+  if(x.b) F.edits[x.id] = Object.assign({}, F.edits[x.id] || {}, patch, { at: Date.now() });
+  else { const c = F.custom.find(y => y.id === x.id); if(c) Object.assign(c, patch); }
+  fzSave();
+}
+function fzWhere(id, v){
+  const x = fzItems().find(y => y.id === id); if(!x) return;
+  let w = x.w || 'r'; w = w.includes(v) ? w.replace(v, '') : w + v; if(!w) w = v === 'd' ? 'r' : 'd';
+  fzSaveItem(x, { w }); fzRender();
+}
+function fzGoto(id){
+  const x = fzItems().find(y => y.id === id); if(!x) return;
+  FZ.sheet = null; FZ.tab = 'book'; FZ.th = x.th; FZ.f = ''; FZ.q = ''; FZ.open1 = id; render();
+  setTimeout(() => { const c = document.getElementById('fzc-' + id); if(c){ c.scrollIntoView({ block: 'center' }); c.classList.add('flash'); } }, 30);
+}
+
+/* ---------- limites & accords ---------- */
+function fzLimHtml(){
+  const F = fzD(), pid = fzPid(), ag = F.agree.filter(g => g.pid === pid), name = escapeHtml(fzName());
+  return `<div class="fz-pn"><h3 class="fz-ser">${fzT('Mes limites', 'My limits')}</h3>
+      ${F.limits.length ? F.limits.map(l => `<div class="fz-li"><span>${escapeHtml(l.text)}</span><button type="button" onclick="fzLimDel('${l.id}')" aria-label="${fzT('Supprimer', 'Delete')}">×</button></div>`).join('') : `<p class="fz-soft">${fzT('Ce qui est non, toujours.', 'What is always a no.')}</p>`}
+      <div class="fz-addrow"><input id="fzLim" class="fz-in" placeholder="${fzT('ajouter une limite', 'add a limit')}" onkeydown="if(event.key==='Enter'){event.preventDefault(); fzLimAdd();}"><button type="button" onclick="fzLimAdd()">+</button></div></div>
+    <div class="fz-pn"><h3 class="fz-ser">${fzT('Mot de sécurité', 'Safe word')}</h3>
+      <input class="fz-in" value="${escapeAttr((F.safe[pid] || {}).t || '')}" placeholder="${fzT('ex. pervenche', 'e.g. periwinkle')}" oninput="fzSafe(this.value)">
+      <p class="fz-soft">${fzT('Avec ', 'With ')}${name}</p></div>
+    <div class="fz-pn"><h3 class="fz-ser">${fzT('Nos accords', 'Our agreements')}</h3>
+      ${ag.map(g => `<div class="fz-li"><span>${escapeHtml(g.text)}<small>${escapeHtml(formatDateDisplay(g.date))}</small></span><button type="button" onclick="fzAgDel('${g.id}')" aria-label="${fzT('Supprimer', 'Delete')}">×</button></div>`).join('')}
+      <div class="fz-addrow"><input id="fzAg" class="fz-in" placeholder="${fzT('un accord avec ', 'an agreement with ')}${name}" onkeydown="if(event.key==='Enter'){event.preventDefault(); fzAgAdd();}"><button type="button" onclick="fzAgAdd()">+</button></div></div>`;
+}
+function fzLimAdd(){ const i = document.getElementById('fzLim'), v = (i && i.value || '').trim(); if(!v) return; fzD().limits.push({ id: 'fl' + Date.now().toString(36), text: v }); fzSave(); fzRender(); const j = document.getElementById('fzLim'); if(j) j.focus(); }
+function fzLimDel(id){ const F = fzD(); F.limits = F.limits.filter(l => l.id !== id); fzSave(); fzRender(); }
+function fzSafe(v){ const S = fzD().safe, pid = fzPid(); if(v) S[pid] = { t: v, at: Date.now() }; else delete S[pid]; clearTimeout(FZ._st); FZ._st = setTimeout(fzSave, 400); }
+function fzAgAdd(){ const i = document.getElementById('fzAg'), v = (i && i.value || '').trim(); if(!v) return; fzD().agree.push({ id: 'fg' + Date.now().toString(36), pid: fzPid(), text: v, date: todayISO() }); fzSave(); fzRender(); const j = document.getElementById('fzAg'); if(j) j.focus(); }
+function fzAgDel(id){ const F = fzD(); F.agree = F.agree.filter(g => g.id !== id); fzSave(); fzRender(); }
+
+/* ---------- envies communes & hasard ---------- */
+function fzUsHtml(){
+  const com = fzCommon(), name = escapeHtml(fzName()), x = FZ.rand ? fzItems().find(y => y.id === FZ.rand.id) : null;
+  const th = x ? (FZ_THEMES.find(t => t[0] === x.th) || [0, '', '']) : null;
+  return `<button type="button" class="fz-btn" onclick="fzRandom()">🎲 ${x ? fzT('Une autre idée', 'Another idea') : fzT('Une idée au hasard', 'A random idea')}</button>
+    ${x ? `<div class="fz-rand"><small>${escapeHtml(fzT(th[1], th[2]))}</small><h2 class="fz-ser">${escapeHtml(x.t)}</h2>${x.d ? `<p>${escapeHtml(x.d)}</p>` : ''}${FZ.rand.unseen ? `<p class="fz-soft">${fzT('(pas encore de oui ou de peut-être : idée prise parmi celles pas encore vues)', '(no yes or maybe yet: picked among unseen ones)')}</p>` : ''}<button type="button" class="fz-lnk" onclick="fzGoto('${x.id}')">${fzT('Voir la fiche', 'See the card')} ›</button></div>` : ''}
+    <div class="fz-pn"><h3 class="fz-ser">${fzT('Nos envies communes', 'Our shared desires')} · ${com.length}</h3>
+      ${com.length ? com.map(y => `<button type="button" class="fz-li fz-lk" onclick="fzGoto('${y.id}')"><span>${escapeHtml(y.t)}</span><span>›</span></button>`).join('') : `<p class="fz-soft">${fzT('Quand tu réponds oui et que ', 'When you say yes and ')}${name}${fzT(' aussi, l’envie apparaît ici.', ' does too, it shows up here.')}</p>`}
+    </div>`;
+}
+function fzRandom(){
+  const pool = fzItems().filter(x => { const a = fzAns(x.id); return (a.a === 'yes' || a.a === 'maybe') && a.st !== 'done' && a.st !== 'nope'; });
+  const L = pool.length ? pool : fzItems().filter(x => !fzAns(x.id).a);
+  if(!L.length){ showToast(fzT('Plus rien à piocher.', 'Nothing left to draw.')); return; }
+  let x = L[Math.floor(Math.random() * L.length)];
+  if(L.length > 1 && FZ.rand && x.id === FZ.rand.id) x = L[(L.indexOf(x) + 1) % L.length];
+  FZ.rand = { id: x.id, unseen: !pool.length }; fzRender();
+}
+
+/* ---------- souvenirs & inspiration ---------- */
+function fzMemHtml(){
+  const F = fzD(), pid = fzPid(), items = fzItems(), L = F.memories.filter(m => m.pid === pid).sort((a, b) => (a.date < b.date ? 1 : -1));
+  const ag = { yes: fzT('à refaire', 'again'), maybe: fzT('peut-être', 'maybe'), no: fzT('une fois suffit', 'once is enough') };
+  return `<div class="fz-pn"><h3 class="fz-ser">♡ ${fzT('Souvenirs avec ', 'Memories with ')}${escapeHtml(fzName())}</h3>
+      ${L.length ? L.map(m => { const x = items.find(y => y.id === m.fid); return `<button type="button" class="fz-mem" onclick="fzMemOpen('${m.id}')"><b class="fz-ser">${escapeHtml(x ? x.t : '—')}</b><small>${escapeHtml(formatDateDisplay(m.date))}${m.again ? ' · ' + ag[m.again] : ''}</small>${m.text ? `<p>${escapeHtml(m.text)}</p>` : ''}</button>`; }).join('') : `<p class="fz-soft">${fzT('Quand une fiche passe à « réalisé », tu peux y garder un souvenir.', 'When a card becomes “done”, you can keep a memory of it.')}</p>`}
+    </div>
+    <div class="fz-pn"><h3 class="fz-ser">✎ ${fzT('Inspiration', 'Inspiration')}</h3><p class="fz-soft">${fzT('Idées, scénarios, citations… rien que pour toi.', 'Ideas, scenarios, quotes… just for you.')}</p>
+      <textarea class="fz-in" rows="9" oninput="fzInspi(this.value)">${escapeHtml((F.meta.inspi || {}).t || '')}</textarea></div>`;
+}
+function fzInspi(v){ const M = fzD().meta; if(v) M.inspi = { t: v, at: Date.now() }; else delete M.inspi; clearTimeout(FZ._it); FZ._it = setTimeout(fzSave, 500); }
+function fzMemOpen(id){ const m = fzD().memories.find(x => x.id === id); if(!m) return; FZ.sheet = { kind: 'mem', fid: m.fid, pid: m.pid, mid: m.id }; render(); }
+
+/* ---------- feuilles (fiche, souvenir) ---------- */
+function fzEdit(id){ FZ.sheet = { kind: 'item', id }; render(); setTimeout(() => { const i = document.getElementById('fzFt'); if(i && !id) i.focus(); }, 40); }
+function fzSheetHtml(){
+  const S = FZ.sheet;
+  let h = '';
+  if(S.kind === 'item'){
+    const x = S.id ? fzItems().find(y => y.id === S.id) : null, th = x ? x.th : (FZ.th !== 'all' ? FZ.th : 'rom');
+    h = `<h3 class="fz-ser">${x ? fzT('Modifier la fiche', 'Edit card') : fzT('Mon fantasme', 'My fantasy')}</h3>
+      <label>${fzT('Titre', 'Title')}</label><input id="fzFt" class="fz-in" value="${escapeAttr(x ? x.t : '')}">
+      <label>${fzT('Description', 'Description')}</label><textarea id="fzFd" class="fz-in" rows="4">${escapeHtml(x ? x.d : '')}</textarea>
+      <label>${fzT('Thème', 'Theme')}</label><select id="fzFth" class="fz-in">${FZ_THEMES.map(t => `<option value="${t[0]}" ${t[0] === th ? 'selected' : ''}>${fzT(t[1], t[2])}</option>`).join('')}</select>
+      <div class="fz-foot">${x ? `<button type="button" class="fz-b danger" onclick="fzDel('${x.id}')">${fzT('Supprimer', 'Delete')}</button>` : ''}<span></span><button type="button" class="fz-b" onclick="fzClose()">${fzT('Annuler', 'Cancel')}</button><button type="button" class="fz-b p" onclick="fzItemSave()">${fzT('Enregistrer', 'Save')}</button></div>`;
+  }else{
+    const x = fzItems().find(y => y.id === S.fid), m = S.mid ? (fzD().memories.find(y => y.id === S.mid) || {}) : {};
+    h = `<h3 class="fz-ser">♡ ${fzT('Un souvenir', 'A memory')}</h3><p class="fz-soft">${escapeHtml(x ? x.t : '')} · ${escapeHtml(fzName(S.pid))}</p>
+      <label>${fzT('Date', 'Date')}</label><input id="fzMd" type="date" class="fz-in" value="${escapeAttr(m.date || todayISO())}">
+      <label>${fzT('Ce que j’ai ressenti, ce que je changerais…', 'What I felt, what I’d change…')}</label><textarea id="fzMt" class="fz-in" rows="5">${escapeHtml(m.text || '')}</textarea>
+      <label>${fzT('Envie de recommencer ?', 'Do it again?')}</label><select id="fzMg" class="fz-in">${[['', '—'], ['yes', fzT('oui', 'yes')], ['maybe', fzT('peut-être', 'maybe')], ['no', fzT('non', 'no')]].map(([k, l]) => `<option value="${k}" ${(m.again || '') === k ? 'selected' : ''}>${l}</option>`).join('')}</select>
+      <div class="fz-foot">${m.id ? `<button type="button" class="fz-b danger" onclick="fzMemDel('${m.id}')">${fzT('Supprimer', 'Delete')}</button>` : ''}<span></span><button type="button" class="fz-b" onclick="fzClose()">${m.id ? fzT('Annuler', 'Cancel') : fzT('Plus tard', 'Later')}</button><button type="button" class="fz-b p" onclick="fzMemSave()">${fzT('Garder ce souvenir', 'Keep this memory')}</button></div>`;
+  }
+  return `<div class="fz-veil" onclick="if(event.target===this) fzClose()"><div class="fz-sheet">${h}</div></div>`;
+}
+function fzClose(){ FZ.sheet = null; fzRender(); }
+function fzItemSave(){
+  const t = (document.getElementById('fzFt').value || '').trim(), d = (document.getElementById('fzFd').value || '').trim(), th = document.getElementById('fzFth').value, id = FZ.sheet.id;
+  if(!t){ showToast(fzT('Donne-lui un titre.', 'Give it a title.')); return; }
+  if(id){ const x = fzItems().find(y => y.id === id); if(x) fzSaveItem(x, { t, d, th }); FZ.sheet = null; fzRender(); return; }
+  const nid = 'fc' + Date.now().toString(36);
+  fzD().custom.push({ id: nid, th, t, d, w: 'r' }); fzSave();
+  FZ.sheet = null; FZ.th = th; FZ.f = ''; FZ.q = ''; fzGoto(nid);
+}
+function fzDel(id){
+  if(!window.confirm(fzT('Supprimer cette fiche ? Les réponses pour cette fiche seront effacées aussi.', 'Delete this card? Its answers will be erased too.'))) return;
+  const F = fzD();
+  if(id.startsWith('b_')) F.edits[id] = { del: true, at: Date.now() }; else F.custom = F.custom.filter(c => c.id !== id);
+  Object.keys(F.ans).forEach(k => { if(k.endsWith('|' + id)) delete F.ans[k]; });
+  fzSave(); FZ.sheet = null; FZ.open1 = null; fzRender();
+}
+function fzMemSave(){
+  const F = fzD(), S = FZ.sheet, v = { date: document.getElementById('fzMd').value || todayISO(), text: document.getElementById('fzMt').value.trim(), again: document.getElementById('fzMg').value };
+  if(S.mid){ const m = F.memories.find(x => x.id === S.mid); if(m) Object.assign(m, v); }
+  else F.memories.push(Object.assign({ id: 'fm' + Date.now().toString(36), fid: S.fid, pid: S.pid }, v));
+  fzSave(); FZ.sheet = null; fzRender(); showToast('♡ ' + fzT('Souvenir gardé', 'Memory kept'));
+}
+function fzMemDel(id){ const F = fzD(); F.memories = F.memories.filter(m => m.id !== id); fzSave(); FZ.sheet = null; fzRender(); }
+
 const RELATION_WISH_ICONS = { film: '🎬', travel: '✈', recipe: '🍲', activity: '🌻', other: '✦' };
 
 function renderRelationSections(){
@@ -85248,6 +85805,10 @@ function renderRelationSections(){
       <div class="rel-empty">${wishes.length ? tr('relation_wishes_count', todo, wishes.length - todo) : tr('relation_wishes_empty')}</div>
     </div>
     ${renderRelationCheckinSection()}
+    <div class="rel-section rel-section-inline fz-entry" onclick="openFantasy()">
+      <div class="rel-section-head"><span>🔒 ${fzT('Fantasme', 'Fantasy')}</span>${svgIcon('chevronRight')}</div>
+      <div class="rel-empty">${fzT('Rien que pour toi, protégé par ton code', 'Just for you, protected by your code')}</div>
+    </div>
     ${brkHtml}
   `;
 }
@@ -94566,7 +95127,7 @@ const BACK_NAV_EXCLUDED_SCREENS = new Set(['setuppass','unlockpass']);
 
 // ===================== DESSIN : Atelier · Création · Album =====================
 function dwT(fr, en){ return state.lang === 'en' ? en : fr; }
-const DW_W = 1000, DW_H = 1250;
+let DW_W = 1000, DW_H = 1250;   // la taille du dessin ouvert (un dessin fait sur l'ordinateur peut être en paysage ou carré)
 const DW = { tool: 'pencil', size: 6, color: '#1E1B24', colorName: '', finish: 'plain', inten: 60, palSeason: null, palId: null, cv: null, buf: null, undo: [], redo: [], dirty: false, editId: null, title: '', stroke: null, mix: {} };
 const DW_PIGMENTS = [
   { hex: '#D62839', fr: 'Rouge', en: 'Red' }, { hex: '#F7C530', fr: 'Jaune', en: 'Yellow' }, { hex: '#2457B8', fr: 'Bleu', en: 'Blue' },
@@ -94599,7 +95160,7 @@ function dwFmtDate(t){ return new Date(t).toLocaleDateString(state.lang === 'en'
 
 // ---------- accueil ----------
 function renderDrawHome(){
-  const list = state.drawings || [], cols = state.drawColors || [];
+  const list = (state.drawings || []).slice().sort((a, b) => (b.t || 0) - (a.t || 0)), cols = state.drawColors || [];
   const artA = `<svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" fill="#FFFDF7"/><rect x="16" y="14" width="50" height="64" rx="3" fill="#fff" stroke="#C49A5A" stroke-width="3"/><path d="M26 58c8-22 16-22 22-4s10 6 12-8" fill="none" stroke="#8A4A2A" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="30" r="6" fill="#E58FAE"/><g transform="rotate(40 66 58)"><rect x="61" y="30" width="10" height="34" rx="2" fill="#F7C530" stroke="#8A4A2A" stroke-width="2"/><path d="M61 64l5 12 5-12z" fill="#F6E3C8" stroke="#8A4A2A" stroke-width="2"/></g></svg>`;
   const artC = `<svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" fill="#FFFDF7"/><ellipse cx="48" cy="56" rx="34" ry="26" fill="#F6E3C8" stroke="#C49A5A" stroke-width="3"/><circle cx="48" cy="60" r="16" fill="#9FC48A"/><circle cx="26" cy="46" r="7" fill="#F7C530"/><circle cx="40" cy="34" r="7" fill="#2457B8"/><circle cx="58" cy="34" r="7" fill="#D62839"/><circle cx="72" cy="48" r="7" fill="#E58FAE"/></svg>`;
   const last = list[0];
@@ -94633,7 +95194,7 @@ function renderDrawAtelier(){
   setTimeout(dwAtelierInit, 0);
   return dwPage(dwBreadcrumb(dwT('Atelier', 'Studio')), `
     <button type="button" class="clx-back" onclick="openDrawHome()">‹ ${dwT('Dessin', 'Drawing')}</button>
-    <div class="dw-stage"><div class="dw-paper"><canvas id="dwCv" width="${DW_W}" height="${DW_H}"></canvas></div></div>
+    <div class="dw-stage"><div class="dw-paper" style="aspect-ratio:${DW_W}/${DW_H}"><canvas id="dwCv" width="${DW_W}" height="${DW_H}"></canvas></div></div>
     <div class="dw-tools">${tool('pencil', dwT('Crayon', 'Pencil'))}${tool('brush', dwT('Pinceau', 'Brush'))}${tool('fill', dwT('Remplir', 'Fill'))}${tool('erase', dwT('Gomme', 'Eraser'))}</div>
     <div class="dw-size"><span id="dwSizeDot" class="dw-dot"></span><input id="dwSize" type="range" min="1" max="40" value="${DW.size}" oninput="dwSetSize(this.value)" aria-label="${dwT('Taille', 'Size')}"><span id="dwSizeVal">${DW.size}</span></div>
     <div class="dw-lbl">${dwT('Effets de texture', 'Texture effects')}</div>
@@ -94805,18 +95366,19 @@ function dwUndo(){ if(!DW.undo.length || !DW.cv) return; DW.redo.push(dwSnapshot
 function dwRedo(){ if(!DW.redo.length || !DW.cv) return; DW.undo.push(dwSnapshot()); dwRestore(DW.redo.pop()); dwSyncUi(); }
 function dwNew(){
   if(DW.dirty && !window.confirm(dwT('Commencer un nouveau dessin ? Ce qui n’est pas enregistré sera perdu.', 'Start a new drawing? Anything not saved will be lost.'))) return;
-  DW.buf = null; DW.undo = []; DW.redo = []; DW.dirty = false; DW.editId = null; DW.title = ''; render();
+  DW_W = 1000; DW_H = 1250; DW.buf = null; DW.undo = []; DW.redo = []; DW.dirty = false; DW.editId = null; DW.title = ''; render();
 }
 async function dwSaveDrawing(){
   if(!DW.cv) return;
   const full = DW.cv.toDataURL('image/png');
-  const tc = document.createElement('canvas'); tc.width = 320; tc.height = 400; const tx = tc.getContext('2d'); tx.fillStyle = '#fff'; tx.fillRect(0, 0, 320, 400); tx.drawImage(DW.cv, 0, 0, 320, 400);
+  const tk = 400 / Math.max(DW_W, DW_H), tw = Math.round(DW_W * tk), th = Math.round(DW_H * tk);
+  const tc = document.createElement('canvas'); tc.width = tw; tc.height = th; const tx = tc.getContext('2d'); tx.fillStyle = '#fff'; tx.fillRect(0, 0, tw, th); tx.drawImage(DW.cv, 0, 0, tw, th);
   const thumb = tc.toDataURL('image/jpeg', .8);
   state.drawings = state.drawings || [];
   const name = (DW.title || '').trim();
   let item = DW.editId ? state.drawings.find(d => d.id === DW.editId) : null;
-  if(item){ item.img = full; item.thumb = thumb; item.t = Date.now(); if(name) item.title = name; }
-  else { item = { id: 'dr' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), title: name || (dwT('Dessin ', 'Drawing ') + (state.drawings.length + 1)), t: Date.now(), img: full, thumb }; state.drawings.unshift(item); DW.editId = item.id; }
+  if(item){ item.img = full; item.thumb = thumb; item.t = Date.now(); item.w = DW_W; item.h = DW_H; if(name) item.title = name; }
+  else { item = { id: 'dr' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), title: name || (dwT('Dessin ', 'Drawing ') + (state.drawings.length + 1)), t: Date.now(), img: full, thumb, w: DW_W, h: DW_H }; state.drawings.unshift(item); DW.editId = item.id; }
   state.drawings.sort((a, b) => b.t - a.t);
   DW.title = item.title; DW.dirty = false; dwSave();
   showToast(dwT('Dessin enregistré dans l’Album', 'Drawing saved to the Album'));
@@ -94869,7 +95431,7 @@ function renderDrawCreation(){
 
 // ---------- Album ----------
 function renderDrawAlbum(){
-  const list = state.drawings || [];
+  const list = (state.drawings || []).slice().sort((a, b) => (b.t || 0) - (a.t || 0));
   return dwPage(dwBreadcrumb(dwT('Album', 'Album')), `
     <button type="button" class="clx-back" onclick="openDrawHome()">‹ ${dwT('Dessin', 'Drawing')}</button>
     <h1 class="clx-h1">${dwT('Album', 'Album')}</h1>
@@ -94883,7 +95445,7 @@ function renderDrawView(){
   if(!d){ state.screen = 'drawAlbum'; return renderDrawAlbum(); }
   return dwPage(dwBreadcrumb(dwT('Album', 'Album')), `
     <button type="button" class="clx-back" onclick="dwGo('drawAlbum')">‹ ${dwT('Album', 'Album')}</button>
-    <div class="dw-stage"><div class="dw-paper"><img src="${d.img}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain"></div></div>
+    <div class="dw-stage"><div class="dw-paper" style="aspect-ratio:${+d.w || 1000}/${+d.h || 1250}"><img src="${d.img}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain"></div></div>
     <input id="dwViewTitle" class="dw-title" type="text" maxlength="60" value="${escapeAttr(d.title)}" onchange="dwRename('${d.id}', this.value)" style="margin-top:12px">
     <p class="clx-sub">${dwFmtDate(d.t)}</p>
     <div class="dw-tools"><button type="button" class="dw-btn on" onclick="dwEdit('${d.id}')">${dwIcon('pencil')}<span>${dwT('Modifier', 'Edit')}</span></button><button type="button" class="dw-btn" onclick="dwDownload('${d.id}')">${dwIcon('dl')}<span>${dwT('Télécharger', 'Download')}</span></button><button type="button" class="dw-btn" onclick="dwDelete('${d.id}')">${dwIcon('trash')}<span>${dwT('Supprimer', 'Delete')}</span></button></div>`);
@@ -94905,6 +95467,7 @@ function dwEdit(id){
   if(DW.dirty && !window.confirm(dwT('Ouvrir ce dessin remplacera ton dessin en cours non enregistré. Continuer ?', 'Opening this drawing will replace your current unsaved one. Continue?'))) return;
   const im = new Image();
   im.onload = () => {
+    DW_W = +d.w || 1000; DW_H = +d.h || 1250;
     DW.buf = null; dwEnsureBuf(); DW.buf.getContext('2d').drawImage(im, 0, 0, DW_W, DW_H);
     DW.undo = []; DW.redo = []; DW.dirty = false; DW.editId = d.id; DW.title = d.title; dwGo('drawAtelier');
   };
@@ -95306,6 +95869,7 @@ function wbWinterArt(moment, mix, rng, key){
 }
 
 function render(){
+  if(state.screen !== 'relationFantasy' && typeof FZ !== 'undefined' && (FZ.open || FZ.sheet)) fzLock();
   if(state.clFull && state.screen !== 'coloringPage' && state.screen !== 'coloringImgPlay'){ state.clFull = false; try{ if(document.fullscreenElement) document.exitFullscreen().catch(() => {}); }catch(_){} }
   lxApply(state.lang);
   try{ if(typeof tcgBonusTick === 'function'){ tcgBonusTick(); setTimeout(tcgSyncLayer, 0); } }catch(e){}
@@ -95333,6 +95897,7 @@ function render(){
   else if(state.screen === 'relationDates') html = renderRelationDates();
   else if(state.screen === 'relationFacts') html = renderRelationFacts();
   else if(state.screen === 'relationWishes') html = renderRelationWishes();
+  else if(state.screen === 'relationFantasy') html = renderRelationFantasy();
   else if(state.screen === 'relationCheckins') html = renderRelationCheckins();
   else if(state.screen === 'relationCheckinAnswer') html = renderRelationCheckinAnswer();
   else if(state.screen === 'relationCheckinView') html = renderRelationCheckinView();
@@ -95674,6 +96239,7 @@ function render(){
   { const rOn = ['recipes', 'recipeView', 'recipeViewCustom', 'recipeCook', 'recipeEntry', 'mealPlan', 'food', 'foodEntryPicker', 'foodEntry', 'shoppingList', 'shoppingStore', 'foodHabits'].includes(state.screen) || (state.screen === 'categoryDetail' && state.currentCategoryId === 'nutrition'); const rmo = dayMoment(); app.classList.toggle('rv2-app', rOn); app.classList.toggle('rv2-night', rOn && rmo === 'night');
     const vars = rv2Vars(seasonOfIso(todayISO()), rv2Moment()); Object.keys(vars).forEach(k => { if(rOn){ app.style.setProperty(k, vars[k]); document.body.style.setProperty(k, vars[k]); } else { app.style.removeProperty(k); document.body.style.removeProperty(k); } }); }
   app.classList.toggle('journal-theme', ['journal','journalEntry','journalStats','journalQuickStart','journalCategoriesManage'].includes(state.screen));
+  app.classList.toggle('fz-on', state.screen === 'relationFantasy');
   const skyScreen = ['relation','relationDates','relationFacts','relationWishes','relationCheckins','relationCheckinAnswer','relationCheckinView','relationCheckinQuestions'].includes(state.screen);
   app.classList.toggle('sky-theme', skyScreen);
   const seasonScreen = ['calendar', 'day', 'eventEditor'].includes(state.screen);
