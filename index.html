@@ -1538,10 +1538,8 @@
   #app.music-sky .budget-row-desc{ flex:1; min-width:0; }
   #app.music-sky .budget-row-desc > div:first-child{ font-weight:700; font-size:.88rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color: var(--mu-ink); }
   #app.music-sky .budget-row-date{ color: var(--mu-softink); }
-  #app.music-sky .games-stats-link{ background: var(--mu-card); border-radius:14px; padding:10px 12px; margin-bottom:12px; box-shadow:0 4px 14px rgba(150,100,120,.06); } #app.music-sky .mu-group, #app.music-sky .nat-card, #app.music-sky .nat-stopall, #app.music-sky .mu-filter, #app.music-sky .games-stats-tile{ background: var(--mu-card); border:none; box-shadow:0 4px 14px rgba(150,100,120,.08); }
-  #app.music-sky .nat-card.on{ box-shadow:0 0 0 2px var(--mu-rose), 0 4px 14px rgba(150,100,120,.1); }
-  #app.music-sky .nat-state, #app.music-sky .mu-group-play{ background: var(--mu-rose); }
-  #app.music-sky .nat-vol{ accent-color: var(--mu-rose); }
+  #app.music-sky .games-stats-link{ background: var(--mu-card); border-radius:14px; padding:10px 12px; margin-bottom:12px; box-shadow:0 4px 14px rgba(150,100,120,.06); } #app.music-sky .mu-group, #app.music-sky .mu-filter, #app.music-sky .games-stats-tile{ background: var(--mu-card); border:none; box-shadow:0 4px 14px rgba(150,100,120,.08); }
+  #app.music-sky .mu-group-play{ background: var(--mu-rose); }
   #app.music-sky .mu-group-ic{ background: var(--mu-bg); border:none; }
   #app.music-sky .category-chip{ background: var(--mu-card); border-color: var(--mu-line); }
   #app.music-sky .category-chip.active{ --chip-color: var(--mu-rose) !important; }
@@ -1574,17 +1572,6 @@
   .mu-artists{ display:flex; flex-direction:column; gap:6px; }
   .mu-artist{ font-size:.82rem; font-weight:600; }
   .mu-artist small{ color: var(--ink-soft); font-weight:400; margin-left:4px; }
-  .nat-stopall{ width:100%; margin-bottom:12px; background: var(--paper-raised); border:1px solid var(--line); border-radius:14px; padding:9px; font-weight:700; color: var(--ink); cursor:pointer; font-family:'Quicksand', sans-serif; }
-  .nat-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .nat-card{ background: var(--paper-raised); border:1px solid var(--line); border-radius:16px; padding:10px; }
-  .nat-card.on{ border-color: var(--teal); box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 15%, transparent); }
-  .nat-main{ width:100%; background:none; border:none; text-align:left; cursor:pointer; position:relative; padding:0; color: var(--ink); font-family:'Quicksand', sans-serif; }
-  .nat-ic{ display:block; width:52px; height:52px; margin-bottom:4px; }
-  .nat-ic svg{ width:100%; height:100%; display:block; }
-  .nat-main b{ display:block; font-size:.88rem; }
-  .nat-main small{ display:block; font-size:.68rem; color: var(--ink-soft); }
-  .nat-state{ position:absolute; right:0; top:4px; width:30px; height:30px; border-radius:50%; background: var(--teal); color:#fff; display:flex; align-items:center; justify-content:center; font-size:.7rem; }
-  .nat-vol{ width:100%; margin-top:8px; accent-color: var(--teal); }
   /* ---------- PARCOURS: planche de naturaliste ---------- */
   /* ---------- JEUX — Parcours « tapis de feutre » : fiche ivoire à liseré doré + classification en chemin doré ---------- */
   #app.pv-theme{
@@ -2551,6 +2538,7 @@
   .sleep-row{ display:flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
   .sleep-date{ display:flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--src-soft); }
   .sleep-date input{ border: none; border-radius: 12px; background: var(--src-chip); color: var(--src-ink); padding: 6px 8px; font: inherit; color-scheme: light; }
+  .sleep-night-to{ font-size: inherit; color: inherit; }
   .sleep-step{ display:flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--src-ink); }
   .sleep-step button{ width: 30px; height: 30px; border-radius: 50%; border: none; background: var(--src-chip); color: var(--src-title); font-size: 1.1rem; line-height: 1; }
   .bathroom-forgot-btn.danger{ color: var(--danger); }
@@ -4896,10 +4884,6 @@
   #app.mu-ms .breadcrumb-current{ color:var(--ms-ink); }
   #app.mu-ms .settings-btn{ color:var(--ms-soft); }
   .ms-hero{ position:relative; padding:2px 0 8px; margin-bottom:10px; }
-  .ms-tabs{ display:flex; align-items:center; justify-content:center; gap:28px; margin:4px 0 16px; }
-  .ms-tabs button{ background:none; border:none; padding:2px 0; font-family:'Lora', Georgia, serif; font-style:italic; font-size:1.08rem; color:var(--ms-faint); cursor:pointer; }
-  .ms-tabs button.on{ color:var(--ms-ink); }
-  .ms-tabs button.on::before, .ms-tabs button.on::after{ content:'·'; color:var(--ms-gold); margin:0 7px; font-style:normal; }
   /* the score: a framed page with a double gold rule and ornamented corners */
   .ms-card{ position:relative; padding:28px 22px 20px; background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--ms-card) 100%, #fff 30%), var(--ms-card)); box-shadow:0 10px 26px rgba(70,45,20,.13); }
   .ms-frame{ position:absolute; inset:5px; border:1.2px solid var(--ms-gold); border-radius:3px; pointer-events:none; }
@@ -5000,18 +4984,7 @@
   #app.mu-ms .games-stats-bar-fill{ background:var(--ms-soft); }
   #app.mu-ms .games-stats-bar-label{ color:var(--ms-ink); font-family:'Lora', Georgia, serif; font-style:italic; font-size:.95rem; }
   #app.mu-ms .games-stats-bar-meta, #app.mu-ms .translate-disclaimer{ color:var(--ms-soft); }
-  /* sons de nature */
-  #app.mu-ms .nat-grid{ gap:10px; }
-  #app.mu-ms .nat-card{ background:var(--ms-card); border:none; border-radius:6px; padding:10px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ms-soft) 45%, transparent), inset 0 0 0 4px var(--ms-card), inset 0 0 0 4.5px color-mix(in srgb, var(--ms-gold) 55%, transparent), 0 2px 4px rgba(60,40,20,.12); }
-  #app.mu-ms .nat-card.on{ box-shadow: inset 0 0 0 1px var(--ms-red), inset 0 0 0 4px var(--ms-card), inset 0 0 0 4.5px color-mix(in srgb, var(--ms-red) 50%, transparent), 0 2px 6px rgba(60,40,20,.18); }
-  #app.mu-ms .nat-ic{ width:58px; height:58px; margin-bottom:6px; }
-  #app.mu-ms .nat-main{ color:var(--ms-ink); }
-  #app.mu-ms .nat-main b{ font-family:'Lora', Georgia, serif; font-style:italic; font-weight:500; font-size:1.15rem; line-height:1.1; }
-  #app.mu-ms .nat-main small{ color:var(--ms-soft); font-size:.68rem; margin-top:2px; }
-  #app.mu-ms .nat-state{ width:30px; height:30px; background:var(--ms-blue); color:var(--ms-goldl); box-shadow:0 0 0 1.5px var(--ms-gold); font-size:.66rem; }
-  #app.mu-ms .nat-card.on .nat-state{ background:var(--ms-red); color:var(--ms-card); box-shadow:0 0 0 1.5px var(--ms-goldl); }
-  #app.mu-ms .nat-vol{ accent-color:var(--ms-soft); }
-  #app.mu-ms .nat-stopall{ background:transparent; border:1px solid color-mix(in srgb, var(--ms-red) 50%, transparent); box-shadow:none; color:var(--ms-red); border-radius:16px; font-family:'Lora', Georgia, serif; font-style:italic; font-size:1rem; font-weight:500; } #app.mu-ms .memory-win-card{ background:var(--ms-card); color:var(--ms-ink); }
+  #app.mu-ms .memory-win-card{ background:var(--ms-card); color:var(--ms-ink); }
   body:has(#app.mu-ms) .bottom-nav{ background:var(--ms-nav); border-top-color:color-mix(in srgb, var(--ms-soft) 30%, transparent); }
   body:has(#app.mu-ms) .bottom-nav .nav-item{ color:var(--ms-soft); }
   body:has(#app.mu-ms) .bottom-nav .nav-item.active{ color:var(--ms-red); }
@@ -8471,6 +8444,8 @@
   .jsub-pick{ flex-basis:100%; display:flex; flex-wrap:wrap; gap:6px; margin:0 0 4px 10px; padding:4px 0 4px 12px; border-left:2px solid color-mix(in srgb, var(--cat) 45%, transparent); }
   .jsub{ all:unset; cursor:pointer; padding:5px 11px; border-radius:14px; font-size:.8rem; font-weight:600; background:color-mix(in srgb, var(--cat) 16%, transparent); border:1px solid color-mix(in srgb, var(--cat) 50%, transparent); color:inherit; }
   .jsub.on{ background:var(--cat); border-color:var(--cat); color:#fff; }
+  .jsub.jsub-more{ -webkit-appearance:none; appearance:none; max-width:100%; font-style:italic; }
+  .jsub.jsub-more option{ font-style:normal; font-weight:500; color:#333; background:#fff; }
   .jsub.add{ background:transparent; border:1.5px dashed color-mix(in srgb, var(--cat) 60%, transparent); color:var(--season-accent, var(--journal-accent, #c25a26)); }
   .jsub-link{ all:unset; cursor:pointer; opacity:.85; }
   .jsub-link.has{ font-weight:700; color:var(--season-accent, var(--journal-accent, #c25a26)); opacity:1; }
@@ -8481,6 +8456,7 @@
   .jsub-hint{ text-align:center; font-size:.75rem; color:#9a8270; margin:3px 0 8px; }
   .jsub-row{ display:flex; align-items:center; gap:10px; border-bottom:1px solid #f0e4d8; }
   .jsub-name{ all:unset; cursor:pointer; flex:1; padding:12px 6px; font-family:'Lora', Georgia, serif; font-style:italic; font-weight:600; font-size:.98rem; }
+  .jsub-en{opacity:.6;font-weight:400}
   .jsub-uses{ font-size:.74rem; color:#9a8270; }
   .jsub-del{ all:unset; cursor:pointer; width:32px; height:32px; display:grid; place-items:center; color:#c25a26; }
   .jsub-del svg{ width:17px; height:17px; }
@@ -10792,6 +10768,7 @@
   .fz-oths{ justify-content:flex-start; } .fz-oth{ opacity:.85; }
   .fz-add{ all:unset; box-sizing:border-box; cursor:pointer; display:block; width:100%; text-align:center; padding:13px; border:1.5px dashed var(--fz-line); border-radius:16px; color:var(--fz-soft); font-size:.82rem; margin:4px 0 20px; }
   .fz-lnk{ all:unset; cursor:pointer; color:var(--fz-acc); font-size:.8rem; font-weight:500; align-self:flex-start; margin-top:4px; }
+  .fz-lnk.fz-chg{ display:inline; margin:0; font-size:inherit; text-decoration:underline; text-underline-offset:2px; }
   .fz-soft{ color:var(--fz-soft); font-size:.78rem; margin:2px 0; line-height:1.45; }
   .fz-pn{ background:var(--fz-pn); border:1px solid var(--fz-line); border-radius:22px; padding:15px; margin-bottom:12px; box-shadow:0 14px 30px -20px rgba(150,80,100,.35); }
   .fz-pn h3{ margin:0 0 6px; font-size:1.2rem; color:var(--fz-ink); }
@@ -11701,8 +11678,7 @@ const STRINGS = {
     music_add: '+ Ajouter de la musique',
     mu_now_label: 'En ce moment', mu_repertoire: 'Répertoire', mu_fav_short: 'Favori', mu_seek_label: 'Avancer dans le morceau', mu_shuffle_label: 'Lecture aléatoire', mu_prev_label: 'Morceau précédent', mu_next_label: 'Morceau suivant', mu_play_label: 'Lecture', mu_pause_label: 'Pause', mu_repeat_label: 'Répéter',
     
-    mu_hero_pick: 'Choisis un morceau, un artiste ou une playlist', mu_hero_empty: 'Ajoute tes premiers morceaux', nature_hero_title: 'Écouter la nature', music_sort_into: 'Ranger (dossiers et playlists)',
-    music_tab_library: 'Ma musique', nature_tab: 'Sons de nature',
+    mu_hero_pick: 'Choisis un morceau, un artiste ou une playlist', mu_hero_empty: 'Ajoute tes premiers morceaux',music_sort_into: 'Ranger (dossiers et playlists)',
     music_view_tracks: 'Morceaux', music_view_artists: 'Artistes', music_view_albums: 'Albums', music_view_playlists: 'Playlists', music_view_genres: 'Genres', music_unknown_genre: 'Sans genre', music_rename_genre_prompt: 'Genre (optionnel) : rock, pop, classique…', music_genre_scanning: 'Lecture des genres dans tes fichiers…',
     games_lang_refreshed: 'Langue changée : nouvelle partie avec des mots en français.', music_pl_new: '+ Nouvelle playlist', music_pl_none: 'Aucune playlist pour l’instant. Crée-en une, donne-lui un nom et choisis tes morceaux.', music_pl_name_prompt: 'Nom de la playlist :', music_pl_rename_prompt: 'Nouveau nom de la playlist :', music_pl_delete_confirm: 'Supprimer cette playlist ? Tes morceaux ne sont pas supprimés.', music_pl_edit: 'Choisir les morceaux', music_pl_pick_hint: 'Coche les morceaux à mettre dans la playlist.', music_pl_empty: 'Cette playlist est vide. Touche « Choisir les morceaux » pour en ajouter.', music_pl_none_available: 'Aucune playlist pour l’instant. Crée-en une dans l’onglet « Playlist ».',
     music_unknown_artist: 'Artiste inconnu', music_unknown_album: 'Sans album', music_n_tracks: n => `${n} morceau${n > 1 ? 'x' : ''}`, music_play: 'Écouter', music_filter_clear: 'Retirer le filtre',
@@ -11717,18 +11693,17 @@ const STRINGS = {
     music_bilan_month: 'Ce mois', music_bilan_year: 'Cette année', music_bilan_all: 'Depuis toujours', music_bilan_empty: 'Pas encore d’écoute sur cette période.',
     music_bilan_time: 'Temps d’écoute', music_bilan_days: 'Jours en musique', music_bilan_top: 'Ton top', music_bilan_artists: 'Tes artistes', music_bilan_library: 'Ta bibliothèque',
     music_minutes: n => `${n} min`, music_less_minute: '< 1 min', music_hours: (h, m) => `${h} h ${String(m).padStart(2, '0')}`,
-    nature_intro: 'Des sons créés par l’appli, sans fichier. Tu peux en écouter plusieurs à la fois ; ta musique se met en pause.',
-    nature_rain: 'Pluie', nature_rain_desc: 'une averse douce', nature_waves: 'Vagues', nature_waves_desc: 'la mer qui va et vient', nature_wind: 'Vent', nature_wind_desc: 'des rafales dans les arbres',
-    nature_fire: 'Feu de cheminée', nature_fire_desc: 'braises et crépitements', nature_stream: 'Ruisseau', nature_stream_desc: 'l’eau sur les cailloux', nature_crickets: 'Nuit d’été', nature_crickets_desc: 'grillons sous la lune',
-    nature_stop_all: 'Tout arrêter', nature_volume: 'Volume', nature_unsupported: 'Ton navigateur ne peut pas créer ces sons.',
-    nature_note: 'Selon ton téléphone, les sons peuvent s’arrêter quand l’écran se verrouille.',
-    nature_storm: 'Orage', nature_storm_desc: 'la pluie et le tonnerre au loin', nature_window: 'Pluie sur la vitre', nature_window_desc: 'des gouttes qui tapotent doucement',
-    nature_lake: 'Clapotis du lac', nature_lake_desc: 'de petites vagues contre une barque', nature_waterfall: 'Cascade', nature_waterfall_desc: 'l’eau qui tombe sans fin',
-    nature_winterwind: 'Vent d’hiver', nature_winterwind_desc: 'un souffle feutré sous la neige', nature_forest: 'Forêt', nature_forest_desc: 'le feuillage et quelques oiseaux',
-    nature_birds: 'Oiseaux à l’aube', nature_birds_desc: 'de petits chants qui s’éveillent', nature_owl: 'Chouette dans la nuit', nature_owl_desc: 'des hululements lointains',
-    nature_chimes: 'Carillon à vent', nature_chimes_desc: 'des notes cristallines dans la brise', nature_bowl: 'Bol chantant', nature_bowl_desc: 'une longue note qui résonne',
-    
 
+
+
+
+
+
+
+
+
+
+    
     music_empty: 'Aucune musique importée pour le moment',
     music_rename: 'Renommer',
     music_rename_title_prompt: 'Titre du morceau',
@@ -13962,6 +13937,7 @@ const STRINGS = {
     sleep_dial_empty: 'Choisis tes heures',
     sleep_kind_night: 'Nuit',
     sleep_bed_date_short: 'Coucher le',
+    sleep_night_of_label: 'Nuit du', sleep_night_to: (d) => `au ${d}`,
     sleep_nap_date: 'Le',
     undo_deleted_bathroom: 'Passage supprimé',
     health_deprime: 'Déprime',
@@ -15483,8 +15459,7 @@ const STRINGS = {
     music_add: '+ Add music',
     mu_now_label: 'Now playing', mu_repertoire: 'Repertoire', mu_fav_short: 'Favourite', mu_seek_label: 'Seek in the track', mu_shuffle_label: 'Shuffle', mu_prev_label: 'Previous track', mu_next_label: 'Next track', mu_play_label: 'Play', mu_pause_label: 'Pause', mu_repeat_label: 'Repeat',
     
-    mu_hero_pick: 'Pick a track, an artist or a playlist', mu_hero_empty: 'Add your first tracks', nature_hero_title: 'Listen to nature', music_sort_into: 'Organise (folders and playlists)',
-    music_tab_library: 'My music', nature_tab: 'Nature sounds',
+    mu_hero_pick: 'Pick a track, an artist or a playlist', mu_hero_empty: 'Add your first tracks',music_sort_into: 'Organise (folders and playlists)',
     music_view_tracks: 'Tracks', music_view_artists: 'Artists', music_view_albums: 'Albums', music_view_playlists: 'Playlists', music_view_genres: 'Genres', music_unknown_genre: 'No genre', music_rename_genre_prompt: 'Genre (optional): rock, pop, classical…', music_genre_scanning: 'Reading genres from your files…',
     games_lang_refreshed: 'Language changed: new round with English words.', music_pl_new: '+ New playlist', music_pl_none: 'No playlists yet. Create one, name it and pick your tracks.', music_pl_name_prompt: 'Playlist name:', music_pl_rename_prompt: 'New playlist name:', music_pl_delete_confirm: 'Delete this playlist? Your tracks are not deleted.', music_pl_edit: 'Choose tracks', music_pl_pick_hint: 'Tick the tracks to put in the playlist.', music_pl_empty: 'This playlist is empty. Tap “Choose tracks” to add some.', music_pl_none_available: 'No playlists yet. Create one in the “Playlists” tab.',
     music_unknown_artist: 'Unknown artist', music_unknown_album: 'No album', music_n_tracks: n => `${n} track${n === 1 ? '' : 's'}`, music_play: 'Play', music_filter_clear: 'Clear filter',
@@ -15499,18 +15474,17 @@ const STRINGS = {
     music_bilan_month: 'This month', music_bilan_year: 'This year', music_bilan_all: 'All time', music_bilan_empty: 'No listening in this period yet.',
     music_bilan_time: 'Listening time', music_bilan_days: 'Days with music', music_bilan_top: 'Your top', music_bilan_artists: 'Your artists', music_bilan_library: 'Your library',
     music_minutes: n => `${n} min`, music_less_minute: '< 1 min', music_hours: (h, m) => `${h} h ${String(m).padStart(2, '0')}`,
-    nature_intro: 'Sounds made by the app, no files needed. You can play several at once; your music pauses.',
-    nature_rain: 'Rain', nature_rain_desc: 'a gentle shower', nature_waves: 'Waves', nature_waves_desc: 'the sea coming and going', nature_wind: 'Wind', nature_wind_desc: 'gusts through the trees',
-    nature_fire: 'Fireplace', nature_fire_desc: 'embers and crackles', nature_stream: 'Stream', nature_stream_desc: 'water over pebbles', nature_crickets: 'Summer night', nature_crickets_desc: 'crickets under the moon',
-    nature_stop_all: 'Stop all', nature_volume: 'Volume', nature_unsupported: 'Your browser can’t create these sounds.',
-    nature_note: 'Depending on your phone, sounds may stop when the screen locks.',
-    nature_storm: 'Thunderstorm', nature_storm_desc: 'rain and distant thunder', nature_window: 'Rain on the window', nature_window_desc: 'drops gently tapping',
-    nature_lake: 'Lapping lake', nature_lake_desc: 'small waves against a boat', nature_waterfall: 'Waterfall', nature_waterfall_desc: 'endless falling water',
-    nature_winterwind: 'Winter wind', nature_winterwind_desc: 'a muffled breath under the snow', nature_forest: 'Forest', nature_forest_desc: 'rustling leaves and a few birds',
-    nature_birds: 'Birds at dawn', nature_birds_desc: 'little songs waking up', nature_owl: 'Owl at night', nature_owl_desc: 'distant hoots',
-    nature_chimes: 'Wind chimes', nature_chimes_desc: 'crystal notes in the breeze', nature_bowl: 'Singing bowl', nature_bowl_desc: 'one long resonant note',
-    
 
+
+
+
+
+
+
+
+
+
+    
     music_empty: 'No music imported yet',
     music_rename: 'Rename',
     music_rename_title_prompt: 'Track title',
@@ -17744,6 +17718,7 @@ const STRINGS = {
     sleep_dial_empty: 'Pick your times',
     sleep_kind_night: 'Night',
     sleep_bed_date_short: 'Went to bed on',
+    sleep_night_of_label: 'Night of', sleep_night_to: (d) => `to ${d}`,
     sleep_nap_date: 'On',
     undo_deleted_bathroom: 'Visit deleted',
     health_deprime: 'Low mood',
@@ -20829,7 +20804,7 @@ const state = {
   musicFavoritesOnly: false,
   musicSearchQuery: '',
   musicQueue: [],
-  musicTab: 'library', musicView: 'tracks', musicGroupFilter: null, musicListenLog: {}, musicSettings: {}, musicStatsPeriod: 'month', musicStatsAnchor: null, musicResumedFrom: 0,
+  musicView: 'tracks', musicGroupFilter: null, musicListenLog: {}, musicSettings: {}, musicStatsPeriod: 'month', musicStatsAnchor: null, musicResumedFrom: 0,
   learningLang: {}, teacherHistory: {}, fantasy: {}, gardenPlants: [], gardenSowings: [], gardenBalcony: null, gardenEncPhotos: {}, gardenChat: { msgs: [] }, gardenIdent: [], gardenSettings: {}, gardenDone: {}, gdStack: [], gdIdx: 0, gdTab: 'care', gdJTab: 'chat', diyProgress: {}, diyToolbox: [], diyHome: { rooms: [] }, diyChat: { msgs: [] }, diyIdent: [], dyStack: [], dyJTab: 'chat', cookProgress: {}, cookWorld: {}, cookChat: { msgs: [] }, cookIdent: [], cookLexSeen: [], ckStack: [], ckJTab: 'chat', langEx: null, langReview: null, langSpeak: null, langDict: null, langLessonId: null, langTestResult: null, langShowAllLessons: false, langShowAllPits: false, teacherTab: 'conv', teacherDraft: '', teacherFixDraft: '', teacherLoading: null,
   asmrTracks: [], asmrLog: {}, asmrSettings: {}, asmrCurrentId: null, asmrIsPlaying: false, asmrTime: 0, asmrDuration: 0, asmrRowMenu: null, asmrTab: 'files', asmrDetail: null, asmrSort: 'recent', asmrSearch: '', asmrQueue: [], asmrEdit: null, asmrNight: false, asmrNightAwake: false, asmrTimerOpen: false, asmrSleepEnd: null, asmrSleepTotal: 0, asmrFading: false,
   globalSearchQuery: '',
@@ -23313,7 +23288,6 @@ function getMusicAudioEl(){
     render();
   });
   musicAudioEl.addEventListener('play', () => {
-    natureStopAll();
     try{ asmrStopAll(); }catch(_){}
     state.musicIsPlaying = true;
     if('mediaSession' in navigator){ try{ navigator.mediaSession.playbackState = 'playing'; }catch(e){} }
@@ -24529,7 +24503,7 @@ function toggleMusicRepeat(){
 
 // Reads a File's duration without blocking the import loop on it: loaded into a
 // throwaway <audio> element, resolved once metadata is ready (or on error, with 0).
-// ---------- MUSIQUE v251: artistes/albums, humeurs, reprise & marque-pages, bilan, fondu, sons de nature ----------
+// ---------- MUSIQUE v251: artistes/albums, humeurs, reprise & marque-pages, bilan, fondu ----------
 const MUSIC_CROSSFADES = [0, 3, 6, 10];
 const MUSIC_RESUME_MIN_SECONDS = 480; // only long files (podcasts, audiobooks, mixes) resume where they stopped
 
@@ -24537,7 +24511,7 @@ function musicSettings(){
   if(!state.musicSettings || typeof state.musicSettings !== 'object') state.musicSettings = {};
   const s = state.musicSettings;
   if(!MUSIC_CROSSFADES.includes(s.crossfade)) s.crossfade = 0;
-  if(!s.nature || typeof s.nature !== 'object') s.nature = {};
+  delete s.nature; // sons de nature retirés (v293)
   return s;
 }
 let musicSettingsSaveTimer = null;
@@ -24547,7 +24521,6 @@ function saveMusicSettingsSoon(){
 }
 
 // ---- tabs, views, group filters ----
-function setMusicTab(tab){ state.musicTab = tab === 'nature' ? 'nature' : 'library'; render(); }
 function setMusicView(view){
   state.musicView = ['tracks', 'artists', 'albums', 'genres', 'playlists'].includes(view) ? view : 'tracks';
   if(state.musicView === 'albums'){ musicScanAlbums(); musicScanAlbumCovers(); }
@@ -25290,21 +25263,14 @@ function msUpdateStaff(){
   if(cur) cur.setAttribute('transform', `translate(${(MS_STAFF.x0 + MS_STAFF.w * frac).toFixed(1)} 0)`);
 }
 function renderMusicHero(queueOnly){
-  const nature = state.musicTab === 'nature';
   const track = state.musicTracks.find(t => t.id === state.currentMusicTrackId);
-  const tabs = `<div class="ms-tabs" role="tablist">
-      <button type="button" role="tab" aria-selected="${!nature}" class="${!nature ? 'on' : ''}" onclick="setMusicTab('library')">${tr('music_tab_library')}</button>
-      <button type="button" role="tab" aria-selected="${nature}" class="${nature ? 'on' : ''}" onclick="setMusicTab('nature')">${tr('nature_tab')}</button>
-    </div>`;
   let body = '';
   if(queueOnly) body = renderMusicNowPlaying();
-  else if(nature) body = msInitialBlock(tr('nature_hero_title'), escapeHtml(tr('nature_intro')));
   else if(track) body = renderMusicNowPlaying();
   else body = msInitialBlock(tr(state.musicTracks.length ? 'mu_hero_pick' : 'mu_hero_empty'), '');
   return `<div class="ms-hero ${queueOnly ? 'ms-compact' : ''}">
-    ${queueOnly ? '' : tabs}
     <div class="ms-card">${msFrame()}${body}</div>
-    ${!queueOnly && !nature ? `<button type="button" class="ms-add" onclick="document.getElementById('musicFileInput').click()">${tr('music_add')}</button>` : ''}
+    ${!queueOnly ? `<button type="button" class="ms-add" onclick="document.getElementById('musicFileInput').click()">${tr('music_add')}</button>` : ''}
   </div>`;
 }
 function renderMusicNowPlaying(){
@@ -25392,307 +25358,6 @@ function msTrackRowHtml(t, i){
     </div></div>` : ''}`;
 }
 
-// ---------- SONS DE NATURE (Web Audio, no files) ----------
-const NATURE_SOUNDS = ['rain', 'storm', 'window', 'waves', 'lake', 'stream', 'waterfall', 'wind', 'winterwind', 'forest', 'birds', 'fire', 'crickets', 'owl', 'chimes', 'bowl'];
-let natureCtx = null;
-const natureNodes = {};
-const natureBuffers = {};
-function natureEnsureCtx(){
-  if(!natureCtx){
-    const AC = window.AudioContext || window.webkitAudioContext;
-    if(!AC) return null;
-    natureCtx = new AC();
-  }
-  if(natureCtx.state === 'suspended') natureCtx.resume();
-  return natureCtx;
-}
-function natureNoise(ctx, kind){
-  if(natureBuffers[kind]) return natureBuffers[kind];
-  const len = ctx.sampleRate * 6;
-  const buf = ctx.createBuffer(1, len, ctx.sampleRate);
-  const d = buf.getChannelData(0);
-  let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0, last = 0;
-  for(let i = 0; i < len; i++){
-    const w = Math.random() * 2 - 1;
-    if(kind === 'white') d[i] = w * .5;
-    else if(kind === 'brown'){ last = (last + .02 * w) / 1.02; d[i] = last * 3.5; }
-    else {
-      b0 = .99886 * b0 + w * .0555179; b1 = .99332 * b1 + w * .0750759; b2 = .969 * b2 + w * .153852;
-      b3 = .8665 * b3 + w * .3104856; b4 = .55 * b4 + w * .5329522; b5 = -.7616 * b5 - w * .016898;
-      d[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + w * .5362) * .11; b6 = w * .115926;
-    }
-  }
-  natureBuffers[kind] = buf;
-  return buf;
-}
-function natureSrc(ctx, kind){ const s = ctx.createBufferSource(); s.buffer = natureNoise(ctx, kind); s.loop = true; s.loopStart = Math.random() * 2; s.start(0, Math.random() * 5); return s; }
-function natureFilter(ctx, type, freq, q){ const f = ctx.createBiquadFilter(); f.type = type; f.frequency.value = freq; if(q) f.Q.value = q; return f; }
-function natureGain(ctx, v){ const g = ctx.createGain(); g.gain.value = v; return g; }
-function natureLfo(ctx, freq, depth, target){ const o = ctx.createOscillator(); o.frequency.value = freq; const g = natureGain(ctx, depth); o.connect(g); g.connect(target); o.start(); return o; }
-function natureBuild(ctx, id, out){
-  const stops = [];
-  const chain = (...nodes) => { for(let i = 0; i < nodes.length - 1; i++) nodes[i].connect(nodes[i + 1]); return nodes[nodes.length - 1]; };
-  if(id === 'rain'){
-    const a = natureSrc(ctx, 'pink'); chain(a, natureFilter(ctx, 'highpass', 450), natureFilter(ctx, 'lowpass', 6500), natureGain(ctx, 1.1), out);
-    const b = natureSrc(ctx, 'white'); chain(b, natureFilter(ctx, 'bandpass', 5200, 1.2), natureGain(ctx, .12), out);
-    stops.push(a, b);
-  }else if(id === 'waves'){
-    const a = natureSrc(ctx, 'brown'); const g = natureGain(ctx, .55);
-    chain(a, natureFilter(ctx, 'lowpass', 750), g, out);
-    stops.push(a, natureLfo(ctx, .085, .45, g.gain));
-    const b = natureSrc(ctx, 'pink'); const g2 = natureGain(ctx, .08);
-    chain(b, natureFilter(ctx, 'highpass', 1800), g2, out);
-    stops.push(b, natureLfo(ctx, .085, .07, g2.gain));
-  }else if(id === 'wind'){
-    const a = natureSrc(ctx, 'pink'); const bp = natureFilter(ctx, 'bandpass', 520, .9); const g = natureGain(ctx, .9);
-    chain(a, bp, g, out);
-    stops.push(a, natureLfo(ctx, .055, 280, bp.frequency), natureLfo(ctx, .11, .35, g.gain));
-  }else if(id === 'fire'){
-    const a = natureSrc(ctx, 'brown'); chain(a, natureFilter(ctx, 'lowpass', 320), natureGain(ctx, .8), out);
-    stops.push(a);
-    const hp = natureFilter(ctx, 'highpass', 1600); hp.connect(out);
-    const timer = setInterval(() => {
-      if(Math.random() > .4) return;
-      const t0 = ctx.currentTime + Math.random() * .08;
-      const s = ctx.createBufferSource(); s.buffer = natureNoise(ctx, 'white');
-      const g = ctx.createGain(); const peak = .25 + Math.random() * .7, dec = .015 + Math.random() * .05;
-      g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(peak, t0 + .002); g.gain.exponentialRampToValueAtTime(.001, t0 + dec);
-      s.connect(g); g.connect(hp); s.start(t0, Math.random() * 5, dec + .02);
-    }, 90);
-    stops.push({ stop: () => clearInterval(timer) });
-  }else if(id === 'stream'){
-    const a = natureSrc(ctx, 'white'); chain(a, natureFilter(ctx, 'bandpass', 950, .6), natureGain(ctx, .45), out);
-    const b = natureSrc(ctx, 'white'); const g = natureGain(ctx, .12);
-    chain(b, natureFilter(ctx, 'bandpass', 2600, 2.2), g, out);
-    stops.push(a, b, natureLfo(ctx, 3.7, .09, g.gain));
-  }else if(id === 'crickets'){
-    const air = natureSrc(ctx, 'brown'); chain(air, natureFilter(ctx, 'lowpass', 260), natureGain(ctx, .25), out);
-    const o = ctx.createOscillator(); o.frequency.value = 4400; const am = natureGain(ctx, 0);
-    o.connect(am); am.connect(natureGain(ctx, .06)).connect(out); o.start();
-    const timer = setInterval(() => {
-      if(Math.random() < .25) return;
-      let t = ctx.currentTime + Math.random() * .3;
-      const n = 2 + Math.floor(Math.random() * 3);
-      for(let i = 0; i < n; i++){ am.gain.setValueAtTime(0, t); am.gain.linearRampToValueAtTime(1, t + .008); am.gain.linearRampToValueAtTime(0, t + .035); t += .06; }
-    }, 750);
-    stops.push(air, o, { stop: () => clearInterval(timer) });
-  }else{
-    stops.push(...natureBuildExtra(ctx, id, out, chain));
-  }
-  return stops;
-}
-function natureActiveIds(){ return NATURE_SOUNDS.filter(id => natureNodes[id]); }
-function natureVolume(id){ const v = musicSettings().nature[id]; return typeof v === 'number' ? v : .6; }
-function natureStart(id){
-  const ctx = natureEnsureCtx();
-  if(!ctx){ showToast(tr('nature_unsupported')); return; }
-  if(musicAudioEl && !musicAudioEl.paused) musicAudioEl.pause();
-  try{ asmrStopAll(); }catch(_){}
-  const out = natureGain(ctx, 0);
-  out.connect(ctx.destination);
-  out.gain.linearRampToValueAtTime(natureVolume(id), ctx.currentTime + 1.5);
-  natureNodes[id] = { out, stops: natureBuild(ctx, id, out) };
-}
-function natureStop(id){
-  const n = natureNodes[id];
-  if(!n) return;
-  delete natureNodes[id];
-  const ctx = natureCtx;
-  try{
-    n.out.gain.cancelScheduledValues(ctx.currentTime);
-    n.out.gain.setValueAtTime(n.out.gain.value, ctx.currentTime);
-    n.out.gain.linearRampToValueAtTime(0, ctx.currentTime + .8);
-  }catch(_){}
-  setTimeout(() => { n.stops.forEach(s => { try{ s.stop(); }catch(_){} }); try{ n.out.disconnect(); }catch(_){} }, 900);
-}
-function natureToggle(id){
-  if(!NATURE_SOUNDS.includes(id)) return;
-  if(natureNodes[id]) natureStop(id); else natureStart(id);
-  render();
-}
-function natureStopAll(){ const had = natureActiveIds().length; natureActiveIds().forEach(natureStop); if(had) render(); }
-function natureSetVolume(id, v){
-  const s = musicSettings();
-  s.nature[id] = Math.max(0, Math.min(1, Number(v) || 0));
-  const n = natureNodes[id];
-  if(n && natureCtx){ n.out.gain.cancelScheduledValues(natureCtx.currentTime); n.out.gain.setTargetAtTime(s.nature[id], natureCtx.currentTime, .1); }
-  saveMusicSettingsSoon();
-}
-// ---- Sons de nature : nouveaux sons (toujours générés par l'appli, sans fichier) ----
-function natureEvery(minMs, maxMs, fn){
-  let alive = true, tid = null;
-  const loop = () => { if(!alive) return; try{ fn(); }catch(_){} tid = setTimeout(loop, minMs + Math.random() * (maxMs - minMs)); };
-  tid = setTimeout(loop, 200 + Math.random() * minMs);
-  return { stop: () => { alive = false; clearTimeout(tid); } };
-}
-function natureTone(ctx, out, { freq, freqEnd, type = 'sine', t0, attack = .01, dur = .3, peak = .2, filter }){
-  const o = ctx.createOscillator(); o.type = type;
-  o.frequency.setValueAtTime(freq, t0);
-  if(freqEnd) o.frequency.exponentialRampToValueAtTime(freqEnd, t0 + dur);
-  const g = ctx.createGain();
-  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(peak, t0 + attack); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-  o.connect(g);
-  if(filter){ g.connect(filter); } else g.connect(out);
-  o.start(t0); o.stop(t0 + dur + .05);
-}
-function natureBurst(ctx, dest, { kind = 'white', t0, attack = .005, dur = .05, peak = .5 }){
-  const s = ctx.createBufferSource(); s.buffer = natureNoise(ctx, kind);
-  const g = ctx.createGain();
-  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(peak, t0 + attack); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-  s.connect(g); g.connect(dest); s.start(t0, Math.random() * 4, dur + .1);
-}
-function natureBirdPhrase(ctx, out, level){
-  let t = ctx.currentTime + .05;
-  const kind = Math.random();
-  if(kind < .4){ // trille
-    const f = 3000 + Math.random() * 1200, n = 4 + Math.floor(Math.random() * 6);
-    for(let i = 0; i < n; i++){ natureTone(ctx, out, { freq: f, freqEnd: f * 1.18, t0: t, attack: .008, dur: .05, peak: .05 * level }); t += .07; }
-  } else if(kind < .75){ // sifflement qui monte
-    const f = 1700 + Math.random() * 700;
-    natureTone(ctx, out, { freq: f, freqEnd: f * 1.45, t0: t, attack: .04, dur: .32, peak: .06 * level });
-    natureTone(ctx, out, { freq: f * 1.3, freqEnd: f * 1.05, t0: t + .4, attack: .03, dur: .26, peak: .05 * level });
-  } else { // petits pépiements
-    const n = 2 + Math.floor(Math.random() * 3);
-    for(let i = 0; i < n; i++){ const f = 3600 + Math.random() * 1400; natureTone(ctx, out, { freq: f, freqEnd: f * .7, t0: t, attack: .006, dur: .08, peak: .05 * level }); t += .12 + Math.random() * .08; }
-  }
-}
-function natureBuildExtra(ctx, id, out, chain){
-  const stops = [];
-  if(id === 'storm'){
-    const a = natureSrc(ctx, 'pink'); chain(a, natureFilter(ctx, 'highpass', 380), natureFilter(ctx, 'lowpass', 5200), natureGain(ctx, 1), out);
-    stops.push(a);
-    const lp = natureFilter(ctx, 'lowpass', 180); const tg = natureGain(ctx, 1.6); lp.connect(tg); tg.connect(out);
-    stops.push(natureEvery(9000, 22000, () => {
-      const t0 = ctx.currentTime + .1, len = 3 + Math.random() * 3;
-      natureBurst(ctx, lp, { kind: 'brown', t0, attack: .25 + Math.random() * .4, dur: len, peak: .6 + Math.random() * .4 });
-      if(Math.random() < .5) natureBurst(ctx, lp, { kind: 'brown', t0: t0 + .6, attack: .1, dur: len * .7, peak: .45 });
-    }));
-  } else if(id === 'window'){
-    const a = natureSrc(ctx, 'pink'); chain(a, natureFilter(ctx, 'highpass', 600), natureFilter(ctx, 'lowpass', 3200), natureGain(ctx, .45), out);
-    stops.push(a);
-    const bp = natureFilter(ctx, 'bandpass', 3800, 1.4); bp.connect(out);
-    stops.push(natureEvery(60, 260, () => {
-      const t0 = ctx.currentTime + Math.random() * .05;
-      natureBurst(ctx, bp, { t0, attack: .002, dur: .025 + Math.random() * .03, peak: .2 + Math.random() * .4 });
-      if(Math.random() < .12) natureTone(ctx, out, { freq: 1300 + Math.random() * 1400, freqEnd: 900, t0, attack: .003, dur: .07, peak: .03 });
-    }));
-  } else if(id === 'birds'){
-    const air = natureSrc(ctx, 'brown'); chain(air, natureFilter(ctx, 'lowpass', 300), natureGain(ctx, .12), out);
-    stops.push(air, natureEvery(900, 3600, () => natureBirdPhrase(ctx, out, 1)));
-  } else if(id === 'forest'){
-    const a = natureSrc(ctx, 'pink'); const bp = natureFilter(ctx, 'bandpass', 900, .5); const g = natureGain(ctx, .6);
-    chain(a, bp, g, out);
-    stops.push(a, natureLfo(ctx, .07, 350, bp.frequency), natureLfo(ctx, .13, .22, g.gain));
-    stops.push(natureEvery(3500, 9000, () => natureBirdPhrase(ctx, out, .6)));
-  } else if(id === 'waterfall'){
-    const a = natureSrc(ctx, 'white'); chain(a, natureFilter(ctx, 'lowpass', 2600), natureGain(ctx, .5), out);
-    const b = natureSrc(ctx, 'brown'); chain(b, natureFilter(ctx, 'lowpass', 420), natureGain(ctx, .9), out);
-    stops.push(a, b);
-  } else if(id === 'lake'){
-    const a = natureSrc(ctx, 'brown'); const g = natureGain(ctx, .35);
-    chain(a, natureFilter(ctx, 'lowpass', 520), g, out);
-    stops.push(a, natureLfo(ctx, .32, .25, g.gain));
-    const bp = natureFilter(ctx, 'bandpass', 1100, 1.1); bp.connect(out);
-    stops.push(natureEvery(1400, 4200, () => {
-      const t0 = ctx.currentTime + .05;
-      natureBurst(ctx, bp, { kind: 'pink', t0, attack: .03, dur: .18 + Math.random() * .15, peak: .35 });
-      if(Math.random() < .5) natureBurst(ctx, bp, { kind: 'pink', t0: t0 + .25, attack: .02, dur: .12, peak: .2 });
-    }));
-  } else if(id === 'winterwind'){
-    const a = natureSrc(ctx, 'pink'); const bp = natureFilter(ctx, 'bandpass', 340, 1.2); const g = natureGain(ctx, .9);
-    chain(a, bp, g, out);
-    stops.push(a, natureLfo(ctx, .04, 160, bp.frequency), natureLfo(ctx, .09, .4, g.gain));
-    const b = natureSrc(ctx, 'white'); const bp2 = natureFilter(ctx, 'bandpass', 1300, 9); const g2 = natureGain(ctx, .05);
-    chain(b, bp2, g2, out);
-    stops.push(b, natureLfo(ctx, .06, 400, bp2.frequency), natureLfo(ctx, .05, .04, g2.gain));
-  } else if(id === 'chimes'){
-    const air = natureSrc(ctx, 'pink'); chain(air, natureFilter(ctx, 'bandpass', 500, .8), natureGain(ctx, .12), out);
-    const notes = [1046.5, 1174.7, 1318.5, 1568, 1760, 2093];
-    stops.push(air, natureEvery(700, 2600, () => {
-      let t = ctx.currentTime + .05;
-      const n = 1 + Math.floor(Math.random() * 3);
-      for(let i = 0; i < n; i++){
-        const f = notes[Math.floor(Math.random() * notes.length)];
-        natureTone(ctx, out, { freq: f, t0: t, attack: .004, dur: 3.2, peak: .05 });
-        natureTone(ctx, out, { freq: f * 2.76, t0: t, attack: .003, dur: 1.2, peak: .012 });
-        t += .18 + Math.random() * .35;
-      }
-    }));
-  } else if(id === 'bowl'){
-    const base = 196;
-    const mk = (f, v) => { const o = ctx.createOscillator(); o.frequency.value = f; const g = natureGain(ctx, v); o.connect(g); g.connect(out); o.start(); return [o, g]; };
-    const [o1, g1] = mk(base, .1), [o2] = mk(base * 1.006, .08), [o3, g3] = mk(base * 2.71, .025), [o4] = mk(base * 5.15, .006);
-    stops.push(o1, o2, o3, o4, natureLfo(ctx, .18, .04, g1.gain), natureLfo(ctx, .11, .012, g3.gain));
-    stops.push(natureEvery(11000, 16000, () => {
-      const t0 = ctx.currentTime + .05;
-      natureTone(ctx, out, { freq: base * 2, t0, attack: .01, dur: 6, peak: .07 });
-      natureTone(ctx, out, { freq: base * 2.71 * 2, t0, attack: .01, dur: 3, peak: .015 });
-    }));
-  } else if(id === 'owl'){
-    const air = natureSrc(ctx, 'brown'); chain(air, natureFilter(ctx, 'lowpass', 240), natureGain(ctx, .22), out);
-    const lp = natureFilter(ctx, 'lowpass', 900); lp.connect(out);
-    stops.push(air, natureEvery(6000, 14000, () => {
-      let t = ctx.currentTime + .1;
-      const hoo = (d, f) => { natureTone(ctx, out, { freq: f, freqEnd: f * .9, t0: t, attack: .07, dur: d, peak: .12, filter: lp }); t += d + .12; };
-      hoo(.38, 400); t += .35; hoo(.22, 410); hoo(.22, 400); hoo(.5, 380);
-    }));
-  }
-  return stops;
-}
-const NATURE_SKY = {
-  rain: ['#93A9BE', '#D6E0E8'], waves: ['#F2C9A8', '#BFDCE6'], wind: ['#B8CCE0', '#E8EEF2'], fire: ['#3A2E4A', '#8A5A6A'], stream: ['#BFD8C4', '#EEF2E6'], crickets: ['#1E2A50', '#4A5A8A'],
-  storm: ['#3E4462', '#7E86A2'], window: ['#A6B4C4', '#DCE2E8'], birds: ['#F6D8B8', '#E8EEF2'], forest: ['#A8C49A', '#E6EEDC'], waterfall: ['#A9C8D8', '#E2EEF0'], lake: ['#E8C8D4', '#C8DCEA'],
-  winterwind: ['#C8D4E4', '#F2F4F6'], chimes: ['#E8D8F0', '#F6EEE6'], bowl: ['#E9DCC8', '#F6F0E6'], owl: ['#1A2246', '#3E4A7A'],
-};
-function natureMotif(id){
-  const W = '#FFFDF6';
-  const cloud = (dy = 0) => `<path d="M12 ${34 + dy} Q8 ${25 + dy} 17 ${23 + dy} Q19 ${13 + dy} 30 ${15 + dy} Q38 ${11 + dy} 42 ${20 + dy} Q51 ${20 + dy} 49 ${30 + dy} Q49 ${35 + dy} 43 ${35 + dy} L16 ${35 + dy} Q12 ${35 + dy} 12 ${34 + dy}Z" fill="${W}" fill-opacity=".92"/>`;
-  const drops = (pts, op = .75) => pts.map(([x, y]) => `<path d="M${x} ${y} q-2.2 3.6 0 5 q2.2 -1.4 0 -5Z" fill="${W}" fill-opacity="${op}"/>`).join('');
-  const bird = (x, y, s = 1, op = .9) => `<path d="M${x - 6 * s} ${y} Q${x - 3 * s} ${y - 4 * s} ${x} ${y} Q${x + 3 * s} ${y - 4 * s} ${x + 6 * s} ${y}" stroke="${W}" stroke-opacity="${op}" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
-  switch(id){
-    case 'rain': return cloud() + drops([[18, 41], [27, 44], [36, 41], [22, 50], [32, 51]]);
-    case 'storm': return cloud(-4) + `<path d="M31 31 L24 43 L30 43 L26 54 L38 38 L32 38 L36 31Z" fill="#F6D27A"/>`;
-    case 'window': return `<rect x="13" y="10" width="34" height="40" rx="3" fill="none" stroke="${W}" stroke-width="2"/><path d="M30 10 V50 M13 30 H47" stroke="${W}" stroke-width="1.5"/>` + drops([[19, 16], [39, 20], [22, 36], [36, 40], [41, 33]], .85);
-    case 'waves': return [26, 36, 46].map((y, i) => `<path d="M6 ${y} Q14 ${y - 8} 22 ${y} T38 ${y} T54 ${y} L54 ${y + 6} L6 ${y + 6}Z" fill="${W}" fill-opacity="${.55 + i * .15}"/>`).join('');
-    case 'wind': return `<path d="M8 22 H34 Q42 22 42 15 Q42 9 35 10" fill="none" stroke="${W}" stroke-width="2.2" stroke-linecap="round"/><path d="M8 31 H44 Q52 31 51 38 Q50 44 43 43" fill="none" stroke="${W}" stroke-width="2.2" stroke-linecap="round"/><path d="M12 40 H28" stroke="${W}" stroke-width="2.2" stroke-linecap="round"/>`;
-    case 'winterwind': return `<path d="M8 24 H36 Q44 24 43 17 Q42 12 36 13" fill="none" stroke="${W}" stroke-width="2" stroke-linecap="round"/><path d="M8 34 H40" stroke="${W}" stroke-width="2" stroke-linecap="round"/>` + [[16, 44], [30, 46], [44, 42], [24, 14], [48, 30]].map(([x, y]) => `<g transform="translate(${x} ${y})" stroke="${W}" stroke-width="1.2" stroke-linecap="round">${[0, 60, 120].map(a => `<path d="M-3 0 L3 0" transform="rotate(${a})"/>`).join('')}</g>`).join('');
-    case 'fire': return `<path d="M30 10 Q42 22 39 32 Q46 27 44 18 Q54 31 46 43 Q38 50 28 48 Q15 45 16 34 Q17 26 24 20 Q22 28 26 31 Q23 18 30 10Z" fill="${W}" fill-opacity=".9"/><path d="M29 44 Q25 37 31 31 Q34 37 37 38 Q37 46 29 44Z" fill="#F6D27A"/><path d="M14 52 L46 47 M14 47 L46 52" stroke="${W}" stroke-width="2.4" stroke-linecap="round" stroke-opacity=".8"/>`;
-    case 'stream': return `<path d="M0 32 Q12 26 24 32 T48 32 T72 32 L72 42 Q60 48 48 42 T24 42 T0 42Z" fill="${W}" fill-opacity=".75"/><ellipse cx="16" cy="48" rx="6" ry="3" fill="${W}" fill-opacity=".9"/><ellipse cx="40" cy="50" rx="5" ry="2.6" fill="${W}" fill-opacity=".8"/>`;
-    case 'waterfall': return `<path d="M10 12 H50 L46 18 H14Z" fill="${W}" fill-opacity=".9"/><path d="M18 18 V44 M24 18 V46 M30 18 V44 M36 18 V46 M42 18 V44" stroke="${W}" stroke-width="2.4" stroke-opacity=".8" stroke-linecap="round"/><ellipse cx="30" cy="48" rx="20" ry="4" fill="${W}" fill-opacity=".85"/>`;
-    case 'lake': return `<path d="M4 38 H56" stroke="${W}" stroke-width="1.5" stroke-opacity=".7"/><path d="M18 34 Q30 40 42 34 L40 30 H20Z" fill="${W}" fill-opacity=".9"/><path d="M30 30 V12 L40 28Z" fill="${W}" fill-opacity=".8"/><path d="M12 44 Q20 41 28 44 M32 47 Q40 44 48 47" stroke="${W}" stroke-width="1.4" fill="none" stroke-opacity=".8"/>`;
-    case 'crickets': return `<path d="M36 10 A10 10 0 1 0 46 24 A8 8 0 1 1 36 10Z" fill="#F6E6C0"/><path d="M10 52 Q12 40 10 30 M16 52 Q17 42 20 34 M24 52 Q23 44 26 38 M40 52 Q42 44 40 36 M47 52 Q47 45 50 40" stroke="${W}" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-opacity=".85"/>`;
-    case 'owl': return `<path d="M42 10 A9 9 0 1 0 51 23 A7 7 0 1 1 42 10Z" fill="#F6E6C0"/><path d="M6 50 Q30 44 54 50" stroke="${W}" stroke-width="2" fill="none"/><path d="M26 20 Q37 20 37 33 Q37 46 26 46 Q15 46 15 33 Q15 20 26 20Z" fill="${W}" fill-opacity=".92"/><path d="M17 23 L20 16 L23 21Z M35 23 L32 16 L29 21Z" fill="${W}"/><circle cx="22" cy="30" r="3" fill="#3E4A7A"/><circle cx="30" cy="30" r="3" fill="#3E4A7A"/>`;
-    case 'birds': return `<circle cx="44" cy="18" r="7" fill="#FBE0A8"/>` + bird(18, 36, 1.4) + bird(32, 26, 1.1) + bird(24, 46, .8, .7);
-    case 'forest': return [[16, 50, 22], [30, 50, 30], [44, 50, 24]].map(([x, y, h]) => `<path d="M${x} ${y - h} L${x + h * .38} ${y - 4} L${x - h * .38} ${y - 4}Z" fill="${W}" fill-opacity=".88"/><path d="M${x} ${y - 4} V${y}" stroke="${W}" stroke-width="2"/>`).join('') + bird(46, 16, .8, .8);
-    case 'chimes': return `<path d="M14 12 H46" stroke="${W}" stroke-width="2.4" stroke-linecap="round"/><path d="M18 12 V20 M26 12 V18 M34 12 V22 M42 12 V19" stroke="${W}" stroke-width="1"/><rect x="16" y="20" width="4" height="20" fill="${W}" fill-opacity=".9"/><rect x="24" y="18" width="4" height="26" fill="${W}" fill-opacity=".9"/><rect x="32" y="22" width="4" height="18" fill="${W}" fill-opacity=".9"/><rect x="40" y="19" width="4" height="23" fill="${W}" fill-opacity=".9"/><path d="M30 12 V46" stroke="${W}" stroke-width=".8"/><path d="M27 46 q3 6 6 0Z" fill="${W}"/>`;
-    case 'bowl': return `<path d="M12 34 Q12 48 30 48 Q48 48 48 34Z" fill="${W}" fill-opacity=".92"/><path d="M12 34 Q30 39 48 34" stroke="#C9A86A" stroke-width="1" fill="none"/><path d="M22 50 L38 50" stroke="${W}" stroke-width="2" stroke-linecap="round"/><path d="M16 24 Q30 16 44 24 M20 17 Q30 11 40 17" stroke="${W}" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
-  }
-  return '';
-}
-function natureIconSvg(id){
-  const sky = NATURE_SKY[id] || ['#C8D4E0', '#F2F2EE'];
-  return `<svg viewBox="0 0 60 60" aria-hidden="true"><defs><linearGradient id="nsk-${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient><clipPath id="ncl-${id}"><circle cx="30" cy="30" r="27"/></clipPath></defs><g clip-path="url(#ncl-${id})"><rect width="60" height="60" fill="url(#nsk-${id})"/><path d="M0 52 Q15 46 30 50 T60 48 L60 60 L0 60Z" fill="#000" fill-opacity=".12"/><g transform="translate(7.5 6) scale(.75)">${natureMotif(id)}</g></g><circle cx="30" cy="30" r="27.5" fill="none" stroke="#FBF4E6" stroke-width="2"/><circle cx="30" cy="30" r="29" fill="none" stroke="#C9A04A" stroke-width=".9"/></svg>`;
-}
-
-function renderNatureTab(){
-  const active = natureActiveIds();
-  return `
-    ${active.length ? `<button type="button" class="nat-stopall" onclick="natureStopAll()">■ ${escapeHtml(tr('nature_stop_all'))}</button>` : ''}
-    <div class="nat-grid">${NATURE_SOUNDS.map(id => {
-      const on = !!natureNodes[id];
-      return `<div class="nat-card ${on ? 'on' : ''}">
-        <button type="button" class="nat-main" aria-pressed="${on}" onclick="natureToggle('${id}')">
-          <span class="nat-ic">${natureIconSvg(id)}</span>
-          <b>${escapeHtml(tr('nature_' + id))}</b>
-          <small>${escapeHtml(tr('nature_' + id + '_desc'))}</small>
-          <span class="nat-state">${on ? '❚❚' : '▶'}</span>
-        </button>
-        ${on ? `<input type="range" class="nat-vol" min="0" max="1" step="0.05" value="${natureVolume(id)}" aria-label="${escapeHtml(tr('nature_volume'))}" oninput="natureSetVolume('${id}', this.value)">` : ''}
-      </div>`;
-    }).join('')}</div>
-    <div class="translate-disclaimer" style="margin-top:10px">${escapeHtml(tr('nature_note'))}</div>
-  `;
-}
 // ---------- ASMR : tes fichiers, classés par déclencheur et par créateur ----------
 // Un lecteur dans un cadre de verre gravé (onde sonore, boucle, aléatoire, minuteur avec fondu, écran de nuit),
 // la reprise là où tu t'étais arrêtée, trois onglets (Fichiers, Déclencheurs, Créateurs), la fiche d'un
@@ -25931,7 +25596,6 @@ function getAsmrAudioEl(){
   });
   el.addEventListener('play', () => {
     try{ if(musicAudioEl && !musicAudioEl.paused) musicAudioEl.pause(); }catch(_){}
-    try{ natureStopAll(); }catch(_){}
     state.asmrIsPlaying = true;
     asmrLastPos = el.currentTime;
     asmrTimerMaybeStart();
@@ -26037,7 +25701,7 @@ function asmrPlayPrev(){
   if(prev) asmrPlayTrack(prev.id);
 }
 function asmrPauseFile(){ if(asmrAudioEl && !asmrAudioEl.paused) asmrAudioEl.pause(); }
-// Tout ce qui est ASMR s'arrête quand la Musique ou un son de nature démarre.
+// Tout ce qui est ASMR s'arrête quand la Musique démarre.
 function asmrStopAll(){
   const had = !!(asmrAudioEl && !asmrAudioEl.paused);
   asmrPauseFile();
@@ -38669,15 +38333,6 @@ function teacherPreview(){
 
 function teacherWindow(msgs){ let m = msgs.slice(-24); while(m.length && m[0].role !== 'assistant') m = m.slice(1); return m; }
 
-function renderNatureMiniPlayer(){
-  const active = natureActiveIds();
-  if(!active.length) return '';
-  return `<div class="music-mini-player" onclick="state.musicTab='nature'; goToSubcategory('entertainment','music')">
-    <div class="music-mini-info"><div class="music-mini-title">🍃 ${escapeHtml(tr('nature_tab'))}</div><div class="music-mini-artist">${escapeHtml(active.map(id => tr('nature_' + id)).join(', '))}</div></div>
-    <button type="button" class="music-play-btn music-mini-play-btn" aria-label="${escapeHtml(tr('nature_stop_all'))}" onclick="event.stopPropagation(); natureStopAll()">■</button>
-  </div>`;
-}
-
 function readAudioDuration(file){
   return new Promise((resolve) => {
     const url = URL.createObjectURL(file);
@@ -49705,6 +49360,15 @@ function periodCycleStats(){
 }
 
 /* ---------- HEALTH: SLEEP ---------- */
+// A night is chosen as « Nuit du 30 nov. au 1 déc. » : the evening it starts. The stored date stays the real date of
+// the bedtime (the next day when the bedtime is after midnight), so « 01:00, nuit du 30 au 1 » is saved on 1 Dec.
+function sleepNightOf(e){ return !e.bedTime || e.bedTime >= '12:00' ? e.date : isoAddDays(e.date, -1); }
+function sleepDateFromNight(night, bed){ return bed && bed < '12:00' ? isoAddDays(night, 1) : night; }
+function setSleepNightOf(night){
+  const e = state.currentSleepEntry; if(!e || !night) return;
+  e.date = sleepDateFromNight(night, e.bedTime); state.sleepEntryDay = null;
+  render();
+}
 function openSleepEntry(entry){
   // A new night is usually noted the morning after: its bedtime date is the evening before the
   // day being looked at (moved to that day if the bedtime turns out to be after midnight).
@@ -49721,7 +49385,6 @@ async function saveSleepEntry(){
   const e = state.currentSleepEntry;
   if(!e.bedTime || !e.wakeTime) return false;
   const day = state.sleepEntryDay;
-  if(day && !e.isNap && e.date === isoAddDays(day, -1) && e.bedTime < '12:00') e.date = day;
   state.sleepEntryDay = null;
   e.wakeUps = parseInt(e.wakeUps, 10) || 0;
   const idx = state.sleepLog.findIndex(x => x.id === e.id);
@@ -49738,7 +49401,7 @@ function toggleSleepEntryNap(isNap){
   if(e.isNap === isNap) return;
   e.isNap = isNap;
   // a new nap is on the day itself, a new night starts the evening before
-  if(state.sleepEntryDay) e.date = isNap ? state.sleepEntryDay : isoAddDays(state.sleepEntryDay, -1);
+  if(state.sleepEntryDay) e.date = isNap ? state.sleepEntryDay : sleepDateFromNight(isoAddDays(state.sleepEntryDay, -1), e.bedTime);
   render();
 }
 
@@ -51186,8 +50849,46 @@ function journalEntrySubIds(e, catId){
   return Array.isArray(v) ? v.filter(Boolean) : (v ? [v] : []);
 }
 function journalEntrySubNames(e, catId){
+  const c = journalCategoryById(catId), list = journalCatSubs(c);
+  return journalEntrySubIds(e, catId).map(id => { const sub = list.find(x => x.id === id); return sub ? journalSubDisplayName(c, sub) : ''; }).filter(Boolean);
+}
+function journalEntrySubNamesRaw(e, catId){
   const list = journalCatSubs(journalCategoryById(catId));
   return journalEntrySubIds(e, catId).map(id => { const sub = list.find(x => x.id === id); return sub ? sub.name : ''; }).filter(Boolean);
+}
+/* Précisions en anglais : traduites comme les catégories (une petite liste de mots courants, sinon la traduction automatique),
+   sauf pour « Jouer » : ce sont des noms de jeux, ils restent tels quels. Le nom d'origine n'est jamais modifié. */
+const JOURNAL_SUB_EN = {
+  'travail': 'Work', 'travailler': 'Work', 'jouer': 'Play', 'manger': 'Eat', 'repas': 'Meal', 'dormir': 'Sleep', 'sieste': 'Nap',
+  'musique': 'Music', 'a l\'ecrit': 'In writing', 'a l’ecrit': 'In writing', 'ecrit': 'Written', 'par ecrit': 'In writing', 'a l\'oral': 'Out loud', 'a l’oral': 'Out loud', 'oral': 'Spoken',
+  'en appel': 'On a call', 'appel': 'Call', 'appel video': 'Video call', 'en vocal': 'Voice chat', 'vocal': 'Voice', 'message': 'Messages', 'messages': 'Messages', 'avec': 'With',
+  'courses': 'Groceries', 'menage': 'Cleaning', 'cuisine': 'Cooking', 'cuisiner': 'Cooking', 'sport': 'Sport', 'promenade': 'Walk', 'balade': 'Walk', 'marcher': 'Walk',
+  'lecture': 'Reading', 'lire': 'Reading', 'film': 'Movie', 'films': 'Movies', 'serie': 'Series', 'series': 'Series', 'ecole': 'School', 'cours': 'Class', 'etudes': 'Studies', 'reviser': 'Studying',
+  'rendez-vous': 'Appointment', 'medecin': 'Doctor', 'famille': 'Family', 'amis': 'Friends', 'shopping': 'Shopping', 'transport': 'Commute', 'trajet': 'Commute', 'douche': 'Shower',
+  'meditation': 'Meditation', 'dessin': 'Drawing', 'dessiner': 'Drawing', 'ecrire': 'Writing', 'ecriture': 'Writing', 'jardinage': 'Gardening', 'bricolage': 'DIY', 'soiree': 'Evening out', 'restaurant': 'Restaurant', 'bar': 'Bar',
+  'sortie': 'Outing', 'voyage': 'Trip', 'administratif': 'Paperwork', 'papiers': 'Paperwork', 'telephone': 'Phone', 'discussion': 'Chat', 'dispute': 'Argument', 'calin': 'Cuddle', 'calins': 'Cuddles',
+};
+function journalSubKey(n){ return gdNorm(n || '').replace(/\s+/g, ' ').trim(); }
+function journalSubDisplayName(c, sub){
+  if(!sub) return '';
+  if(state.lang !== 'en' || journalCatKind(c) === 'play') return sub.name;
+  const k = journalSubKey(sub.name);
+  if(JOURNAL_SUB_EN[k]) return JOURNAL_SUB_EN[k];
+  if(sub.translatedEn && sub.translatedEn.sourceName === sub.name) return sub.translatedEn.name;
+  ensureJournalSubTranslation(c, sub);
+  return sub.name;
+}
+const journalSubTranslating = new Set();
+async function ensureJournalSubTranslation(c, sub){
+  if(state.lang !== 'en' || !c || !sub || !sub.name) return;
+  const key = 's:' + c.id + ':' + sub.id + ':' + sub.name;
+  if(journalSubTranslating.has(key) || journalTranslateRecentlyFailed(key)) return;
+  journalSubTranslating.add(key);
+  try{
+    const name = (await myMemoryTranslate(sub.name, 'fr', 'en') || '').trim();
+    if(name && sub.name){ sub.translatedEn = { name, sourceName: sub.name }; await storageSet('journalCategories', state.journalCategories); render(); }
+  }catch(err){ journalTranslateFailedAt[key] = Date.now(); }
+  journalSubTranslating.delete(key);
 }
 function journalEntrySubName(e, catId){ return journalEntrySubNames(e, catId).join(', '); }
 // « Qui joue ? » : pour une catégorie faite ensemble où l'un joue et l'autre regarde
@@ -51252,6 +50953,13 @@ async function toggleJournalCatRoles(catId){
   await journalSaveCats();
   render();
 }
+// how many activities used each detail of a category, in one pass
+const JOURNAL_SUB_TOP = 8;
+function journalSubUseCounts(catId){
+  const out = {};
+  (state.journal || []).forEach(e => journalEntrySubIds(e, catId).forEach(id => { out[id] = (out[id] || 0) + 1; }));
+  return out;
+}
 function journalSubUses(catId, subId){ return (state.journal || []).filter(e => journalEntrySubIds(e, catId).includes(subId)).length; }
 async function journalSaveCats(){ await storageSet('journalCategories', state.journalCategories); triggerAutoSync(); }
 // dans une activité : choisir (ou retirer) la précision d'une catégorie
@@ -51288,7 +50996,18 @@ function journalSubsPicker(c){
   const e = state.currentJournalEntry;
   const cur = journalEntrySubIds(e, c.id);
   return `<div class="jsub-pick" style="--cat:${c.color}">
-    ${journalCatSubs(c).map(x => `<button type="button" class="jsub ${cur.includes(x.id) ? 'on' : ''}" aria-pressed="${cur.includes(x.id)}" onclick="setJournalEntrySub('${c.id}','${x.id}')">${cur.includes(x.id) ? '✓ ' : ''}${escapeHtml(x.name)}</button>`).join('')}
+    ${(() => {
+      // the most chosen details first; beyond the first few, the rest waits in a drop-down (also sorted by use)
+      const subs = journalCatSubs(c), uses = journalSubUseCounts(c.id);
+      const sorted = subs.slice().sort((a, b) => (uses[b.id] || 0) - (uses[a.id] || 0) || journalSubDisplayName(c, a).localeCompare(journalSubDisplayName(c, b), undefined, { sensitivity: 'base' }));
+      const top = sorted.slice(0, JOURNAL_SUB_TOP).map(x => x.id);
+      const shown = sorted.filter(x => top.includes(x.id) || cur.includes(x.id)), rest = sorted.filter(x => !shown.includes(x));
+      const chip = x => `<button type="button" class="jsub ${cur.includes(x.id) ? 'on' : ''}" aria-pressed="${cur.includes(x.id)}" onclick="setJournalEntrySub('${c.id}','${x.id}')">${cur.includes(x.id) ? '✓ ' : ''}${escapeHtml(journalSubDisplayName(c, x))}</button>`;
+      return shown.map(chip).join('') + (rest.length ? `<select class="jsub jsub-more" aria-label="${jsL('Autres précisions', 'Other details')}" onchange="if(this.value) setJournalEntrySub('${c.id}', this.value)">
+        <option value="">${jsL('Autres', 'More')} (${rest.length}) ▾</option>
+        ${rest.map(x => `<option value="${escapeAttr(x.id)}">${escapeHtml(journalSubDisplayName(c, x))}${uses[x.id] ? ` · ${uses[x.id]}` : ''}</option>`).join('')}
+      </select>` : '');
+    })()}
     <button type="button" class="jsub add" onclick="addJournalSubFromEntry('${c.id}')">+ ${jsL('Ajouter', 'Add')}</button>
     ${c.roles && e && e.person === JOURNAL_TOGETHER ? `<div class="jrole"><span class="jrole-lbl">${jsL('Qui joue ?', 'Who plays?')}</span><div class="jrole-seg">${[['me', jsL('Moi', 'Me')], ['partner', escapeHtml(journalPartnerName() || jsL('Lui', 'Him'))], ['other', jsL('Quelqu’un d’autre', 'Someone else')]].map(([k, l]) => `<button type="button" class="${e.rolePlayer === k ? 'on' : ''}" aria-pressed="${e.rolePlayer === k}" onclick="setJournalEntryRole('${k}')">${l}</button>`).join('')}</div>
       ${e.rolePlayer === 'other' ? `<input type="text" class="cloud-client-input jrole-name" placeholder="${jsL('Qui joue ?', 'Who plays?')}" value="${escapeAttr(e.rolePlayerName || '')}" oninput="setJournalRoleName(this.value)">
@@ -51342,7 +51061,7 @@ function renderJournalSubsSheet(){
       <span class="jsub-grab" aria-hidden="true"></span>
       <div class="jsub-title"><span class="category-dot" style="background:${c.color}"></span>${escapeHtml(jsL(`Précisions de « ${journalCategoryDisplayName(c)} »`, `Details of “${journalCategoryDisplayName(c)}”`))}</div>
       <div class="jsub-hint">${subs.length ? jsL('Touche un nom pour le renommer', 'Tap a name to rename it') : jsL('Aucune précision pour l’instant', 'No detail yet')}</div>
-      ${subs.map(x => { const n = journalSubUses(c.id, x.id); return `<div class="jsub-row"><button type="button" class="jsub-name" onclick="renameJournalSub('${c.id}','${x.id}')">${escapeHtml(x.name)}</button><span class="jsub-uses">${n ? jsL(`${n} fois`, `${n}×`) : jsL('jamais', 'never')}</span><button type="button" class="jsub-del" aria-label="${escapeAttr(tr('journal_delete'))}" onclick="deleteJournalSub('${c.id}','${x.id}')">${svgIcon('trash')}</button></div>`; }).join('')}
+      ${subs.map(x => { const n = journalSubUses(c.id, x.id); return `<div class="jsub-row"><button type="button" class="jsub-name" onclick="renameJournalSub('${c.id}','${x.id}')">${escapeHtml(x.name)}${journalSubDisplayName(c, x) !== x.name ? ` <small class="jsub-en">· ${escapeHtml(journalSubDisplayName(c, x))}</small>` : ''}</button><span class="jsub-uses">${n ? jsL(`${n} fois`, `${n}×`) : jsL('jamais', 'never')}</span><button type="button" class="jsub-del" aria-label="${escapeAttr(tr('journal_delete'))}" onclick="deleteJournalSub('${c.id}','${x.id}')">${svgIcon('trash')}</button></div>`; }).join('')}
       <div class="jsub-addrow"><input type="text" id="jsubNewInput" maxlength="60" placeholder="${escapeAttr(jsL('Nouvelle précision…', 'New detail…'))}" onkeydown="if(event.key==='Enter'){ event.preventDefault(); addJournalSubFromSheet('${c.id}'); }"><button type="button" onclick="addJournalSubFromSheet('${c.id}')">${jsL('Ajouter', 'Add')}</button></div>
       <button type="button" class="jsub-roles" aria-pressed="${!!c.roles}" onclick="toggleJournalCatRoles('${c.id}')"><span><b>${jsL('Préciser qui joue', 'Say who plays')}</b><small>${jsL('affiche « Qui joue ? Moi / Lui » quand c’est Ensemble', 'shows “Who plays? Me / Him” when it’s Together')}</small></span><span class="jsub-tg ${c.roles ? 'on' : ''}"><i></i></span></button>
     </div>
@@ -83567,12 +83286,12 @@ function renderGlobalSearchResults(query){
   }
   if(q){
     // Music: tracks by title, artist or album, and the playlists by name
-    const goTracks = `state.screen='musicHome'; state.musicTab='library'; state.musicView='tracks'; state.musicGroupFilter=null; state.currentMusicFolderId=null; state.musicFavoritesOnly=false; state.musicSearchQuery=${escapeAttr(JSON.stringify(query.trim()))}; render()`;
+    const goTracks = `state.screen='musicHome'; state.musicView='tracks'; state.musicGroupFilter=null; state.currentMusicFolderId=null; state.musicFavoritesOnly=false; state.musicSearchQuery=${escapeAttr(JSON.stringify(query.trim()))}; render()`;
     musicResults = [
       ...state.musicTracks.filter(t => [t.title, t.artist, t.album].some(v => (v || '').toLowerCase().includes(q))).slice(0, 15)
         .map(t => ({ title: '♪ ' + t.title, sub: [t.artist, t.album, formatAudioDuration(t.durationSeconds)].filter(Boolean).join(' · '), go: goTracks })),
       ...(state.musicPlaylists || []).filter(pl => (pl.name || '').toLowerCase().includes(q))
-        .map(pl => ({ title: '▶ ' + pl.name, sub: tr('music_view_playlists'), go: `state.screen='musicHome'; state.musicTab='library'; state.musicView='tracks'; setMusicGroupFilter('playlist','${pl.id}')` })),
+        .map(pl => ({ title: '▶ ' + pl.name, sub: tr('music_view_playlists'), go: `state.screen='musicHome'; state.musicView='tracks'; setMusicGroupFilter('playlist','${pl.id}')` })),
     ];
   }
   // Learning: the know-how, sheets and glossaries of Cuisine, Bricolage, Jardinage and Langues
@@ -85507,13 +85226,168 @@ const FZ_BUILTIN = [
   ['loin', 'Fantasme partagé avec un autre couple', 'En parler, sans forcément le faire.', 'r'],
   ['loin', 'Mon idée la plus folle', 'À écrire toi-même.', 'rd'],
 ];
+// English for the starter ideas: [French title] → [English title, English description]
+const FZ_EN = {
+  'Soirée aux chandelles': ['Candlelit evening', 'Candles everywhere, dinner for two, phones off.'],
+  'Bain à deux': ['Bath for two', 'Bubbles, candles, soft music and all the time in the world.'],
+  'Massage complet': ['Full-body massage', 'A long massage with oils, with no rush at all.'],
+  'Réveil tout en douceur': ['Gentle wake-up', 'Being woken up with caresses and kisses.'],
+  'Week-end surprise': ['Surprise weekend', 'Leaving without knowing where, the suitcase packed by the other.'],
+  'Slow dans le salon': ['Slow dance in the living room', 'Dim lights, one song, dancing close.'],
+  'Lettre lue à voix haute': ['Letter read aloud', 'Writing what you love about the other and reading it to them.'],
+  'Petit-déjeuner au lit': ['Breakfast in bed', 'Time to laze under the covers all morning.'],
+  'Nuit à la belle étoile': ['A night under the stars', 'A blanket, the stars, cuddling up to keep warm.'],
+  'Prendre tout son temps': ['Taking all the time in the world', 'A whole evening where nothing is rushed.'],
+  'Douche à deux': ['Shower for two', 'Washing each other, tenderly.'],
+  'Câlins sans fin': ['Endless cuddles', 'Hours of tenderness, skin to skin.'],
+  'Se regarder dans les yeux': ['Looking into each other’s eyes', 'Gazing into each other’s eyes for a long time, without talking.'],
+  'Recréer notre premier baiser': ['Recreating our first kiss', 'Going back to the place or the mood of the very beginning.'],
+  'Pique-nique sensuel': ['Sensual picnic', 'Fruit, chocolate, feeding each other by hand.'],
+  'S’endormir l’un contre l’autre': ['Falling asleep in each other’s arms', 'With no alarm the next morning.'],
+  'Une nuit à l’hôtel': ['A night in a hotel', 'A change of scenery, room service, bathrobes.'],
+  'Dans un jacuzzi': ['In a hot tub', 'Bubbles, hot water, dim lights.'],
+  'En pleine nature': ['Out in nature', 'A clearing out of sight, a blanket.'],
+  'Un train de nuit': ['A night train', 'A sleeper berth, the landscape rolling by.'],
+  'Une cabane dans les arbres': ['A treehouse', 'Up high, secluded, just the two of you.'],
+  'Au bord de la mer, la nuit': ['By the sea at night', 'The sound of the waves, an empty beach.'],
+  'Dans la voiture': ['In the car', 'A quiet car park, steamed-up windows.'],
+  'Une autre pièce de la maison': ['Another room of the house', 'Leaving the bedroom: the kitchen, the sofa, the office…'],
+  'Un sauna ou un spa privatif': ['A private sauna or spa', 'Heat, steam, relaxation.'],
+  'Un chalet à la montagne': ['A mountain chalet', 'A fire in the fireplace, snow outside.'],
+  'Une chambre avec miroir': ['A room with a mirror', 'Watching yourselves together.'],
+  'En voyage, à l’étranger': ['Travelling abroad', 'A city where nobody knows you.'],
+  'Sous la pluie': ['In the rain', 'A summer storm, both of you soaked.'],
+  'Une piscine la nuit': ['A pool at night', 'The water, the night, just the two of you.'],
+  'Bandeau sur les yeux': ['Blindfold', 'Seeing nothing, feeling everything.'],
+  'Chaud et froid': ['Hot and cold', 'An ice cube, then a warm breath.'],
+  'Caresses avec une plume': ['Feather caresses', 'Brushing the skin, slowly.'],
+  'Huiles parfumées': ['Scented oils', 'A scent chosen together, skin gliding.'],
+  'Playlist spéciale': ['Special playlist', 'Music chosen just for this moment.'],
+  'Gourmandises sur la peau': ['Treats on the skin', 'Chocolate, whipped cream, fruit…'],
+  'Uniquement à la lumière des bougies': ['Only by candlelight', 'Shadows and glimmers.'],
+  'Dans le noir complet': ['In complete darkness', 'Discovering each other by touch alone.'],
+  'Mots doux murmurés': ['Whispered sweet nothings', 'Saying everything in each other’s ear.'],
+  'Draps en satin': ['Satin sheets', 'A different texture, a different touch.'],
+  'Un parfum nouveau': ['A new perfume', 'A scent kept only for those moments.'],
+  'Tout au ralenti': ['Everything in slow motion', 'Every move twice as slow.'],
+  'Les mains seulement': ['Hands only', 'An evening made only of caresses.'],
+  'Juste des baisers': ['Just kisses', 'Everywhere, for a long time, nothing else.'],
+  'Massage des pieds à la tête': ['Head-to-toe massage', 'Without missing a single spot.'],
+  'Lingerie choisie par l’autre': ['Lingerie chosen by the other', 'Letting him choose, wearing it for him.'],
+  'Lingerie surprise': ['Surprise lingerie', 'Revealed only at the end of the evening.'],
+  'Talons hauts': ['High heels', 'And only those…'],
+  'Sa chemise à lui': ['His shirt', 'Nothing but his shirt.'],
+  'Costume ou tenue habillée': ['Suit or dressy outfit', 'Seeing him (or yourself) looking very elegant.'],
+  'Déguisement': ['Costume', 'A character, an era, a theme.'],
+  'Uniforme': ['Uniform', 'Nurse, pilot, police officer, waiter…'],
+  'Bas et porte-jarretelles': ['Stockings and suspenders', 'A classic.'],
+  'Un nouveau style': ['A new style', 'A new look for one evening.'],
+  'Perruque': ['Wig', 'Becoming someone else.'],
+  'Body ou nuisette en satin': ['Satin bodysuit or nightie', 'Softness and sheerness.'],
+  'Tenue en cuir ou vinyle': ['Leather or vinyl outfit', 'For a bolder evening.'],
+  'Deux inconnus dans un bar': ['Two strangers in a bar', 'Meeting “for the first time”, seducing each other.'],
+  'Premier rendez-vous rejoué': ['First date replayed', 'Reliving the nerves of the beginning.'],
+  'Photographe et modèle': ['Photographer and model', 'Poses, looks, a photo shoot.'],
+  'Masseur·se et client·e': ['Masseur and client', 'A massage that turns into something else.'],
+  'Personnage de film ou de série': ['Film or TV character', 'Acting out a scene that stayed with you.'],
+  'Personnage de jeu vidéo': ['Video game character', 'A cosplay for the occasion.'],
+  'Docteur et patient·e': ['Doctor and patient', 'A very special appointment.'],
+  'Patron·ne et assistant·e': ['Boss and assistant', 'Staying late at the office.'],
+  'Réceptionniste d’hôtel': ['Hotel receptionist', 'A very demanding guest.'],
+  'Rencontre en voyage': ['Meeting while travelling', 'Two travellers crossing paths.'],
+  'Le ou la séducteur·rice': ['The seducer', 'One of you leads the whole seduction game.'],
+  'Personnages historiques': ['Historical characters', 'Another era, other manners.'],
+  'Super-héros ou héroïne': ['Superhero or superheroine', 'With or without a cape.'],
+  'Action ou vérité': ['Truth or dare', 'The grown-up version.'],
+  'Dés coquins': ['Naughty dice', 'One die for the action, one for the place.'],
+  'Strip-poker': ['Strip poker', 'Or any card game.'],
+  'Interdiction de toucher': ['No touching', 'Looking but not touching… for as long as possible.'],
+  'Séduction par messages': ['Seduction by text', 'All day long, before meeting up.'],
+  'Compte à rebours': ['Countdown', 'One minute per caress, no going over.'],
+  'Cartes à tirer': ['Cards to draw', 'Each card, a wish to fulfil.'],
+  'Le jeu du silence': ['The silence game', 'Not allowed to make the slightest sound.'],
+  'Deviner où est la caresse': ['Guess where the caress is', 'Blindfolded.'],
+  'Pari avec gage': ['A bet with a forfeit', 'The loser grants a wish.'],
+  'Chasse au trésor': ['Treasure hunt', 'Clues everywhere, a surprise at the end.'],
+  'Roue des envies': ['Wheel of desires', 'Spinning a wheel to decide the evening.'],
+  'Guider l’autre': ['Guiding the other', 'Telling them exactly what to do.'],
+  'Être guidée': ['Being guided', 'Letting yourself be led.'],
+  'Foulard aux poignets': ['Scarf around the wrists', 'Tied up very gently.'],
+  'Prendre le contrôle de la soirée': ['Taking control of the evening', 'One decides everything, from start to finish.'],
+  'Menottes en fourrure': ['Fluffy handcuffs', 'A soft classic.'],
+  'Petite fessée': ['A little spanking', 'Light, and only if you both want it.'],
+  'Faire attendre': ['Making them wait', 'Holding back, again and again.'],
+  'Règles du jeu': ['Rules of the game', 'Rules set in advance, with a safe word.'],
+  'Tirer doucement les cheveux': ['Gentle hair pulling', 'Never hurting.'],
+  'Être à genoux': ['On your knees', 'Or having the other kneel.'],
+  'Inverser les rôles': ['Switching roles', 'Whoever usually leads lets the other take over.'],
+  'Appel vidéo sensuel': ['Sensual video call', 'Seeing each other, talking, wanting each other.'],
+  'Messages sensuels': ['Sensual messages', 'Words getting bolder and bolder through the day.'],
+  'Photos suggestives': ['Suggestive photos', 'Just enough, without showing your face if you prefer.'],
+  'Lettre sensuelle': ['Sensual letter', 'A real letter, by post.'],
+  'Rendez-vous virtuel à la même heure': ['Virtual date at the same time', 'Each at home, but together.'],
+  'Jouet connecté': ['Connected toy', 'Controlled by the other, from afar.'],
+  'Note vocale': ['Voice note', 'Your voice, just for him.'],
+  'Lui envoyer une tenue': ['Sending them an outfit', 'To wear on your next call.'],
+  'Raconter ce qu’on fera au retour': ['Describing what we’ll do when we meet', 'In every detail.'],
+  'Film regardé ensemble': ['Watching a film together', 'Started at the same time, each at home.'],
+  'Défi de la journée': ['Dare of the day', 'A small naughty dare to complete before the evening.'],
+  'Colis surprise': ['Surprise parcel', 'An object and an instruction to open during the call.'],
+  'Écrire une histoire à deux': ['Writing a story together', 'One sentence each, taking turns.'],
+  'Compte à rebours des retrouvailles': ['Countdown to seeing each other', 'One wish a day until the big day.'],
+  'Raconter un fantasme': ['Sharing a fantasy', 'Saying it out loud, without judgement.'],
+  'Lire une histoire érotique ensemble': ['Reading an erotic story together', 'Out loud, taking turns.'],
+  'Écrire un scénario à deux': ['Writing a scenario together', 'And acting it out later.'],
+  'Dire ce qu’on aime le plus': ['Saying what we love most', 'What the other does that you adore.'],
+  'Partager une envie nouvelle': ['Sharing a new desire', 'Something you never dared to say.'],
+  'Regarder un film sensuel ensemble': ['Watching a sensual film together', 'And talking about it afterwards.'],
+  'Faire la liste oui · peut-être · non': ['Making a yes · maybe · no list', 'Together, honestly.'],
+  'Parler pendant': ['Talking during', 'Saying what you feel in the moment.'],
+  'Débrief tendre': ['Tender debrief', 'Afterwards, telling each other what you enjoyed.'],
+  'Se faire des compliments': ['Complimenting each other', 'About each other’s body, without holding back.'],
+  'Jouet pour deux': ['Toy for two', 'Choosing it together.'],
+  'Huile ou bougie de massage': ['Massage oil or candle', 'A candle that melts into warm oil.'],
+  'Bandeau en satin': ['Satin blindfold', 'For the eyes.'],
+  'Menottes douces': ['Soft handcuffs', 'Or ribbons.'],
+  'Plumeau': ['Feather tickler', 'For the shivers.'],
+  'Cordes douces': ['Soft ropes', 'For very gentle ties.'],
+  'Jeu de cartes coquin': ['Naughty card game', 'To spice up an evening.'],
+  'Lubrifiant parfumé': ['Scented lubricant', 'For extra softness.'],
+  'Coussin de positionnement': ['Positioning cushion', 'For comfort.'],
+  'Lingerie comestible': ['Edible lingerie', 'For the sweet tooth.'],
+  'Lingerie sous une tenue de soirée': ['Lingerie under an evening outfit', 'Only he knows.'],
+  'Se séduire discrètement en public': ['Discreet seduction in public', 'Looks, words whispered in the ear, a caress under the table.'],
+  'Baiser passionné en public': ['Passionate kiss in public', 'Not caring about anyone else.'],
+  'Sans sous-vêtements': ['No underwear', 'Telling the other at the start of the evening.'],
+  'S’éclipser pendant une soirée': ['Slipping away from a party', 'Disappearing for a while, coming back as if nothing happened.'],
+  'Cabine d’essayage': ['Fitting room', 'Just a kiss… or a little more, while staying within the law.'],
+  'Message osé en plein dîner': ['A daring message during dinner', 'Read discreetly under the table.'],
+  'Danse sensuelle': ['Sensual dance', 'For him, only for him.'],
+  'Photos ou vidéo souvenir': ['Keepsake photos or video', 'Just for the two of you, safely stored.'],
+  'Être regardé·e': ['Being watched', 'Knowing someone is watching.'],
+  'Regarder': ['Watching', 'Being a spectator.'],
+  'Plan à trois': ['Threesome', 'With another person, to be decided together.'],
+  'Club ou soirée libertine': ['Swingers’ club or party', 'Just for the atmosphere, or more.'],
+  'Échangisme': ['Partner swapping', 'With another couple.'],
+  'Bondage': ['Bondage', 'More elaborate ties.'],
+  'Domination plus marquée': ['Stronger domination', 'A fully embraced role, with clear rules.'],
+  'Jeux d’impact': ['Impact play', 'More than a little spanking.'],
+  'Soirée avec des inconnus': ['Evening with strangers', 'Being desired, without going further.'],
+  'Tous les trois': ['All three of us', 'With the people in your life, if everyone wants it.'],
+  'Jouer un rôle très osé': ['Playing a very daring role', 'A more intense scenario.'],
+  'Cire de bougie': ['Candle wax', 'A special low-temperature candle.'],
+  'Jeux de pouvoir prolongés': ['Extended power play', 'Over a whole day or a weekend.'],
+  'Filmer pour nous': ['Filming for ourselves', 'A video just for you, then deleted.'],
+  'Fantasme partagé avec un autre couple': ['Fantasy shared with another couple', 'Talking about it, without necessarily doing it.'],
+  'Mon idée la plus folle': ['My wildest idea', 'To write yourself.'],
+};
 
 /* ===================== Relations → « Fantasme » (ambiance Boudoir rose poudré) =====================
    Même code à 4 chiffres et mêmes réponses que sur l'ordinateur (synchronisés, chiffrés comme le reste).
    Seule l'empreinte du code est gardée. Quitter l'écran ou mettre l'application en arrière-plan reverrouille.
    state.fantasy : meta { pin:{h,s,at}, inspi:{t,at} } · edits { id:{t,d,th,w,del,at} } · custom [{id,th,t,d,w}]
    ans { 'pid|id':{a,lv,them,st,at} } · limits [{id,text}] · agree [{id,pid,text,date}] · safe { pid:{t,at} } · memories [{id,fid,pid,date,text,again}] */
-const FZ = { open: false, err: '', step: null, first: '', pin: '', tab: 'book', th: 'all', q: '', f: '', sheet: null, rand: null, open1: null };
+const FZ = { open: false, change: false, err: '', step: null, first: '', pin: '', tab: 'book', th: 'all', q: '', f: '', sheet: null, rand: null, open1: null };
 const FZ_ST = [['', '—', '—'], ['keep', 'à garder pour moi', 'keep to myself'], ['propose', 'à proposer', 'to suggest'], ['talked', 'déjà évoqué', 'talked about'], ['done', 'réalisé', 'done'], ['nope', 'finalement non', 'finally no']];
 const FZ_A = [['yes', 'Oui', 'Yes'], ['maybe', 'Peut-être', 'Maybe'], ['no', 'Non', 'No']];
 function fzT(fr, en){ return state.lang === 'en' ? en : fr; }
@@ -85530,7 +85404,8 @@ function fzPid(){ return String(relCurId()); }
 function fzName(pid){ const p = relAllPartners().find(x => String(x.id) === String(pid || fzPid())); return relPartnerLabel(p || relPack()); }
 function fzItems(){
   const F = fzD(), out = [];
-  FZ_BUILTIN.forEach(([th, t, d, w]) => { const id = fzSlug(t), e = F.edits[id] || {}; if(e.del) return; out.push({ id, th: e.th || th, t: e.t || t, d: e.d !== undefined ? e.d : d, w: e.w || w, b: true }); });
+  // the starter ideas follow the app language (English below); what you edited stays as you wrote it
+  FZ_BUILTIN.forEach(([th, t, d, w]) => { const id = fzSlug(t), e = F.edits[id] || {}; if(e.del) return; const en = state.lang === 'en' ? FZ_EN[t] : null; out.push({ id, th: e.th || th, t: e.t || (en ? en[0] : t), d: e.d !== undefined ? e.d : (en ? en[1] : d), w: e.w || w, b: true }); });
   F.custom.forEach(c => { if(c && c.id) out.push(Object.assign({ b: false }, c)); });
   return out;
 }
@@ -85553,22 +85428,28 @@ function fzRender(){
   render();
   window.scrollTo(0, y); const c2 = document.querySelector('.content'); if(c2) c2.scrollTop = st;
 }
-function fzLock(){ FZ.open = false; FZ.sheet = null; FZ.rand = null; FZ.pin = ''; FZ.step = null; FZ.first = ''; FZ.err = ''; }
+// One code per partner: meta['pin|<partner id>'] ; the former shared code (meta.pin) still opens a partner who has no code of their own yet.
+function fzPinOf(pid){ const M = fzD().meta; return M['pin|' + pid] || M.pin || null; }
+function fzOwnPin(pid){ return !!fzD().meta['pin|' + pid]; }
+function fzIsOpen(){ return !!FZ.open && FZ.open === fzPid(); }
+function fzChangeCode(){ FZ.change = true; FZ.step = null; FZ.first = ''; FZ.pin = ''; FZ.err = ''; FZ.open = false; render(); window.scrollTo(0, 0); }
+function fzCancelChange(){ FZ.change = false; fzLock(); render(); }
+function fzLock(){ FZ.change = false; FZ.open = false; FZ.sheet = null; FZ.rand = null; FZ.pin = ''; FZ.step = null; FZ.first = ''; FZ.err = ''; }
 function openFantasy(){ fzLock(); state.screen = 'relationFantasy'; render(); window.scrollTo(0, 0); }
 function fzLeave(){ fzLock(); leaveRelationSubScreen(); }
 document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'hidden' && FZ.open){ fzLock(); if(state.screen === 'relationFantasy') render(); } });
 
 /* ---------- code ---------- */
 function fzLockHtml(){
-  const F = fzD(), set = !F.meta.pin, confirm = set && FZ.step === 'confirm';
-  const title = set ? (confirm ? fzT('Confirme ton code', 'Confirm your code') : fzT('Choisis un code à 4 chiffres', 'Choose a 4-digit code')) : fzT('Entre ton code', 'Enter your code');
+  const pid = fzPid(), set = !fzPinOf(pid) || FZ.change, confirm = set && FZ.step === 'confirm', nm = escapeHtml(fzName(pid));
+  const title = set ? (confirm ? fzT('Confirme le code de ', 'Confirm the code for ') + nm : fzT('Choisis un code à 4 chiffres pour ', 'Choose a 4-digit code for ') + nm) : fzT('Entre le code de ', 'Enter the code for ') + nm;
   const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', '⌫'];
   return `<div class="fz-lock ${FZ.err ? 'shake' : ''}">
     <div class="fz-lic">🔒</div><h2 class="fz-ser">${fzT('Fantasme', 'Fantasy')}</h2><p>${title}</p>
     <div class="fz-dots">${[0, 1, 2, 3].map(i => `<i class="${i < FZ.pin.length ? 'on' : ''}"></i>`).join('')}</div>
     ${FZ.err ? `<p class="fz-err">${escapeHtml(FZ.err)}</p>` : ''}
     <div class="fz-pad">${keys.map(k => k === '' ? '<span></span>' : `<button type="button" onclick="fzKey('${k}')" aria-label="${k === '⌫' ? fzT('Effacer', 'Delete') : k}">${k}</button>`).join('')}</div>
-    ${set ? `<small>${fzT('Ce code protège seulement cet écran. C’est le même sur l’ordinateur, après une synchronisation.', 'This code only protects this screen. It is the same on the computer after a sync.')}</small>`
+    ${set ? `<small>${fzT('Un code différent pour chaque personne : celui-ci protège seulement les réponses pour ', 'A different code for each person: this one only protects your answers for ')}${nm}${fzT('. C’est le même sur l’ordinateur, après une synchronisation.', '. It is the same on the computer after a sync.')}</small>${FZ.change ? `<button type="button" class="fz-lnk" onclick="fzCancelChange()">${fzT('Annuler', 'Cancel')}</button>` : ''}`
           : `<button type="button" class="fz-lnk" onclick="fzForgot()">${fzT('Code oublié ?', 'Forgot the code?')}</button>`}
   </div>`;
 }
@@ -85577,18 +85458,29 @@ async function fzKey(k){
   if(FZ.pin.length >= 4) return;
   FZ.pin += k; FZ.err = '';
   if(FZ.pin.length < 4){ render(); return; }
-  const v = FZ.pin, F = fzD(); FZ.pin = '';
-  if(!F.meta.pin){
+  const v = FZ.pin, F = fzD(), pid = fzPid(), cur = fzPinOf(pid); FZ.pin = '';
+  if(!cur || FZ.change){
     if(FZ.step !== 'confirm'){ FZ.first = v; FZ.step = 'confirm'; render(); return; }
     if(v !== FZ.first){ FZ.step = null; FZ.first = ''; FZ.err = fzT('Les deux codes ne sont pas pareils, recommence.', 'The codes don’t match, try again.'); render(); return; }
     const salt = Math.random().toString(36).slice(2) + Date.now().toString(36);
-    F.meta.pin = { h: await fzHash(v, salt), s: salt, at: Date.now() }; fzSave();
-    FZ.step = null; FZ.first = ''; FZ.open = true; render(); return;
+    F.meta['pin|' + pid] = { h: await fzHash(v, salt), s: salt, at: Date.now() }; fzSave();
+    const changed = FZ.change; FZ.change = false; FZ.step = null; FZ.first = ''; FZ.open = pid; render();
+    if(changed) showToast(fzT('Nouveau code enregistré pour ', 'New code saved for ') + fzName(pid));
+    return;
   }
-  if(await fzHash(v, F.meta.pin.s) === F.meta.pin.h){ FZ.open = true; render(); }
+  if(await fzHash(v, cur.s) === cur.h){ FZ.open = pid; render(); }
   else { FZ.err = fzT('Ce n’est pas le bon code.', 'Wrong code.'); render(); }
 }
 function fzForgot(){
+  const pid = fzPid();
+  // a partner with their own code: only their answers are erased
+  if(fzOwnPin(pid)){
+    if(!window.confirm(fzT('Code oublié ? Pour protéger ces réponses, le seul moyen est d’effacer tout ce qui concerne ', 'Forgot the code? The only way is to erase everything about ') + fzName(pid) + fzT(' (réponses, mot de sécurité, accords, souvenirs), ici et sur l’ordinateur à la prochaine synchronisation. Les autres personnes ne sont pas touchées. Tout effacer ?', ' (answers, safe word, agreements, memories), here and on the computer at the next sync. Other people are not affected. Erase?'))) return;
+    const F = fzD();
+    Object.keys(F.ans).forEach(k => { if(k.startsWith(pid + '|')) delete F.ans[k]; });
+    delete F.safe[pid]; F.agree = F.agree.filter(g => String(g.pid) !== pid); F.memories = F.memories.filter(m => String(m.pid) !== pid);
+    delete F.meta['pin|' + pid]; fzSave(); fzLock(); render(); return;
+  }
   if(!window.confirm(fzT('Code oublié ? Pour protéger cet écran, le seul moyen est de tout effacer : tes réponses, tes fiches, tes limites, tes souvenirs et ton inspiration, ici et sur l’ordinateur à la prochaine synchronisation. Les idées de départ reviendront. Tout effacer ?', 'Forgot the code? The only way is to erase everything here, and on the computer at the next sync. Erase all?'))) return;
   state.fantasy = {}; fzD(); fzSave(); fzLock(); render();
 }
@@ -85597,8 +85489,8 @@ function fzForgot(){
 function renderRelationFantasy(){
   const all = relAllPartners(), cur = fzPid();
   const chips = all.length > 1 ? `<div class="fz-ppl">${all.map((p, i) => `<button type="button" class="${String(p.id) === cur ? 'on' : ''}" onclick="fzPick('${escapeAttr(String(p.id))}')"><i style="background:${relPartnerColor(p, i)}"></i>${escapeHtml(relPartnerLabel(p))}</button>`).join('')}</div>` : '';
-  const bar = `<div class="fz-bar"><button type="button" class="fz-x" onclick="fzLeave()" aria-label="${fzT('Retour', 'Back')}">‹</button><span class="fz-bt fz-ser">${fzT('Fantasme', 'Fantasy')}</span>${FZ.open ? `<button type="button" class="fz-lockb" onclick="fzLockNow()">🔒 ${fzT('Cacher', 'Hide')}</button>` : ''}</div>`;
-  if(!FZ.open) return `<div class="content fz-page">${bar}${fzLockHtml()}</div>`;
+  const bar = `<div class="fz-bar"><button type="button" class="fz-x" onclick="fzLeave()" aria-label="${fzT('Retour', 'Back')}">‹</button><span class="fz-bt fz-ser">${fzT('Fantasme', 'Fantasy')}</span>${fzIsOpen() ? `<button type="button" class="fz-lockb" onclick="fzLockNow()">🔒 ${fzT('Cacher', 'Hide')}</button>` : ''}</div>`;
+  if(!fzIsOpen()) return `<div class="content fz-page">${bar}${chips}${fzLockHtml()}</div>`;
   const tabs = [['book', fzT('Carnet', 'Notebook')], ['lim', fzT('Limites', 'Limits')], ['us', fzT('Envies', 'Desires')], ['mem', fzT('Souvenirs', 'Memories')]];
   let body = '';
   if(FZ.tab === 'book') body = fzBookHtml();
@@ -85606,7 +85498,7 @@ function renderRelationFantasy(){
   else if(FZ.tab === 'us') body = fzUsHtml();
   else body = fzMemHtml();
   return `<div class="content fz-page">${bar}
-    <div class="fz-for">${fzT('Tes réponses pour ', 'Your answers for ')}<b>${escapeHtml(fzName())}</b></div>${chips}
+    <div class="fz-for">${fzT('Tes réponses pour ', 'Your answers for ')}<b>${escapeHtml(fzName())}</b> · <button type="button" class="fz-lnk fz-chg" onclick="fzChangeCode()">${fzOwnPin(fzPid()) ? fzT('changer son code', 'change the code') : fzT('lui donner son propre code', 'give a code of its own')}</button></div>${chips}
     <div class="fz-tabs">${tabs.map(([k, l]) => `<button type="button" class="${FZ.tab === k ? 'on' : ''}" onclick="fzTab('${k}')">${l}</button>`).join('')}</div>
     ${body}
   </div>${FZ.sheet ? fzSheetHtml() : ''}`;
@@ -85670,7 +85562,13 @@ function fzThem(id, k){ fzSet(id, { them: fzAns(id).them === k ? '' : k }); fzRe
 function fzStatus(id, v){ fzSet(id, { st: v }); if(v === 'done'){ FZ.sheet = { kind: 'mem', fid: id, pid: fzPid() }; } fzRender(); }
 function fzSaveItem(x, patch){
   const F = fzD();
-  if(x.b) F.edits[x.id] = Object.assign({}, F.edits[x.id] || {}, patch, { at: Date.now() });
+  if(x.b){
+    const e = F.edits[x.id] = Object.assign({}, F.edits[x.id] || {}, patch, { at: Date.now() });
+    // a title or description left as proposed (in French or English) keeps following the app language
+    const b = FZ_BUILTIN.find(y => fzSlug(y[1]) === x.id), en = b && FZ_EN[b[1]];
+    if(b && e.t !== undefined && (e.t === b[1] || (en && e.t === en[0]))) delete e.t;
+    if(b && e.d !== undefined && (e.d === b[2] || (en && e.d === en[1]))) delete e.d;
+  }
   else { const c = F.custom.find(y => y.id === x.id); if(c) Object.assign(c, patch); }
   fzSave();
 }
@@ -86199,7 +86097,23 @@ function ciQuestions(){
   if(!Array.isArray(info.ciQuestions)) return Array.from({ length: CI_DEFAULT_COUNT }, (_, i) => ({ id: 'd' + (i + 1), key: 'ci_q' + (i + 1) }));
   return info.ciQuestions;
 }
-function ciQuestionText(q){ return q.text || (q.key ? tr(q.key) : ''); }
+// The proposed questions follow the app language, even once copied into a check-in or into the person's own list
+// (they were saved as text in the language of the moment): a text equal to a proposed question in any language is shown translated.
+let CI_DEFAULT_BY_TEXT = null;
+const ciNormQ = (t) => String(t || '').replace(/[’‘`]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
+function ciDefaultKeyOf(text){
+  if(!CI_DEFAULT_BY_TEXT){
+    CI_DEFAULT_BY_TEXT = new Map();
+    Object.keys(STRINGS).forEach(lang => { for(let i = 1; i <= CI_DEFAULT_COUNT; i++){ const v = STRINGS[lang]['ci_q' + i]; if(typeof v === 'string') CI_DEFAULT_BY_TEXT.set(ciNormQ(v), 'ci_q' + i); } });
+  }
+  return CI_DEFAULT_BY_TEXT.get(ciNormQ(text)) || '';
+}
+function ciQuestionText(q){
+  if(!q) return '';
+  if(q.key) return tr(q.key);
+  const k = ciDefaultKeyOf(q.text);
+  return k ? tr(k) : (q.text || '');
+}
 function ciRounds(){ return (state.relationInfo.ciRounds || []).slice().sort((a, b) => a.date.localeCompare(b.date)); }
 function ciLatest(){ const r = ciRounds(); return r.length ? r[r.length - 1] : null; }
 function ciIsDone(round, who){ return !!(round && round.done && round.done[who]); }
@@ -86320,7 +86234,7 @@ function renderRelationCheckinAnswer(){
       <div class="ci-hint" style="margin-bottom:6px">${done ? (prev ? tr('ci_compare_hint', formatDateDisplay(prev.date)) : tr('ci_first_round_hint')) : tr('ci_answer_hint')}</div>
       ${ciRoundQuestions(r).map((q, i) => `
         <div class="rel-card ci-q">
-          <div class="ci-q-text"><span class="ci-q-num">${i + 1}</span>${escapeHtml(q.text)}</div>
+          <div class="ci-q-text"><span class="ci-q-num">${i + 1}</span>${escapeHtml(ciQuestionText(q))}</div>
           <textarea class="cloud-client-input ci-answer" rows="3" placeholder="${tr('ci_answer_ph')}" onchange="setCiAnswer('${q.id}', this.value)">${escapeHtml(ciAnswer(r, who, q.id))}</textarea>
           ${prev ? `<div class="ci-prev"><span>${tr('ci_before', formatDateDisplay(prev.date))}</span>${ciAnswer(prev, who, q.id) ? escapeHtml(ciAnswer(prev, who, q.id)) : `<i>${tr('ci_no_answer')}</i>`}</div>` : ''}
         </div>`).join('')}
@@ -86382,7 +86296,7 @@ function renderRelationCheckinView(){
       ${lockMe}${lockPartner}
       ${ciRoundQuestions(r).map((q, i) => `
         <div class="rel-card ci-q">
-          <div class="ci-q-text"><span class="ci-q-num">${i + 1}</span>${escapeHtml(q.text)}</div>
+          <div class="ci-q-text"><span class="ci-q-num">${i + 1}</span>${escapeHtml(ciQuestionText(q))}</div>
           ${['me', 'partner'].filter(w => !(w === 'me' ? lockMe : lockPartner)).map(w => `
             <div class="ci-ans ${w}"><span>${escapeHtml(ciWhoName(w))}</span>${ciAnswer(r, w, q.id) ? escapeHtml(ciAnswer(r, w, q.id)) : `<i>${tr('ci_no_answer')}</i>`}</div>`).join('')}
         </div>`).join('')}
@@ -89974,7 +89888,7 @@ function journalSearchMatches(e, q){
   if(normalizeForSearch(e.text).includes(q)) return true;
   if(normalizeForSearch(journalEntryDisplayText(e)).includes(q)) return true;
   // the category's detail (« League of Legends »), who I played with, what I watched (Twitch, YouTube…)
-  if(journalEntryCategories(e).some(id => normalizeForSearch(journalEntrySubName(e, id)).includes(q))) return true;
+  if(journalEntryCategories(e).some(id => normalizeForSearch(journalEntrySubName(e, id) + ' ' + journalEntrySubNamesRaw(e, id).join(' ')).includes(q))) return true;
   if(normalizeForSearch([...(Array.isArray(e.playWith) ? e.playWith : []), e.watchType || '', e.watchWhat || ''].join(' ')).includes(q)) return true;
   return journalEntryCategories(e).some(id => {
     const c = journalCategoryById(id);
@@ -91661,6 +91575,9 @@ function changeSleepWakeUps(delta){
   render();
 }
 function setSleepEntryTime(field, value){
+  const e = state.currentSleepEntry;
+  // the night stays the same when the bedtime moves across midnight
+  if(field === 'bedTime' && !e.isNap){ const night = sleepNightOf(e); e.bedTime = value; e.date = sleepDateFromNight(night, value); }
   state.currentSleepEntry[field] = value;
   render();
 }
@@ -91691,9 +91608,12 @@ function renderSleepEntry(){
             <button type="button" class="${e.isNap ? 'on' : ''}" onclick="toggleSleepEntryNap(true)">☀ ${tr('health_sleep_nap_badge')}</button>
           </div>
           <div class="sleep-row">
-            <label class="sleep-date">${e.isNap ? tr('sleep_nap_date') : tr('sleep_bed_date_short')}
+            ${e.isNap ? `<label class="sleep-date">${tr('sleep_nap_date')}
               <input type="date" value="${e.date || ''}" max="${todayISO()}" onchange="state.currentSleepEntry.date=this.value; state.sleepEntryDay=null">
-            </label>
+            </label>` : `<label class="sleep-date">${tr('sleep_night_of_label')}
+              <input type="date" value="${sleepNightOf(e) || ''}" max="${todayISO()}" onchange="setSleepNightOf(this.value)">
+              <small class="sleep-night-to">${tr('sleep_night_to', (() => { const [yy, mm, dd] = isoAddDays(sleepNightOf(e), 1).split('-').map(Number); return new Date(yy, mm - 1, dd).toLocaleDateString(state.lang === 'en' ? 'en-GB' : 'fr-FR', { day: 'numeric', month: 'short' }); })())}</small>
+            </label>`}
             ${e.isNap ? '' : `
               <div class="sleep-step" aria-label="${tr('health_sleep_wakeups_label')}">
                 <button type="button" onclick="changeSleepWakeUps(-1)" aria-label="−">−</button>
@@ -92521,7 +92441,7 @@ function musicKiosqueSnow(R, f1, CX){
 }
 
 function renderMusicHome(){
-  if((state.musicView || 'tracks') !== 'tracks' || state.musicTab === 'nature') muSelIds = new Set();
+  if((state.musicView || 'tracks') !== 'tracks') muSelIds = new Set();
   const tracks = getVisibleMusicTracks();
   const rows = tracks.map((t, i) => msTrackRowHtml(t, i)).join('');
 
@@ -92578,8 +92498,7 @@ function renderMusicHome(){
     <div class="content mu-page">
       ${renderMusicBanner()}
       ${renderMusicHero()}
-      ${state.musicTab === 'nature' ? renderNatureTab() : `
-      <input type="file" id="musicFileInput" accept="audio/*" multiple class="visually-hidden" onchange="handleMusicFileInput(this)">
+            <input type="file" id="musicFileInput" accept="audio/*" multiple class="visually-hidden" onchange="handleMusicFileInput(this)">
       <input type="file" id="musicCoverInput" accept="image/*" class="visually-hidden" onchange="musicCoverChosen(this)">
       ${state.musicTracks.length ? musicRediscoverPanelHtml() : ''}
       ${state.musicTracks.length ? `<div class="games-stats-link" onclick="openMusicStats()"><span class="photo-section-label" style="margin-bottom:0">${tr('music_stats_link')}</span>${svgIcon('chevronRight')}</div>` : ''}
@@ -92598,7 +92517,6 @@ function renderMusicHome(){
       <div class="budget-block">
         ${tracks.length ? rows : `<div class="translate-disclaimer">${tr(state.musicGroupFilter && state.musicGroupFilter.type === 'playlist' ? 'music_pl_empty' : 'music_empty')}</div>`}
       </div>`}
-      `}
     </div>
     ${renderMusicMoveModal()}
     ${renderMusicPlaylistModal()}
@@ -94446,7 +94364,6 @@ function renderNoteTypeChoice(){
 function renderMusicMiniPlayer(){
   if(state.screen !== 'asmr' && asmrAnyPlaying()) return renderAsmrMiniPlayer();
   if(state.screen === 'musicHome' || state.screen === 'musicQueueView') return ''; // the full player is already on screen
-  if(natureActiveIds().length) return renderNatureMiniPlayer();
   const track = state.musicTracks.find(t => t.id === state.currentMusicTrackId);
   if(!track) return '';
   return `
