@@ -4463,8 +4463,10 @@
   }
   .journal-stats-link .photo-section-label{ margin:0; }
   .journal-quickstart-link{ background: var(--journal-card-bg); border: 1px dashed var(--journal-accent-soft); color: var(--journal-accent); }
-  .journal-two-col{ display:grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; }
-  .journal-two-col-header{ display:grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; margin-bottom: 4px; }
+  /* build 288 : deux colonnes toujours égales — « 1fr » laissait une colonne s'élargir selon son contenu (un long texte, une ligne « Se réveiller »…) */
+  .journal-two-col{ display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 4px 10px; }
+  .journal-two-col > *{ min-width:0; } .journal-two-col .journal-entry, .journal-two-col .journal-moment{ overflow-wrap:anywhere; }
+  .journal-two-col-header{ display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 4px 10px; margin-bottom: 4px; }
   .journal-two-col-header-label{
     text-align:center; font-family: 'Caveat', cursive; font-weight: 600; font-size: 1.25rem;
     color: var(--journal-accent); text-transform: none; letter-spacing: normal;
@@ -11306,6 +11308,6 @@ label.pm-btn{width:100%}
 <div id="levelUpCeremonyContainer"></div>
 <div id="printArea"></div>
 
-<script src="app-287.js"></script>
+<script src="app-288.js"></script>
 </body>
 </html>
