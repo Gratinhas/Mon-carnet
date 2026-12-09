@@ -5108,6 +5108,8 @@
   .ms-row.playing .ms-row-title{ color:var(--ms-red); }
   /* sélection multiple (appui long) */
   .ms-row{ -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; }
+  /* 0.63.3 : les lignes hors de l'écran ne sont ni mises en page ni dessinées tant qu'on n'y descend pas (longues listes fluides) */
+  .ms-row{ content-visibility:auto; contain-intrinsic-size:auto 63px; }
   .ms-row.sel{ background:color-mix(in srgb, var(--ms-gold, #c9a24b) 20%, transparent); }
   .ms-num.chk{ background:var(--ms-red, #b3261e); border-color:var(--ms-red, #b3261e); color:#fff; font-size:1rem; }
   .ms-num.chk.off{ background:transparent; border-color:var(--ms-gold, #c9a24b); color:transparent; }
@@ -11323,6 +11325,6 @@ label.pm-btn{width:100%}
 <div id="levelUpCeremonyContainer"></div>
 <div id="printArea"></div>
 
-<script src="app-293.js"></script>
+<script src="app-294.js"></script>
 </body>
 </html>
