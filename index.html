@@ -8473,6 +8473,17 @@
   .a2 .a2-opt button svg{ width:13px; height:13px; }
   .a2 .a2-opt button small{ font-size:.6rem; opacity:.7; }
   .a2 .a2-opt button.on{ color:var(--a2-acc); font-weight:600; opacity:1; }
+  .a2 .a2-opt{ flex-wrap:wrap; row-gap:6px; }
+  .a2 .a2-opt .a2-vgo{ opacity:1; font-style:normal; font-family:inherit; font-weight:600; font-size:.82rem; padding:5px 12px; border-radius:999px; background:var(--a2-acc); color:#fff; }
+  .a2 .a2-opt .a2-vgo svg{ width:12px; height:12px; }
+  .a2 .a2-vtag{ font-style:normal; font-size:.62rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase; padding:1px 6px; border-radius:6px; background:color-mix(in srgb, var(--a2-acc) 18%, transparent); color:var(--a2-acc); }
+  .a2-vid{ position:fixed; inset:0; z-index:99999; background:#000; display:flex; align-items:center; justify-content:center; }
+  .a2-vid video{ width:100%; height:100%; object-fit:contain; }
+  .a2-vid .a2-vdim{ position:absolute; inset:0; background:#000; pointer-events:none; transition:opacity .3s; }
+  .a2-vid .a2-vbar{ position:absolute; left:0; right:0; bottom:0; display:flex; justify-content:center; gap:14px; padding:18px 16px calc(18px + env(safe-area-inset-bottom)); background:linear-gradient(transparent, rgba(0,0,0,.6)); opacity:0; transition:opacity .3s; }
+  .a2-vid.ui .a2-vbar{ opacity:1; }
+  .a2-vid .a2-vbar button{ all:unset; cursor:pointer; color:#fff; font:600 .85rem/1 system-ui, sans-serif; padding:10px 16px; border-radius:999px; background:rgba(255,255,255,.16); display:inline-flex; align-items:center; gap:6px; }
+  .a2-vid .a2-vbar button svg{ width:16px; height:16px; }
   /* le cadran du minuteur */
   .a2 .a2-dialw{ margin-top:6px; }
   .a2 .a2-dial{ position:relative; width:230px; max-width:100%; aspect-ratio:230/122; margin:0 auto; }
@@ -9404,6 +9415,10 @@
   .journal-mini-time{ display: flex; align-items: center; justify-content: space-between; gap: 6px; }
   .journal-role-tag{ display: inline-flex; align-items: center; gap: 4px; flex: none; max-width: 60%; font-size: .72rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--season-accent, var(--journal-accent, #c25a26)); }
   .journal-role-tag svg{ width: 14px; height: 14px; flex: none; }
+  /* colonnes « Tout » : l'heure ne se coupe jamais, les étiquettes (« avec … », « … joue ») passent à la ligne en dessous si la place manque */
+  .journal-two-col .journal-mini-time{ flex-wrap: wrap; row-gap: 2px; column-gap: 8px; }
+  .journal-two-col .journal-mini-time > span:first-child{ white-space: nowrap; flex: none; overflow-wrap: normal; }
+  .journal-two-col .journal-role-tag{ max-width: 100%; }
   .journal-role-tag.who-partner{ color: #6A98D0; }
   .journal-role-tag.who-other{ color: #6E9A5E; }
   .journal-role-row{ display: flex; justify-content: flex-end; margin: -2px 0 2px; }
@@ -11308,6 +11323,6 @@ label.pm-btn{width:100%}
 <div id="levelUpCeremonyContainer"></div>
 <div id="printArea"></div>
 
-<script src="app-288.js"></script>
+<script src="app-293.js"></script>
 </body>
 </html>
