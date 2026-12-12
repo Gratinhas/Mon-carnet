@@ -1,5 +1,5 @@
-/* Mon espace — copie hors connexion, build 303 (fabriqué par outils/telephone-publier.js) */
-const V = 'monespace-303', CORE = ['./', 'index.html', 'app-303.js', 'manifest.json', 'icon-192.png'];
+/* Mon espace — copie hors connexion, build 314 (fabriqué par outils/telephone-publier.js) */
+const V = 'monespace-314', CORE = ['./', 'index.html', 'app-314.js', 'manifest.json', 'icon-192.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => Promise.all(CORE.map((u) => c.add(u).catch(() => {}))))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('monespace-') && k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
