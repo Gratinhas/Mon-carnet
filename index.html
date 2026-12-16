@@ -4725,6 +4725,14 @@
   .rx-dchip.on{ background:var(--rv2-acc, #B85A1E); border-color:var(--rv2-acc, #B85A1E); color:#fff; }
   .rx-dlab{ font-size:.7rem; font-weight:600; color:var(--ink-soft); margin:10px 0 -3px; }
   .rx-dayinput{ margin-top:8px; width:100%; box-sizing:border-box; }
+  .rx-daytimes{ display:flex; flex-wrap:wrap; gap:4px 12px; margin-top:5px; font-size:.76rem; color:var(--ink-soft); }
+  .rx-daytimes b{ color:var(--ink); font-weight:700; }
+  .rx-daytimes.view{ margin:-4px 0 14px; padding:7px 10px; border-radius:10px; background:color-mix(in srgb, var(--rv2-acc, #B85A1E) 8%, transparent); font-size:.82rem; }
+  .rx-dtimes{ display:flex; flex-direction:column; gap:6px; margin-top:8px; }
+  .rx-dtimes label{ display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:.8rem; font-weight:600; color:var(--ink); }
+  .rx-dtimes label span{ display:flex; gap:4px; }
+  .rx-dtimes input{ width:64px; padding:6px 8px; border-radius:8px; border:1px solid var(--line); background:var(--paper-raised, #fff); color:var(--ink); font:inherit; font-size:.85rem; text-align:right; }
+  .rx-dtimes select{ padding:6px 4px; border-radius:8px; border:1px solid var(--line); background:var(--paper-raised, #fff); color:var(--ink); font:inherit; font-size:.82rem; }
   .rx-dnote{ font-size:.74rem; color:var(--ink-soft); margin-top:8px; }
   /* build 317 : les étapes d'une recette prennent toute la largeur et grandissent avec le texte (plus de petite boîte qui défile) */
   .recipe-step-row textarea.editor-content{ width:100%; box-sizing:border-box; min-height:132px !important; field-sizing:content; overflow:hidden; font-size:1.02rem; line-height:1.55; }
@@ -11977,6 +11985,6 @@ label.pm-btn{width:100%}
 <div id="levelUpCeremonyContainer"></div>
 <div id="printArea"></div>
 
-<script src="app-319.js"></script>
+<script src="app-320.js"></script>
 </body>
 </html>
