@@ -784,6 +784,11 @@
   .fe-title{ margin:0; font:600 1.15rem/1.2 'Lora', Georgia, serif; color: var(--ft-tk-ink); }
   .fe-title span{ font-weight:400; font-size:.85rem; color: var(--ft-tk-soft); }
   .fe-stars .film-star-rating{ font-size:1.5rem; }
+  /* build 318 : les 5 étoiles du ticket tiennent toujours dans leur place (avant, la 5e débordait sur le talon) */
+  .fe-stars{ min-width:0; }
+  .fe-stars .film-star-rating{ display:flex; width:100%; max-width:162px; gap:2px; }
+  .fe-stars .film-star-slot{ flex:1 1 0; min-width:0; width:auto; height:auto; aspect-ratio:1; container-type:inline-size; font-size:min(26px, 5.6vw); }
+  .fe-stars .film-star-fg{ width:100cqw; }
   .fe-stars .film-star-bg{ color: var(--ft-tk-soft); opacity:.45; }
   .fe-stars .film-star-fg{ color: var(--ft-gold); }
   .fe-admit{ font-size:.64rem; letter-spacing:.1em; color: var(--ft-gold); }
@@ -4697,6 +4702,32 @@
   .recipe-ing-brand-input{ font-size:0.78rem; color: var(--ink-soft); padding:6px 10px; margin-bottom:0; }
   .recipe-view-ingredient-brand{ font-size:0.78rem; color: var(--ink-soft); font-style: italic; margin-top:2px; }
   .recipe-step-row, .recipe-view-step{ display:flex; gap:10px; margin-bottom:14px; }
+  /* build 319 : recettes sur plusieurs jours */
+  .rx-daynote{ margin:10px 0 2px; padding:8px 12px; border-left:4px solid var(--rv2-acc, #B85A1E); background:color-mix(in srgb, var(--rv2-acc, #B85A1E) 10%, transparent); color:var(--ink); font-weight:600; font-size:.86rem; border-radius:0 8px 8px 0; }
+  .rx-daytabs{ display:flex; gap:5px; margin:6px 0 14px; padding:4px; background:color-mix(in srgb, var(--rv2-acc, #B85A1E) 12%, transparent); border-radius:16px; }
+  .rx-daytabs button{ flex:1; min-width:0; border:0; background:none; padding:7px 3px; border-radius:13px; font-weight:700; font-size:.82rem; line-height:1.2; font-family:inherit; color:var(--ink-soft); cursor:pointer; }
+  .rx-daytabs button small{ display:block; font-weight:500; font-size:.66rem; opacity:.85; margin-top:2px; }
+  .rx-daytabs button.on{ background:var(--rv2-acc, #B85A1E); color:#fff; }
+  .rx-daynext{ display:block; margin:4px 0 0 auto; border:0; background:none; font-weight:700; font-size:.9rem; color:var(--rv2-acc, #B85A1E); cursor:pointer; font-family:inherit; }
+  .rx-cook-day{ display:block; font-size:.72rem; opacity:.8; font-weight:600; }
+  .rx-daycut{ display:block; width:100%; margin:-4px 0 12px; padding:5px; border:0; background:none; color:var(--rv2-acc, #B85A1E); opacity:.55; font-weight:600; font-size:.76rem; font-family:inherit; cursor:pointer; }
+  .rx-dayband{ display:flex; align-items:center; gap:8px; margin:6px 0 10px; color:var(--rv2-acc, #B85A1E); font-weight:800; font-size:.74rem; letter-spacing:.1em; }
+  .rx-dayband span{ flex:1; height:2px; background:currentColor; opacity:.35; }
+  .rx-dayband button{ border:0; background:none; color:var(--ink-soft); font-weight:600; font-size:.72rem; font-family:inherit; letter-spacing:0; cursor:pointer; }
+  .rx-dayhead{ margin:0 0 12px; padding:9px 12px; border-radius:12px; background:color-mix(in srgb, var(--rv2-acc, #B85A1E) 10%, transparent); border:1px solid color-mix(in srgb, var(--rv2-acc, #B85A1E) 22%, transparent); }
+  .rx-dayhead-top{ display:flex; align-items:center; gap:8px; }
+  .rx-dayk{ font-weight:800; font-size:.68rem; letter-spacing:.12em; color:var(--rv2-acc, #B85A1E); }
+  .rx-dayname{ font-family:'Lora', Georgia, serif; font-style:italic; font-weight:600; font-size:1rem; color:var(--ink); }
+  .rx-dayauto{ font-size:.7rem; color:var(--ink-soft); }
+  .rx-daychg{ margin-left:auto; border:0; background:none; color:var(--rv2-acc, #B85A1E); font-weight:600; font-size:.78rem; font-family:inherit; cursor:pointer; }
+  .rx-dchips{ display:flex; flex-wrap:wrap; gap:6px; margin-top:9px; }
+  .rx-dchip{ padding:6px 11px; border-radius:999px; border:1px solid var(--line); background:var(--paper-raised, #fff); color:var(--ink); font-weight:600; font-size:.78rem; font-family:inherit; cursor:pointer; }
+  .rx-dchip.on{ background:var(--rv2-acc, #B85A1E); border-color:var(--rv2-acc, #B85A1E); color:#fff; }
+  .rx-dlab{ font-size:.7rem; font-weight:600; color:var(--ink-soft); margin:10px 0 -3px; }
+  .rx-dayinput{ margin-top:8px; width:100%; box-sizing:border-box; }
+  .rx-dnote{ font-size:.74rem; color:var(--ink-soft); margin-top:8px; }
+  /* build 317 : les étapes d'une recette prennent toute la largeur et grandissent avec le texte (plus de petite boîte qui défile) */
+  .recipe-step-row textarea.editor-content{ width:100%; box-sizing:border-box; min-height:132px !important; field-sizing:content; overflow:hidden; font-size:1.02rem; line-height:1.55; }
   .recipe-step-num{
     width:26px; height:26px; border-radius:50%; background:var(--teal); color:white;
     display:flex; align-items:center; justify-content:center; font-size:0.8rem; font-weight:600; flex-shrink:0;
@@ -11946,6 +11977,6 @@ label.pm-btn{width:100%}
 <div id="levelUpCeremonyContainer"></div>
 <div id="printArea"></div>
 
-<script src="app-316.js"></script>
+<script src="app-319.js"></script>
 </body>
 </html>
