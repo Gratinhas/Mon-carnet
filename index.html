@@ -42,6 +42,28 @@
   }
   window.errLog = errLog;
   window.errLogRead = readLog;
+  /* build 321 : plus jamais d'écran blanc muet. Si rien ne s'affiche 8 s après l'ouverture, un écran de secours dit
+     pourquoi (les dernières erreurs du journal) et propose de réessayer ou de vider le cache de l'application.
+     Les données (recettes, notes…) ne sont jamais touchées : seuls les fichiers de l'application sont rechargés. */
+  window.addEventListener('load', () => setTimeout(() => {
+    try{
+      const app = document.getElementById('app');
+      if(!app || app.children.length || (document.body.innerText || '').trim().length > 20) return;
+      const last = readLog().slice(-3).reverse();
+      app.innerHTML = '<div style="max-width:420px;margin:12vh auto;padding:22px;font-family:system-ui,sans-serif;color:#3a2a20;background:#fff8ec;border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.12)">' +
+        '<h2 style="margin:0 0 8px;font-size:1.2rem">' + L('L’application n’a pas pu s’ouvrir', 'The app could not open') + '</h2>' +
+        '<p style="margin:0 0 12px;font-size:.92rem;line-height:1.45">' + L('Tes données sont intactes. Essaie « Réessayer » ; si l’écran revient, « Vider le cache » recharge les fichiers de l’application (sans rien effacer d’autre).', 'Your data is safe. Try “Retry”; if this screen comes back, “Clear cache” reloads the app files (nothing else is erased).') + '</p>' +
+        (last.length ? '<div style="font:12px/1.4 ui-monospace,monospace;background:#f3e4d6;border-radius:10px;padding:8px 10px;margin-bottom:14px;word-break:break-word">' + last.map(x => escH(x.where + ' : ' + x.msg)).join('<br>') + '</div>' : '') +
+        '<button id="rescue-retry" style="padding:10px 16px;border:0;border-radius:999px;background:#B85A1E;color:#fff;font-weight:700;margin-right:8px">' + L('Réessayer', 'Retry') + '</button>' +
+        '<button id="rescue-clear" style="padding:10px 16px;border:1px solid #B85A1E;border-radius:999px;background:none;color:#B85A1E;font-weight:700">' + L('Vider le cache', 'Clear cache') + '</button></div>';
+      document.getElementById('rescue-retry').onclick = () => location.reload();
+      document.getElementById('rescue-clear').onclick = async () => {
+        try{ const rs = navigator.serviceWorker ? await navigator.serviceWorker.getRegistrations() : []; for(const r of rs) await r.unregister(); }catch(_){}
+        try{ if(window.caches){ for(const k of await caches.keys()) await caches.delete(k); } }catch(_){}
+        location.reload();
+      };
+    }catch(_){}
+  }, 8000));
   window.addEventListener('error', e => {
     const t = e.target;
     if(t && t !== window && t.tagName){ if(t.tagName === 'SCRIPT' && !/accounts\.google/.test(t.src || '')) errLog('chargement', 'Fichier introuvable : ' + t.src); return; }
@@ -4792,8 +4814,11 @@
   .music-time-row{ display:flex; justify-content:space-between; font-size:0.72rem; color: var(--ink-soft); margin-top:2px; }
   .music-controls-row{ display:flex; align-items:center; justify-content:center; gap:14px; margin-top:10px; }
   .music-step-btn svg, .music-toggle-btn svg{ width:22px; height:22px; }
-  .music-toggle-btn{ color: var(--ink-soft); }
+  .music-toggle-btn{ color: var(--ink-soft); position: relative; }
   .music-toggle-btn.active{ color: var(--teal-deep); }
+  /* build 323 : indicateur visible quand la répétition est active (point sous l'icône, « 1 » pour un seul morceau) */
+  .music-toggle-btn.active::after{ content:""; position:absolute; left:50%; bottom:-4px; width:5px; height:5px; margin-left:-2.5px; border-radius:50%; background: currentColor; }
+  .mu-rep-badge{ position:absolute; top:-3px; right:-4px; min-width:13px; height:13px; padding:0 3px; box-sizing:border-box; border-radius:7px; background: var(--teal-deep, #2f6f6a); color:#fff; font:700 9px/13px system-ui, sans-serif; text-align:center; pointer-events:none; }
   .music-play-btn{
     width:48px; height:48px; border-radius:50%; flex-shrink:0;
     background: var(--teal-deep); color: var(--paper); border:none;
@@ -11985,6 +12010,6 @@ label.pm-btn{width:100%}
 <div id="levelUpCeremonyContainer"></div>
 <div id="printArea"></div>
 
-<script src="app-320.js"></script>
+<script src="app-323.js"></script>
 </body>
 </html>
